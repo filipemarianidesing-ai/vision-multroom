@@ -46,7 +46,13 @@ def norm(s: str) -> list[str]:
 
 
 def shingles(palavras: list[str]) -> set[tuple]:
-    return {tuple(palavras[i:i + N_PALAVRAS]) for i in range(len(palavras) - N_PALAVRAS + 1)}
+    """Sequências de N palavras; ignora as dominadas por números/medidas (dados factuais, não texto autoral)."""
+    out = set()
+    for i in range(len(palavras) - N_PALAVRAS + 1):
+        t = tuple(palavras[i:i + N_PALAVRAS])
+        if sum(any(c.isdigit() for c in w) or len(w) <= 2 for w in t) <= N_PALAVRAS // 2:
+            out.add(t)
+    return out
 
 
 def base_apostilas() -> set[tuple]:

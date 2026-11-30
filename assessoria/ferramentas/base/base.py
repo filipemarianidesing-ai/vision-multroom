@@ -82,8 +82,12 @@ def estado_slug(slug: str, reg: dict) -> dict:
     dir_i = INDICE / slug
     man_p = dir_i / "manifest.json"
     orig = ORIGINAIS / slug / reg["origem"]["titulo"]
+    sob_demanda = bool(reg.get("origem_sob_demanda"))
     if not orig.exists():
-        r["problemas"].append("original ausente neste container")
+        if sob_demanda:
+            r["detalhes"]["original"] = "sob demanda (baixar do Drive só para conferência visual)"
+        else:
+            r["problemas"].append("original ausente neste container")
     elif sha256(orig) != reg["origem"]["sha256"]:
         r["problemas"].append("original presente mas SHA-256 diferente do registrado")
     if not man_p.exists():
@@ -142,6 +146,16 @@ def cmd_estado(a) -> None:
         print(json.dumps(out, ensure_ascii=False, indent=2))
         return
     linhas = []
+    bib = [d for d in out["documentos"] if d["slug"].startswith("bib-")]
+    if bib:
+        ok = [d for d in bib if d["estado"] == "DISPONIVEL"]
+        pags = sum(d["detalhes"].get("paginas") or 0 for d in ok)
+        txt = f"BIBLIOTECA DE MATERIAIS (Drive compartilhado): {len(ok)}/{len(bib)} documentos DISPONÍVEIS ({pags} páginas indexadas)"
+        falta = [d for d in bib if d["estado"] != "DISPONIVEL"]
+        if falta:
+            txt += f"; {len(falta)} PRECISAM SER RECONSTRUÍDOS"
+        linhas.append(txt + ".")
+        out["documentos"] = [d for d in out["documentos"] if not d["slug"].startswith("bib-")] + falta
     if out["estado_geral"] == "SEM_REGISTRO":
         linhas.append("BASE DE APOSTILAS: nenhuma apostila registrada (fontes.json ausente).")
     for d in out["documentos"]:
@@ -224,6 +238,44 @@ def cmd_empacotar(a) -> None:
                       "arquivos": len(arquivos)}, ensure_ascii=False))
 
 
+def cmd_empacotar_lote(a) -> None:
+    """Vários documentos num único pacote: <slug>/<arquivo> + <slug>/PACOTE.json por documento."""
+    saida = Path(a.saida); saida.parent.mkdir(parents=True, exist_ok=True)
+    resumo = {}
+    with zipfile.ZipFile(saida, "w", zipfile.ZIP_DEFLATED) as z:
+        for slug in a.slugs:
+            dir_i = INDICE / slug
+            man = json.loads((dir_i / "manifest.json").read_text(encoding="utf-8"))
+            arquivos = [n for n in ARQ_PACOTE if (dir_i / n).exists()]
+            arquivos += [f"paginas/{q.name}" for q in sorted((dir_i / "paginas").glob("p*.txt"))]
+            hashes = {n: sha256(dir_i / n) for n in arquivos}
+            for n in arquivos:
+                z.write(dir_i / n, f"{slug}/{n}")
+            z.writestr(f"{slug}/PACOTE.json", json.dumps({"slug": slug, "criado_em": dt.datetime.now().isoformat(timespec="seconds"),
+                       "sha256_origem": man["sha256"], "arquivos": hashes}, ensure_ascii=False))
+            resumo[slug] = len(arquivos)
+    print(json.dumps({"pacote": str(saida), "sha256": sha256(saida), "bytes": saida.stat().st_size,
+                      "documentos": len(resumo)}, ensure_ascii=False))
+
+
+def cmd_registrar_backup_lote(a) -> None:
+    fontes = ler_fontes(com_meta=True)
+    p = Path(a.pacote); h = sha256(p)
+    with zipfile.ZipFile(p) as z:
+        membros = sorted({n.split("/")[0] for n in z.namelist() if n.endswith("/PACOTE.json")})
+        for slug in membros:
+            meta = json.loads(z.read(f"{slug}/PACOTE.json"))
+            if slug not in fontes:
+                sys.exit(f"ERRO: {slug} não está em fontes.json")
+            if meta["sha256_origem"] != fontes[slug]["origem"]["sha256"]:
+                sys.exit(f"ERRO: {slug}: pacote gerado de outra origem")
+            fontes[slug]["backup"] = {"titulo": a.titulo, "drive_file_id": a.drive_id, "sha256": h, "bytes": p.stat().st_size,
+                                      "criado_em": meta["criado_em"], "membro": slug,
+                                      "conteudo": "índice (texto por página, manifest, mapas) + conferência técnica"}
+    gravar_fontes(fontes)
+    print(f"registrado: {a.titulo} ({len(membros)} documentos)")
+
+
 def cmd_registrar_backup(a) -> None:
     fontes = ler_fontes(com_meta=True)
     p = Path(a.pacote)
@@ -288,11 +340,52 @@ def _aplicar_curadoria(slug: str, man: dict) -> int:
     return n
 
 
+def _extrair_do_pacote(slug: str, reg: dict, pac: Path, h_origem: str) -> int:
+    hb = sha256(pac)
+    if reg.get("backup") and hb != reg["backup"]["sha256"]:
+        sys.exit("ERRO DE INTEGRIDADE: pacote de backup com SHA-256 diferente do registrado. Nada foi alterado.")
+    pref = f"{reg['backup']['membro']}/" if reg.get("backup", {}).get("membro") else ""
+    dir_i = INDICE / slug
+    with zipfile.ZipFile(pac) as z:
+        meta = json.loads(z.read(pref + "PACOTE.json"))
+        if meta["sha256_origem"] != h_origem:
+            sys.exit("ERRO: pacote de backup pertence a outra origem.")
+        for n, hh in meta["arquivos"].items():
+            if sha256_bytes(z.read(pref + n)) != hh:
+                sys.exit(f"ERRO DE INTEGRIDADE no pacote: {n}")
+        (dir_i / "paginas").mkdir(parents=True, exist_ok=True)
+        for n in meta["arquivos"]:
+            alvo = (dir_i / n).resolve()
+            if dir_i.resolve() not in alvo.parents:
+                sys.exit(f"ERRO: caminho inválido no pacote: {n}")
+            alvo.write_bytes(z.read(pref + n))
+    return len(meta["arquivos"])
+
+
+def _restaurar_so_indice(slug: str, reg: dict, pac: Path) -> None:
+    n = _extrair_do_pacote(slug, reg, pac, reg["origem"]["sha256"])
+    print(f"[ok] índice restaurado do pacote ({n} arquivos); original sob demanda")
+    man = json.loads((INDICE / slug / "manifest.json").read_text(encoding="utf-8"))
+    _aplicar_curadoria(slug, man)
+    (INDICE / slug / "manifest.json").write_text(json.dumps(man, ensure_ascii=False, indent=2), encoding="utf-8")
+    k = _rebuild_db(slug, man)
+    print(f"[ok] base de busca reconstruída ({k} páginas)")
+    e = estado_slug(slug, reg)
+    print(f"ESTADO FINAL: {e['estado']}" + (f" — {'; '.join(e['problemas'])}" if e["problemas"] else ""))
+    if e["estado"] != "DISPONIVEL":
+        sys.exit(2)
+
+
 def cmd_restaurar(a) -> None:
     fontes = ler_fontes()
     if a.slug not in fontes:
         sys.exit(f"ERRO: '{a.slug}' não está em {FONTES}.")
     reg = fontes[a.slug]
+    if not a.origem:
+        if not (reg.get("origem_sob_demanda") and a.backup):
+            sys.exit("ERRO: --origem é obrigatório (só documentos com origem_sob_demanda podem restaurar apenas do pacote).")
+        _restaurar_so_indice(a.slug, reg, Path(a.backup))
+        return
     origem = Path(a.origem)
     h = sha256(origem)
     if h != reg["origem"]["sha256"]:
@@ -312,24 +405,8 @@ def cmd_restaurar(a) -> None:
 
     dir_i = INDICE / a.slug
     if a.backup:
-        pac = Path(a.backup)
-        hb = sha256(pac)
-        if reg.get("backup") and hb != reg["backup"]["sha256"]:
-            sys.exit(f"ERRO DE INTEGRIDADE: pacote de backup com SHA-256 diferente do registrado. Nada foi alterado.")
-        with zipfile.ZipFile(pac) as z:
-            meta = json.loads(z.read("PACOTE.json"))
-            if meta["sha256_origem"] != h:
-                sys.exit("ERRO: pacote de backup pertence a outra origem.")
-            for n, hh in meta["arquivos"].items():
-                if sha256_bytes(z.read(n)) != hh:
-                    sys.exit(f"ERRO DE INTEGRIDADE no pacote: {n}")
-            (dir_i / "paginas").mkdir(parents=True, exist_ok=True)
-            for n in meta["arquivos"]:
-                alvo = (dir_i / n).resolve()
-                if dir_i.resolve() not in alvo.parents:
-                    sys.exit(f"ERRO: caminho inválido no pacote: {n}")
-                alvo.write_bytes(z.read(n))
-        print(f"[ok] pacote de backup íntegro ({len(meta['arquivos'])} arquivos, criado em {meta['criado_em']})")
+        n = _extrair_do_pacote(a.slug, reg, Path(a.backup), h)
+        print(f"[ok] pacote de backup íntegro ({n} arquivos)")
         man = json.loads((dir_i / "manifest.json").read_text(encoding="utf-8"))
     else:
         print("[!] sem pacote de backup: reindexando por OCR (exige tesseract; a conferência técnica "
@@ -361,7 +438,10 @@ def main() -> None:
     s = sub.add_parser("empacotar"); s.add_argument("slug"); s.add_argument("saida"); s.set_defaults(f=cmd_empacotar)
     s = sub.add_parser("registrar-backup"); s.add_argument("slug"); s.add_argument("pacote")
     s.add_argument("--drive-id", required=True); s.add_argument("--titulo", required=True); s.set_defaults(f=cmd_registrar_backup)
-    s = sub.add_parser("restaurar"); s.add_argument("slug"); s.add_argument("--origem", required=True)
+    s = sub.add_parser("empacotar-lote"); s.add_argument("saida"); s.add_argument("slugs", nargs="+"); s.set_defaults(f=cmd_empacotar_lote)
+    s = sub.add_parser("registrar-backup-lote"); s.add_argument("pacote")
+    s.add_argument("--drive-id", required=True); s.add_argument("--titulo", required=True); s.set_defaults(f=cmd_registrar_backup_lote)
+    s = sub.add_parser("restaurar"); s.add_argument("slug"); s.add_argument("--origem")
     s.add_argument("--backup"); s.set_defaults(f=cmd_restaurar)
     s = sub.add_parser("status-conferencia"); s.add_argument("slug"); s.set_defaults(f=cmd_status_conferencia)
     a = ap.parse_args()
