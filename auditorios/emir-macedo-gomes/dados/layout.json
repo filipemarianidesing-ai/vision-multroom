@@ -4240,21 +4240,21 @@
      "tipo": "ret",
      "pts": [
       [
-       -2.5,
-       -3.08
+       -2.0,
+       -6.04
       ],
       [
-       2.5,
-       -2.92
+       2.0,
+       -5.88
       ]
      ],
      "cor": "video",
      "opacidade": 1.0,
      "espessura": 1.6,
-     "tag": "PAINEL LED 5,00 × 2,81 m (P2,6–2,9)",
+     "tag": "PAINEL LED 4,00 × 3,00 m motorizado (P2,9)",
      "tag_desloc": [
-      -80,
-      -10
+      -90,
+      16
      ]
     },
     {
@@ -4472,7 +4472,7 @@
     [
      "video",
      "ret",
-     "Painel LED 5,00 × 2,81 m (16:9), pitch 2,6–2,9 mm, sobre estrutura própria apoiada no piso do palco, 3,0 m atrás da borda; base a 1,00 m do piso do palco."
+     "Painel LED 4,00 × 3,00 m (8 × 6 gabinetes de 0,50 m), pitch 2,9 mm, na parede do fundo do palco, com 2 talhas elétricas e guias para subir e descer."
     ],
     [
      "video",
@@ -4492,7 +4492,7 @@
    ],
    "notas": [
     "Altura útil mínima pela regra 1/8 da última fileira (19,4 m): 2,42 m. Proposta 2,81 m (≈ 1/7). Texto mínimo recomendado nos slides: ≈ 4–5 cm de altura de letra na tela.",
-    "P2,6 em 5,00 × 2,81 m ≈ 1920 × 1080 px nativos (Full HD). P2,9 reduz custo com 1724 × 969 px.",
+    "1ª fileira a ≈ 8,4 m e última a ≈ 22,4 m da tela: altura de 3,00 m atende a regra de 1/8 (≥ 2,8 m). P2,9 dá ≈ 1379 × 1034 px; P2,6 ≈ 1538 × 1153 px. O formato é 4:3: conteúdo 16:9 ocupa 4,00 × 2,25 m (faixas pretas em cima e embaixo).",
     "Consumo médio ≈ 2,8 kW e máximo ≈ 8,4 kW; peso ≈ 420 kg + estrutura — validar com fabricante e estrutural.",
     "Posição a 3,0 m da borda preserva área de apresentação à frente; para teatro, avaliar trilho/estrutura móvel ou LED no fundo do palco (exigiria ≈ 5,5 × 3,1 m).",
     "Projeção (alternativa): laser ≈ 9.000 lm efetivos na mesma tela, exige controle de luz ambiente (janelas laterais) e tem menor contraste com luz acesa."
@@ -5654,12 +5654,12 @@
      "tipo": "ret",
      "pts": [
       [
-       -2.5,
-       -3.08
+       -2.0,
+       -6.04
       ],
       [
-       2.5,
-       -2.92
+       2.0,
+       -5.88
       ]
      ],
      "cor": "video",
@@ -8133,20 +8133,20 @@
      "tipo": "ret",
      "pts": [
       [
-       -2.5,
-       -3.08
+       -2.0,
+       -6.04
       ],
       [
-       2.5,
-       -2.92
+       2.0,
+       -5.88
       ]
      ],
      "cor": "video",
      "opacidade": 0.9,
-     "tag": "LED: circuito dedicado (trifásico a confirmar)",
+     "tag": "LED + talhas: circuitos dedicados",
      "tag_desloc": [
-      -100,
-      -10
+      -80,
+      16
      ]
     },
     {

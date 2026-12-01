@@ -99,10 +99,10 @@ Metas DIN 18041 (500–1000 Hz, ocupado): A1 música 1.63 s; A2 fala/palestra 1.
 
 ## 6. Imagem — painel LED x projeção
 
-- Regra 1/6 da distância da última fileira (19.4 m): altura útil ≥ 3.23 m → 16:9 = 5.75 × 3.23 m.
-- Regra 1/8 da distância da última fileira (19.4 m): altura útil ≥ 2.42 m → 16:9 = 4.31 × 2.42 m.
-- LED 5.00 × 2.81 m, pitch 2.6 mm → 1923 × 1081 px; distância mínima confortável ≈ 2.6–3.9 m (1ª fileira a 5.4 m).
-- LED 5.00 × 2.81 m, pitch 2.9 mm → 1724 × 969 px; distância mínima confortável ≈ 2.9–4.3 m (1ª fileira a 5.4 m).
-- LED 5.00 × 2.81 m, pitch 3.9 mm → 1282 × 721 px; distância mínima confortável ≈ 3.9–5.8 m (1ª fileira a 5.4 m).
-- Área 14.1 m²; consumo típico médio 2.8 kW, máximo 8.4 kW; peso ≈ 422 kg + estrutura (confirmar com fabricante).
-- Projeção na mesma área: para 200 cd/m² na tela (ganho 1.0) → ≈ 8.828 lm efetivos (com controle de luz ambiente).
+- Regra 1/6 da distância da última fileira (22.3 m): altura útil ≥ 3.72 m → 16:9 = 6.62 × 3.72 m.
+- Regra 1/8 da distância da última fileira (22.3 m): altura útil ≥ 2.79 m → 16:9 = 4.97 × 2.79 m.
+- LED 4.00 × 3.00 m, pitch 2.6 mm → 1538 × 1154 px; distância mínima confortável ≈ 2.6–3.9 m (1ª fileira a 8.3 m).
+- LED 4.00 × 3.00 m, pitch 2.9 mm → 1379 × 1034 px; distância mínima confortável ≈ 2.9–4.3 m (1ª fileira a 8.3 m).
+- LED 4.00 × 3.00 m, pitch 3.9 mm → 1026 × 769 px; distância mínima confortável ≈ 3.9–5.8 m (1ª fileira a 8.3 m).
+- Área 12.0 m²; consumo típico médio 2.4 kW, máximo 7.2 kW; peso ≈ 360 kg + estrutura (confirmar com fabricante).
+- Projeção na mesma área: para 200 cd/m² na tela (ganho 1.0) → ≈ 7.540 lm efetivos (com controle de luz ambiente).

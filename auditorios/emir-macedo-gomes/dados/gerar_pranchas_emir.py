@@ -165,7 +165,7 @@ som.append(T(7.0, 7.0, "LATERAL", cor="som", tam=6.5, negrito=True))
 
 # ---------------- VÍDEO
 vid = []
-vid.append(R(-2.5, -3.08, 2.5, -2.92, cor="video", opacidade=1.0, espessura=1.6, tag="PAINEL LED 5,00 × 2,81 m (P2,6–2,9)", tag_desloc=[-80, -10]))
+vid.append(R(-2.0, -6.04, 2.0, -5.88, cor="video", opacidade=1.0, espessura=1.6, tag="PAINEL LED 4,00 × 3,00 m motorizado (P2,9)", tag_desloc=[-90, 16]))
 for s in (-1, 1):
     vid.append(L([[s * 2.5, -3.0], [s * (2.5 + 21.6 * math.tan(math.radians(60))) * 0 + s * 13.0, 19.0 - 0.0]], cor="video", espessura=0.6, tracejado=True))
 vid.append(T(-8.8, 13.5, "limite de visada lateral ±60°", cor="video", tam=5.8))
@@ -199,7 +199,7 @@ luz.append(T(-6.2, -5.4, "TORRES (luz cruzada) dentro do leque", cor="luz", tam=
 luz.append(T(-5.6, -6.3, "Cenário/moving heads (completo) na vara PALCO-2", cor="luz", tam=5.8))
 luz.append(R(0.80, 15.80, 2.85, 16.62, cor="luz", opacidade=0.5, tag="FOH: mesa DMX", tag_desloc=[-30, -16]))
 luz.append(R(-8.4, -1.5, -7.8, -2.2, cor="luz", opacidade=0.9, tag="SPLITTER DMX / QD-LUZ", tag_desloc=[-20, 30]))
-luz.append(R(-2.5, -3.08, 2.5, -2.92, cor="video", opacidade=0.9))
+luz.append(R(-2.0, -6.04, 2.0, -5.88, cor="video", opacidade=0.9))
 luz.append(T(-4.0, 12.5, "Luz de plateia existente → controlada por DMX (dimmer/relé)", cor="luz", tam=6.2, negrito=True))
 luz.append(T(-5.0, 6.0, "Ângulo 40–50° sobre a área frontal; ajustar posição da vara ao pé-direito", cor="luz", tam=6))
 
@@ -250,7 +250,7 @@ inf.append(R(-7.2, -1.5, -6.6, -2.2, cor="infra", opacidade=0.9, tag="RACK AV", 
 inf.append(R(-8.4, -1.5, -7.8, -2.2, cor="alerta", opacidade=0.8, tag="QD-AV (novo)", tag_desloc=[-52, 22]))
 for (x, y, n) in [(-3.5, -0.55, "CP1"), (3.5, -0.55, "CP2"), (0, -6.2, "CP3"), (-5.6, -4.5, "CP4")]:
     inf.append(C(x, y, raio_m=0.22, cor="infra", tag=n, tag_desloc=[4, -4]))
-inf.append(R(-2.5, -3.08, 2.5, -2.92, cor="video", opacidade=0.9, tag="LED: circuito dedicado (trifásico a confirmar)", tag_desloc=[-100, -10]))
+inf.append(R(-2.0, -6.04, 2.0, -5.88, cor="video", opacidade=0.9, tag="LED + talhas: circuitos dedicados", tag_desloc=[-80, 16]))
 inf.append(L([[-8.1, -1.9], [-8.1, -3.0], [-2.5, -3.0]], cor="alerta", espessura=1.0, tracejado=True))
 inf.append(L([[-8.1, -1.9], [-6.0, 3.0]], cor="luz", espessura=0.8, tracejado=True))
 inf.append(L([[-8.1, -1.9], [-5.8, -1.9]], cor="luz", espessura=0.8, tracejado=True))
@@ -304,14 +304,14 @@ layout = {"pranchas": [
     {"codigo": "VID-01", "titulo": "Imagem — painel LED e pontos de vídeo", "descricao": "Painel LED no palco, visibilidade, pontos de conexão e alternativa por projeção",
      "itens": vid,
      "legenda": LEG_BASE + [
-        ("video", "ret", "Painel LED 5,00 × 2,81 m (16:9), pitch 2,6–2,9 mm, sobre estrutura própria apoiada no piso do palco, 3,0 m atrás da borda; base a 1,00 m do piso do palco."),
+        ("video", "ret", "Painel LED 4,00 × 3,00 m (8 × 6 gabinetes de 0,50 m), pitch 2,9 mm, na parede do fundo do palco, com 2 talhas elétricas e guias para subir e descer."),
         ("video", "trac", "Limite de visada lateral (±60° do eixo da tela)."),
         ("video", "ret", "Monitor de retorno para o apresentador e púlpito com HDMI/USB-C."),
         ("infra", "circ", "Pontos de vídeo no palco (CP1/CP2) ligados ao rack por HDBaseT/fibra."),
      ],
      "notas": [
         "Altura útil mínima pela regra 1/8 da última fileira (19,4 m): 2,42 m. Proposta 2,81 m (≈ 1/7). Texto mínimo recomendado nos slides: ≈ 4–5 cm de altura de letra na tela.",
-        "P2,6 em 5,00 × 2,81 m ≈ 1920 × 1080 px nativos (Full HD). P2,9 reduz custo com 1724 × 969 px.",
+        "1ª fileira a ≈ 8,4 m e última a ≈ 22,4 m da tela: altura de 3,00 m atende a regra de 1/8 (≥ 2,8 m). P2,9 dá ≈ 1379 × 1034 px; P2,6 ≈ 1538 × 1153 px. O formato é 4:3: conteúdo 16:9 ocupa 4,00 × 2,25 m (faixas pretas em cima e embaixo).",
         "Consumo médio ≈ 2,8 kW e máximo ≈ 8,4 kW; peso ≈ 420 kg + estrutura — validar com fabricante e estrutural.",
         "Posição a 3,0 m da borda preserva área de apresentação à frente; para teatro, avaliar trilho/estrutura móvel ou LED no fundo do palco (exigiria ≈ 5,5 × 3,1 m).",
         "Projeção (alternativa): laser ≈ 9.000 lm efetivos na mesma tela, exige controle de luz ambiente (janelas laterais) e tem menor contraste com luz acesa.",
@@ -418,8 +418,8 @@ for i, yf in enumerate(ROW_FRONT):
 s = pg.new_shape(); s.draw_circle(foco, 3); s.finish(color=G.hexrgb("alerta"), fill=G.hexrgb("alerta")); s.commit()
 p.texto(pymupdf.Point(foco.x - 120, foco.y - 6), "ponto focal: 0,40 m acima do piso do palco", size=6.5, cor="alerta")
 # LED
-s = pg.new_shape(); s.draw_rect(pymupdf.Rect(Q(-3.08, 4.81), Q(-2.92, 2.0))); s.finish(color=G.hexrgb("video"), fill=G.hexrgb("video"), width=1); s.commit()
-p.texto(Q(-6.6, 5.0), "LED 2,81 m (base +1,00 do palco)", size=6.5, cor="video")
+s = pg.new_shape(); s.draw_rect(pymupdf.Rect(Q(-6.04, 4.6), Q(-5.88, 1.6))); s.finish(color=G.hexrgb("video"), fill=G.hexrgb("video"), width=1); s.commit()
+p.texto(Q(-6.9, 5.0), "LED 3,00 m no fundo do palco (motorizado)", size=6.5, cor="video")
 # coluna PA (projeção no corte)
 s = pg.new_shape(); s.draw_rect(pymupdf.Rect(Q(-0.55, 5.0), Q(-0.25, 3.64))); s.finish(color=G.hexrgb("som"), fill=G.hexrgb("som"), width=1); s.commit()
 p.texto(Q(-0.2, 5.15), "Line Bonsai (suspenso)", size=6.5, cor="som")
@@ -516,7 +516,7 @@ for i, (t, s_) in enumerate(fontes):
     G.seta(pg, (200, 140 + i * 85), (280, 320), cor="video")
 G.caixa(pg, B(280, 220, 460, 420), "SELETOR / SWITCHER", "matriz HDMI/HDBaseT com escalonamento; seleção por botão: PÚLPITO · FOH · AUX · CÂMERA", cor="video", fill=0.2)
 G.caixa(pg, B(520, 220, 680, 420), "PROCESSADORA LED", "recebe 1920×1080, escala para o painel, ajusta brilho por cena", cor="video", fill=0.2)
-G.caixa(pg, B(740, 160, 840, 300), "PAINEL LED", "5,00 × 2,81 m", cor="video", fill=0.3)
+G.caixa(pg, B(740, 160, 840, 300), "PAINEL LED", "4,00 × 3,00 m · fundo do palco · talhas elétricas", cor="video", fill=0.3)
 G.caixa(pg, B(740, 340, 840, 460), "MONITOR DE RETORNO", "palco (apresentador)", cor="video")
 G.caixa(pg, B(520, 480, 680, 580), "ÁUDIO DO VÍDEO", "de-embedder → mesa de som", cor="som")
 G.seta(pg, (460, 320), (520, 320), cor="video", txt="HDBaseT/fibra")

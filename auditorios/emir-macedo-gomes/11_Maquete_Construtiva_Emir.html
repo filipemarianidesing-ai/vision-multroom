@@ -156,8 +156,8 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
       s: '<ul><li>Poltrona estofada, encosto alto, assento rebatível por mola/contrapeso</li><li>Braço compartilhado, prancheta escamoteável opcional</li><li>Fixação no patamar com chumbador</li><li>6 espaços P.C.R. + 6 assentos reservados (Dec. 5.296/2004)</li></ul>' },
     { n: 'Acústica', t: '<strong>Etapa 6:</strong> difusores de madeira no fundo, painéis absorventes em tecido, madeira ripada nas faces refletoras do dente de serra, cortinas e nuvens.',
       s: '<ul><li>Difusor QRD em madeira (N = 7) no centro da parede do fundo, ≈ 4,0 × 2,4 m</li><li>Painéis em lã mineral 50 mm revestidos de tecido, nas paredes laterais e no fundo</li><li>Ripado de madeira nas faces do dente de serra voltadas ao palco (refletoras)</li><li>Nuvens acústicas no teto · cortinas em veludo no palco</li></ul>' },
-    { n: 'Som, LED e luz', t: '<strong>Etapa 7:</strong> Line Bonsai suspenso (2 × 8 caixas), 2 subwoofers 18" no chão, painel LED 5,00 × 2,81 m, varas de luz e posição de operação.',
-      s: '<ul><li>Line Bonsai: inclinações 10° a 32° por caixa (pré-ajuste)</li><li>Subwoofers 18" junto ao palco, desligáveis na palestra</li><li>Painel LED P2,6–2,9 em estrutura própria</li><li>Varas de luz LED com controle DMX</li></ul>' },
+    { n: 'Som, LED e luz', t: '<strong>Etapa 7:</strong> Line Bonsai suspenso (2 × 8 caixas), 2 subwoofers 18" no chão, painel LED 4,00 × 3,00 m motorizado no fundo do palco, varas de luz e posição de operação.',
+      s: '<ul><li>Line Bonsai: inclinações 10° a 32° por caixa (pré-ajuste)</li><li>Subwoofers 18" junto ao palco, desligáveis na palestra</li><li>Painel LED 4,00 × 3,00 m (P2,9) na parede do fundo do palco, com 2 talhas elétricas para subir e descer</li><li>Varas de luz LED com controle DMX</li></ul>' },
   ];
   let etapa = ETAPAS.length - 1;
 
@@ -440,7 +440,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     const m = new THREE.Mesh(geo, mat(cor, { side: THREE.DoubleSide, roughness: 1 }));
     m.position.set((x0 + x1) / 2, (y0 + y1) / 2, z); m.castShadow = true; g.add(m); return m;
   }
-  cortina(-3.0, 3.0, -6.1, 1.0, PE - 0.2, 0x15161A, g6);
+  cortina(-3.0, 3.0, -6.18, 1.0, PE - 0.2, 0x15161A, g6);
   [-1, 1].forEach(s => { [[-2.6, 4.05], [-4.0, 3.35]].forEach(([z, hw]) => { const c = cortina(s * (hw - 1.1), s * hw, z, 1.0, PE - 0.2, 0x15161A, g6); }); });
   [-1, 1].forEach(s => cortina(s * 4.5, s * 3.3, -0.85, 1.0, 4.6, 0x7A1E2B, g6));
   cortina(-4.5, 4.5, -0.85, 4.0, 4.6, 0x7A1E2B, g6);
@@ -452,10 +452,19 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   gr.addColorStop(0, '#103B66'); gr.addColorStop(1, '#0E7A5E'); cx.fillStyle = gr; cx.fillRect(0, 0, 1024, 576);
   cx.fillStyle = '#F7F5F0'; cx.font = 'bold 64px Arial'; cx.textAlign = 'center'; cx.fillText('EEEM Emir de Macedo Gomes', 512, 260);
   cx.font = '40px Arial'; cx.fillStyle = '#F2A541'; cx.fillText('Auditório', 512, 340);
-  const led = new THREE.Mesh(new THREE.PlaneGeometry(5.0, 2.81), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(cv) }));
-  led.position.set(0, 3.405, -3.0); g7.add(led);
-  caixa(5.1, 2.9, 0.12, 0, 3.405, -3.08, mat(0x111418), g7);
-  [-2.2, 2.2].forEach(x => caixa(0.08, 2.0, 0.6, x, 2.0, -3.2, mat(0x333842, { metalness: 0.6 }), g7));
+  const texLed = new THREE.CanvasTexture(cv);
+  // painel LED 4,00 × 3,00 m na parede do fundo do palco, com 2 talhas elétricas (sobe e desce)
+  const ledGeo = new THREE.PlaneGeometry(4.0, 3.0);
+  const led = new THREE.Mesh(ledGeo, new THREE.MeshBasicMaterial({ map: texLed }));
+  led.position.set(0, 1.0 + 0.6 + 1.5, -5.95); g7.add(led);
+  caixa(4.1, 3.1, 0.12, 0, 1.0 + 0.6 + 1.5, -6.02, mat(0x111418), g7);
+  [-2.15, 2.15].forEach(x => {   // guias na parede
+    caixa(0.06, 4.2, 0.06, x, 1.0 + 2.1, -6.10, mat(0x6B7280, { metalness: 0.6 }), g7);
+  });
+  [-1.5, 1.5].forEach(x => {     // talhas elétricas + cabos
+    caixa(0.35, 0.3, 0.3, x, PE - 0.2, -6.0, mat(0x2B2F36, { metalness: 0.4 }), g7);
+    g7.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(x, PE - 0.35, -6.0), new THREE.Vector3(x, 1.0 + 0.6 + 3.05, -6.0)]), new THREE.LineBasicMaterial({ color: 0x9aa7bd })));
+  });
   const mVara = mat(0x8A8F99, { metalness: 0.6, roughness: 0.4 }), mRefl = mat(0x222428, { metalness: 0.4 });
   [[3.0, 12.0, 4.9], [-1.9, 8.2, 5.0], [-3.6, 6.4, 5.0]].forEach(([z, L, y]) => {
     const v = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, L, 8), mVara); v.rotation.z = Math.PI / 2; v.position.set(0, y, z); g7.add(v);
@@ -560,7 +569,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     { l: 6, p: [0, 3.2, -6.0], t: 'Cortinas do palco', d: 'Cortina de fundo, pernas e boca de cena em veludo, acompanhando o leque do palco.' },
     { l: 7, p: [-5.2, 4.4, -0.3], t: 'Line Bonsai suspenso', d: 'Duas colunas de 8 caixas penduradas no teto. Cada caixa aponta para uma faixa da plateia, da 1ª à 15ª fileira.' },
     { l: 7, p: [3.6, 0.85, 0.42], t: 'Subwoofer 18"', d: 'Dois subwoofers no chão, junto ao palco: graves para música e formaturas, desligados na palestra.' },
-    { l: 7, p: [0, 4.95, -3.0], t: 'Painel de LED 5,00 × 2,81 m', d: 'Imagem Full HD visível com a luz acesa, para apresentações, vídeos e formaturas.' },
+    { l: 7, p: [0, 4.75, -5.95], t: 'Painel de LED 4,00 × 3,00 m', d: 'Na parede do fundo do palco, com duas talhas elétricas que sobem e descem o painel. Libera o palco para apresentações e teatro e facilita a manutenção.' },
     { l: 7, p: [0, 4.75, -1.9], t: 'Varas de luz com DMX', d: 'Refletores LED em varas, com cenas prontas: palestra, cerimônia, apresentação e vídeo.' },
     { l: 7, p: [1.8, 1.6, 16.25], t: 'Operação', d: 'Mesa de som, luz e vídeo na fileira 15, ao lado do corredor central, no lugar de 3 poltronas: visão e escuta da plateia, sem ocupar corredores.' },
   ];

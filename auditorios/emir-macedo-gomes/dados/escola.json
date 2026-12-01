@@ -259,9 +259,9 @@
     "delay_altura_m": 3.5
   },
   "video": {
-    "recuo_tela_em_relacao_borda_palco_m": 3.0,
-    "led_largura_m": 5.0,
-    "led_altura_m": 2.81,
+    "recuo_tela_em_relacao_borda_palco_m": 5.95,
+    "led_largura_m": 4.0,
+    "led_altura_m": 3.0,
     "pitches_mm": [
       2.6,
       2.9,
@@ -271,7 +271,8 @@
     "consumo_max_w_m2": 600,
     "peso_kg_m2": 30,
     "projecao_luminancia_alvo_cd_m2": 200,
-    "projecao_ganho_tela": 1.0
+    "projecao_ganho_tela": 1.0,
+    "posicao": "parede do fundo do palco, motorizado (2 talhas)"
   },
   "paredes_superiores": {
     "_nota": "Projeção 'PAREDE SUP.' da base: plateia em dente de serra; palco em leque. Coordenadas em metros (x eixo do palco, + = direita da planta; y = distância à borda do palco). Vértices completos em gerar_pranchas_emir.py (ZZ_E/ZZ_D/PALCO_SUP).",

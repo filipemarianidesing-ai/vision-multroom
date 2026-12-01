@@ -108,7 +108,7 @@ body:not(.limpo) #btAbrir { display: none; }
   <span><i style="background:#8E2236"></i>Corredor central 1,50 m (formatura)</span>
   <span><i style="background:#D9558B"></i>Superfície absorvente</span>
   <span><i style="background:#9C6B3C"></i>Face refletora (voltada ao palco)</span>
-  <span><i style="background:#3FD39A"></i>Painel LED 5,00 × 2,81 m</span>
+  <span><i style="background:#3FD39A"></i>Painel LED 4,00 × 3,00 m (fundo do palco, motorizado)</span>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -276,9 +276,18 @@ body:not(.limpo) #btAbrir { display: none; }
   cx.fillText('EEEM Emir de Macedo Gomes', 512, 260); cx.font = '40px Arial'; cx.fillStyle = '#F0A04B';
   cx.fillText('Formatura 2027', 512, 340);
   const tex = new THREE.CanvasTexture(cv);
-  const led = new THREE.Mesh(new THREE.PlaneGeometry(5.0, 2.81), new THREE.MeshBasicMaterial({ map: tex }));
-  led.position.set(0, 1.0 + 1.0 + 1.405, -3.0); G.luz.add(led);
-  caixa(5.1, 2.9, 0.12, 0, 3.405, -3.08, mat(0x111418), G.luz);
+  // painel LED 4,00 × 3,00 m na parede do fundo do palco, com 2 talhas elétricas (sobe e desce)
+  const ledGeo = new THREE.PlaneGeometry(4.0, 3.0);
+  const led = new THREE.Mesh(ledGeo, new THREE.MeshBasicMaterial({ map: tex }));
+  led.position.set(0, 1.0 + 0.6 + 1.5, -5.95); G.luz.add(led);
+  caixa(4.1, 3.1, 0.12, 0, 1.0 + 0.6 + 1.5, -6.02, mat(0x111418), G.luz);
+  [-2.15, 2.15].forEach(x => {   // guias na parede
+    caixa(0.06, 4.2, 0.06, x, 1.0 + 2.1, -6.10, mat(0x6B7280, { metalness: 0.6 }), G.luz);
+  });
+  [-1.5, 1.5].forEach(x => {     // talhas elétricas + cabos
+    caixa(0.35, 0.3, 0.3, x, PE_DIREITO - 0.2, -6.0, mat(0x2B2F36, { metalness: 0.4 }), G.luz);
+    G.luz.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(x, PE_DIREITO - 0.35, -6.0), new THREE.Vector3(x, 1.0 + 0.6 + 3.05, -6.0)]), new THREE.LineBasicMaterial({ color: 0x9aa7bd })));
+  });
   const mVara = mat(0x8A8F99, { metalness: 0.6, roughness: 0.4 }), mRefl = mat(0x222428, { metalness: 0.4 });
   [[3.0, 12.0, 4.9], [-1.9, 8.2, 5.0], [-3.6, 6.4, 5.0]].forEach(([z, L, y]) => {
     const v = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, L, 8), mVara);
