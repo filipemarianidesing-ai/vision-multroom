@@ -256,9 +256,9 @@ body:not(.limpo) #btAbrir { display: none; }
   // cobrem todo o perímetro acima da altura das janelas: paredes laterais (inferior + dente de serra) e parede do fundo
   const H_JAN = 2.20;   // topo das janelas — hipótese, medir na vistoria
   function difusoresDiamante(grp, PE_TOPO) {
-    const T = 0.60, up = new THREE.Vector3(0, 1, 0), centro = new THREE.Vector3(0, 0, 8);
-    const geo = new THREE.ConeGeometry(T / 2, 0.10, 4, 1);
-    const tons = [0x3B4458, 0x4C5872, 0x2F3648].map(c => new THREE.MeshStandardMaterial({ color: c, roughness: 1, metalness: 0 }));
+    const TU = 1.20, TV = 0.60, up = new THREE.Vector3(0, 1, 0), centro = new THREE.Vector3(0, 0, 8);
+    const geo = new THREE.ConeGeometry(Math.SQRT1_2, 0.14, 4, 1); geo.rotateY(Math.PI / 4);   // placa retangular: base alinhada às bordas, 4 facetas em diamante
+    const tons = [0x3B4458, 0x4C5872, 0x2F3648].map(c => new THREE.MeshStandardMaterial({ color: c, roughness: 1, metalness: 0, flatShading: true }));
     const fundoMat = new THREE.MeshStandardMaterial({ color: 0x252A38, roughness: 1 });
     const listas = [[], [], []];
     function face(a, b, z0, z1) {
@@ -268,12 +268,12 @@ body:not(.limpo) #btAbrir { display: none; }
       let n = new THREE.Vector3(-t.z, 0, t.x); if (n.dot(centro.clone().sub(mid)) < 0) n.negate();
       const v = new THREE.Vector3().crossVectors(t, n);
       const base = new THREE.Matrix4().makeBasis(t, n, v);
-      const nu = Math.max(1, Math.round(L / T)), nv = Math.max(1, Math.round((z1 - z0) / T)), du = L / nu, dv = (z1 - z0) / nv;
+      const nu = Math.max(1, Math.round(L / TU)), nv = Math.max(1, Math.round((z1 - z0) / TV)), du = L / nu, dv = (z1 - z0) / nv;
       const back = new THREE.Mesh(new THREE.BoxGeometry(L, z1 - z0, 0.025), fundoMat);
       back.position.set(mid.x + n.x * 0.02, (z0 + z1) / 2, mid.z + n.z * 0.02); back.rotation.y = -Math.atan2(dz, dx); grp.add(back);
       for (let i = 0; i < nu; i++) for (let j = 0; j < nv; j++) {
         const p = new THREE.Vector3(a[0] + dx * (i + 0.5) / nu, z0 + dv * (j + 0.5), a[1] + dz * (i + 0.5) / nu).addScaledVector(n, 0.08);
-        const m = base.clone().scale(new THREE.Vector3(du / T, 1, dv / T)); m.setPosition(p);
+        const m = base.clone().scale(new THREE.Vector3(du * 0.97, 1, dv * 0.95)); m.setPosition(p);
         listas[(i + 2 * j) % 3].push(m);
       }
     }

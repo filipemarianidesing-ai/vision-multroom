@@ -154,8 +154,8 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
       s: '<ul><li>Carpete em placas, náilon, tráfego intenso, classe de reação ao fogo exigida pelo CBMES</li><li>Faixa antiderrapante contrastante na borda de cada patamar</li><li>Corrimão duplo em aço inox (0,70 e 0,92 m) nas rampas</li><li>Guarda-corpo de vidro laminado no fundo (NBR 14718)</li></ul>' },
     { n: 'Poltronas', t: '<strong>Etapa 5:</strong> poltronas estofadas com assento rebatível, fixadas no patamar, e 6 espaços para cadeira de rodas. Use “Rebater assentos” para ver a passagem livre.',
       s: '<ul><li>Poltrona estofada, encosto alto, assento rebatível por mola/contrapeso</li><li>Braço compartilhado, prancheta escamoteável opcional</li><li>Fixação no patamar com chumbador</li><li>6 espaços P.C.R. + 6 assentos reservados (Dec. 5.296/2004)</li></ul>' },
-    { n: 'Acústica', t: '<strong>Etapa 6:</strong> difusores em placas diamante de espuma revestida de tecido acústico em todo o perímetro acima das janelas (laterais e fundo), nuvens no teto e cortinas no palco.',
-      s: '<ul><li>Placas difusoras com facetas em diamante (≈ 60 × 60 cm), espuma acústica com classe de reação ao fogo exigida pelo CBMES, revestida de tecido acústico</li><li>Em todo o perímetro acima das janelas: paredes laterais (inferior e dente de serra) e parede do fundo, até o forro — ≈ 215 m²</li><li>Nuvens acústicas no teto · cortinas em veludo no palco</li></ul>' },
+    { n: 'Acústica', t: '<strong>Etapa 6:</strong> difusores em placas retangulares com facetas em diamante de espuma revestida de tecido acústico em todo o perímetro acima das janelas (laterais e fundo), nuvens no teto e cortinas no palco.',
+      s: '<ul><li>Placas difusoras retangulares ≈ 120 × 60 cm, com facetas em diamante, espuma acústica com classe de reação ao fogo exigida pelo CBMES, revestida de tecido acústico</li><li>Em todo o perímetro acima das janelas: paredes laterais (inferior e dente de serra) e parede do fundo, até o forro — ≈ 215 m²</li><li>Nuvens acústicas no teto · cortinas em veludo no palco</li></ul>' },
     { n: 'Som, LED e luz', t: '<strong>Etapa 7:</strong> Line Bonsai suspenso (2 × 8 caixas), 2 subwoofers 18" no chão, painel LED 4,00 × 3,00 m motorizado no fundo do palco, varas de luz e posição de operação.',
       s: '<ul><li>Line Bonsai: inclinações 10° a 32° por caixa (pré-ajuste)</li><li>Subwoofers 18" junto ao palco, desligáveis na palestra</li><li>Painel LED 4,00 × 3,00 m (P2,9) na parede do fundo do palco, com 2 talhas elétricas para subir e descer</li><li>Varas de luz LED com controle DMX</li></ul>' },
   ];
@@ -403,9 +403,9 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   // cobrem todo o perímetro acima da altura das janelas: paredes laterais (inferior + dente de serra) e parede do fundo
   const H_JAN = 2.20;   // topo das janelas — hipótese, medir na vistoria
   function difusoresDiamante(grp, PE_TOPO) {
-    const T = 0.60, up = new THREE.Vector3(0, 1, 0), centro = new THREE.Vector3(0, 0, 8);
-    const geo = new THREE.ConeGeometry(T / 2, 0.10, 4, 1);
-    const tons = [0x3B4458, 0x4C5872, 0x2F3648].map(c => new THREE.MeshStandardMaterial({ color: c, roughness: 1, metalness: 0 }));
+    const TU = 1.20, TV = 0.60, up = new THREE.Vector3(0, 1, 0), centro = new THREE.Vector3(0, 0, 8);
+    const geo = new THREE.ConeGeometry(Math.SQRT1_2, 0.14, 4, 1); geo.rotateY(Math.PI / 4);   // placa retangular: base alinhada às bordas, 4 facetas em diamante
+    const tons = [0x3B4458, 0x4C5872, 0x2F3648].map(c => new THREE.MeshStandardMaterial({ color: c, roughness: 1, metalness: 0, flatShading: true }));
     const fundoMat = new THREE.MeshStandardMaterial({ color: 0x252A38, roughness: 1 });
     const listas = [[], [], []];
     function face(a, b, z0, z1) {
@@ -415,12 +415,12 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
       let n = new THREE.Vector3(-t.z, 0, t.x); if (n.dot(centro.clone().sub(mid)) < 0) n.negate();
       const v = new THREE.Vector3().crossVectors(t, n);
       const base = new THREE.Matrix4().makeBasis(t, n, v);
-      const nu = Math.max(1, Math.round(L / T)), nv = Math.max(1, Math.round((z1 - z0) / T)), du = L / nu, dv = (z1 - z0) / nv;
+      const nu = Math.max(1, Math.round(L / TU)), nv = Math.max(1, Math.round((z1 - z0) / TV)), du = L / nu, dv = (z1 - z0) / nv;
       const back = new THREE.Mesh(new THREE.BoxGeometry(L, z1 - z0, 0.025), fundoMat);
       back.position.set(mid.x + n.x * 0.02, (z0 + z1) / 2, mid.z + n.z * 0.02); back.rotation.y = -Math.atan2(dz, dx); grp.add(back);
       for (let i = 0; i < nu; i++) for (let j = 0; j < nv; j++) {
         const p = new THREE.Vector3(a[0] + dx * (i + 0.5) / nu, z0 + dv * (j + 0.5), a[1] + dz * (i + 0.5) / nu).addScaledVector(n, 0.08);
-        const m = base.clone().scale(new THREE.Vector3(du / T, 1, dv / T)); m.setPosition(p);
+        const m = base.clone().scale(new THREE.Vector3(du * 0.97, 1, dv * 0.95)); m.setPosition(p);
         listas[(i + 2 * j) % 3].push(m);
       }
     }

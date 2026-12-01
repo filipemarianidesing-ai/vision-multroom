@@ -327,7 +327,7 @@ layout = {"pranchas": [
     {"codigo": "ACU-01", "titulo": "Tratamento acústico — placas difusoras diamante", "descricao": "Perímetro acima das janelas (laterais e fundo), cortinas de palco e pontos de vedação",
      "itens": acu,
      "legenda": LEG_BASE + [
-        ("acu", "ret", "Placas difusoras diamante ≈ 60 × 60 cm: espuma acústica 50 mm revestida de tecido, classe de reação ao fogo conforme CBMES — do topo das janelas ao forro."),
+        ("acu", "ret", "Placas difusoras diamante ≈ 120 × 60 cm (retangulares): espuma acústica 50 mm revestida de tecido, classe de reação ao fogo conforme CBMES — do topo das janelas ao forro."),
         ("acu", "trac", "Nuvens/forro acústico — opcional, só se a medição final pedir."),
         ("acu", "linha", "Cortinas de palco: fundo, pernas, bambolinas e boca de cena (veludo pregueado com afastamento)."),
      ],
