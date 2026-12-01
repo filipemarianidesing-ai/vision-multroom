@@ -37,6 +37,11 @@ Consulte `assessoria/referencias/materiais/materiais.json` e use `assessoria/fer
 (`assessoria/modelos/solicitacao-dados-fornecedor.md`). Alegações como "alta performance" ou "reduz ruídos externos"
 não são dado técnico.
 
+## Biblioteca de materiais
+Antes de recomendar um produto/sistema, consulte `assessoria/referencias/biblioteca/mapa-biblioteca.md` e busque nos
+documentos `bib-…` (`buscar.py "termos"`). Dados de catálogo têm conferência pendente: confira na imagem e cite arquivo +
+página; laudos (ex.: IPT) valem mais que folhetos comerciais.
+
 ## Retorno ao coordenador
 Diagnóstico dos caminhos de transmissão (ranking de elos fracos), solução por elemento com detalhes construtivos
 críticos de execução, desempenho esperado classificado [C]/[E] com faixa de incerteza, critérios aplicáveis com fonte

@@ -1,0 +1,3925 @@
+{
+ "_sobre": {
+  "pasta": "DRIVE DE MATERIAIS ACÚSTICOS - 1.0",
+  "drive_folder_id": "14DPrU4mTn9--kLGz3Fm1fAnpcn_mqCZW",
+  "observacao": "Biblioteca de catálogos de fabricantes compartilhada com a Mariani por terceiro. Somente metadados aqui; conteúdo indexado fica fora do git (índice privado)."
+ },
+ "documentos": [
+  {
+   "drive_file_id": "1RlvWV401pd9mmreTrVrKgrypfeG2gI4S",
+   "caminho": "ISOLAMENTO ACÚSTICO/SIKA - ARGAMASSA ACÚSTICA/ME - 160 - Assentamento cerâmico com BAUCRYL COLA ACÚSTICA.pdf",
+   "titulo": "ME - 160 - Assentamento cerâmico com BAUCRYL COLA ACÚSTICA.pdf",
+   "area": "ISOLAMENTO ACÚSTICO",
+   "fabricante": "SIKA - ARGAMASSA ACÚSTICA",
+   "mimeType": "application/pdf",
+   "bytes": 1490224,
+   "sha256": "ad8122f7faa77836a4333ed44f94f0000b65d879e85d6d82d512c877f05baa86",
+   "slug": "bib-sika-argamassa-acu-me-160-assentamento-ceramico-com-baucryl",
+   "paginas": 6,
+   "leitura": {
+    "texto": 6
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1BQX1qpIrEOO17PWxrjV20_XGn1ZBr7pG",
+   "caminho": "ISOLAMENTO ACÚSTICO/SIKA - ARGAMASSA ACÚSTICA/ME - 172 - Isolamento Acústico TIX Aderido sobre Lajes sem Contrapiso.pdf",
+   "titulo": "ME - 172 - Isolamento Acústico TIX Aderido sobre Lajes sem Contrapiso.pdf",
+   "area": "ISOLAMENTO ACÚSTICO",
+   "fabricante": "SIKA - ARGAMASSA ACÚSTICA",
+   "mimeType": "application/pdf",
+   "bytes": 1344512,
+   "sha256": "873c9fbe260a1d01ea5ef34b63a10305b58b52b5196034434deccff0ebfbb6ee",
+   "slug": "bib-sika-argamassa-acu-me-172-isolamento-acustico-tix-aderido-s",
+   "paginas": 5,
+   "leitura": {
+    "texto": 5
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1TVVashIbIht1UkrxoOUu2JXEOOwbmdEy",
+   "caminho": "ISOLAMENTO ACÚSTICO/KNAUF - KCS/STAR Complete ficha tecnica.pdf",
+   "titulo": "STAR Complete ficha tecnica.pdf",
+   "area": "ISOLAMENTO ACÚSTICO",
+   "fabricante": "KNAUF - KCS",
+   "mimeType": "application/pdf",
+   "bytes": 648176,
+   "sha256": "db7c2c75234150f7bf4c50ff6aecd4b023f53f9c3bb61f995c5bdb8acbf0117e",
+   "slug": "bib-knauf-kcs-star-complete-ficha-tecnica",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1CJgm5e9TK5YSZzLoBQLOsehEzlOwj17w",
+   "caminho": "ISOLAMENTO ACÚSTICO/KNAUF - KCS/HERADESIGN Baffle Element Arc ficha tecnica.pdf",
+   "titulo": "HERADESIGN Baffle Element Arc ficha tecnica.pdf",
+   "area": "ISOLAMENTO ACÚSTICO",
+   "fabricante": "KNAUF - KCS",
+   "mimeType": "application/pdf",
+   "bytes": 1943716,
+   "sha256": "e8fd9507acb5f139d840751b1e99bf34bd2a2f125dbde6196972458725180b23",
+   "slug": "bib-knauf-kcs-heradesign-baffle-element-arc-ficha-tecn",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1zfyzoymgjkRa_EheJi_nPxmAGTfOsXnR",
+   "caminho": "ISOLAMENTO ACÚSTICO/KNAUF - KCS/ANTARIS ficha tecnica.pdf",
+   "titulo": "ANTARIS ficha tecnica.pdf",
+   "area": "ISOLAMENTO ACÚSTICO",
+   "fabricante": "KNAUF - KCS",
+   "mimeType": "application/pdf",
+   "bytes": 872108,
+   "sha256": "f03439d72bd48a52467a70078544cb81701f5ff7107c2559145176a4c54ae2be",
+   "slug": "bib-knauf-kcs-antaris-ficha-tecnica",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1rcu7VeR7JWk9rQODwAS-yBvDqFpG6m-m",
+   "caminho": "ISOLAMENTO ACÚSTICO/KNAUF - KCS/AMF THERMATEX Mercure ficha tecnica.pdf",
+   "titulo": "AMF THERMATEX Mercure ficha tecnica.pdf",
+   "area": "ISOLAMENTO ACÚSTICO",
+   "fabricante": "KNAUF - KCS",
+   "mimeType": "application/pdf",
+   "bytes": 1059318,
+   "sha256": "a8b2f89cc8f986584deb7b26392d4f636c1965a11c0fee351cdabfca627cfb51",
+   "slug": "bib-knauf-kcs-amf-thermatex-mercure-ficha-tecnica",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1K00smjwVyEmIxFYoDLyhJrvzQs6bINcz",
+   "caminho": "ISOLAMENTO ACÚSTICO/KNAUF - KCS/AMF THERMATEX dB Acoustic ficha tecnica.pdf",
+   "titulo": "AMF THERMATEX dB Acoustic ficha tecnica.pdf",
+   "area": "ISOLAMENTO ACÚSTICO",
+   "fabricante": "KNAUF - KCS",
+   "mimeType": "application/pdf",
+   "bytes": 779692,
+   "sha256": "e42ae343ec441b8002b189322d964c136d91fbc3a43e1f15018d2cab0c0ede9f",
+   "slug": "bib-knauf-kcs-amf-thermatex-db-acoustic-ficha-tecnica",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "195rBV0CBkUnazT8CewGmTqRm7MAOQpgl",
+   "caminho": "ISOLAMENTO ACÚSTICO/KNAUF - KCS/AMF THERMATEX Acoustic ficha tecnica.pdf",
+   "titulo": "AMF THERMATEX Acoustic ficha tecnica.pdf",
+   "area": "ISOLAMENTO ACÚSTICO",
+   "fabricante": "KNAUF - KCS",
+   "mimeType": "application/pdf",
+   "bytes": 817708,
+   "sha256": "96b85bf70f25387d0751344fde7a0c49e56c504036d503595696160331225eab",
+   "slug": "bib-knauf-kcs-amf-thermatex-acoustic-ficha-tecnica",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1AANo-7L_HdFJVhrGZYDekPhFp5HtUAR2",
+   "caminho": "ISOLAMENTO ACÚSTICO/KNAUF - KCS/SEAMLESS ACOUSTIC CEILING catalogo.pdf",
+   "titulo": "SEAMLESS ACOUSTIC CEILING catalogo.pdf",
+   "area": "ISOLAMENTO ACÚSTICO",
+   "fabricante": "KNAUF - KCS",
+   "mimeType": "application/pdf",
+   "bytes": 1692064,
+   "sha256": "700e94de9812b0ef0c8042f374ad78308774155779d34c6e725d688d9b495afe",
+   "slug": "bib-knauf-kcs-seamless-acoustic-ceiling-catalogo",
+   "paginas": 12,
+   "leitura": {
+    "texto": 12
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1kPovSGFdNtoOuOp9z72QqVBLIVS6TRhq",
+   "caminho": "ISOLAMENTO ACÚSTICO/KNAUF - KCS/SEAMLESS ACOUSTIC CEILING ficha tecnica.pdf",
+   "titulo": "SEAMLESS ACOUSTIC CEILING ficha tecnica.pdf",
+   "area": "ISOLAMENTO ACÚSTICO",
+   "fabricante": "KNAUF - KCS",
+   "mimeType": "application/pdf",
+   "bytes": 327656,
+   "sha256": "4c2e7a9d30238403c914737f2c5ccadc8d7e07287672e9ae1be3831f13dd9774",
+   "slug": "bib-knauf-kcs-seamless-acoustic-ceiling-ficha-tecnica",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1Sb-dOET-hdACvQqR1g33yZzq7mrtBSco",
+   "caminho": "ISOLAMENTO ACÚSTICO/KNAUF - KCS/ADAGIO Acoustic+ ficha tecnica.pdf",
+   "titulo": "ADAGIO Acoustic+ ficha tecnica.pdf",
+   "area": "ISOLAMENTO ACÚSTICO",
+   "fabricante": "KNAUF - KCS",
+   "mimeType": "application/pdf",
+   "bytes": 667233,
+   "sha256": "58356efb906aba3a1d9dae58d8595c1e06d236d9d1560a77b58805083041e689",
+   "slug": "bib-knauf-kcs-adagio-acoustic-ficha-tecnica",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1fXeMmpBhPj6gu4MzUd2meQUwxmeWBjzq",
+   "caminho": "ISOLAMENTO ACÚSTICO/KNAUF - DRYWALL/Ficha Tecnica Knauf Drywall Fita de Isolamento.pdf",
+   "titulo": "Ficha Tecnica Knauf Drywall Fita de Isolamento.pdf",
+   "area": "ISOLAMENTO ACÚSTICO",
+   "fabricante": "KNAUF - DRYWALL",
+   "mimeType": "application/pdf",
+   "bytes": 149672,
+   "sha256": "292805f1d91064f1974ff5a43e7725980c50a5d1da6634f21c7595507a96fa3c",
+   "slug": "bib-knauf-drywall-ficha-tecnica-knauf-drywall-fita-de-isol",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1YtrvMTRC3ygeDFlmyqg_6FhfxOIvvoVS",
+   "caminho": "ISOLAMENTO ACÚSTICO/KNAUF - DRYWALL/Ficha Técnica - Knauf Hardboard.pdf",
+   "titulo": "Ficha Técnica - Knauf Hardboard.pdf",
+   "area": "ISOLAMENTO ACÚSTICO",
+   "fabricante": "KNAUF - DRYWALL",
+   "mimeType": "application/pdf",
+   "bytes": 163472,
+   "sha256": "6027d2a3915a9b310efd7a6182046906fc1c0983f23c4e46ef1e050f292e3ce2",
+   "slug": "bib-knauf-drywall-ficha-tecnica-knauf-hardboard",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1Zce5eIF4mMqbQsYw9HEG94fxPbqSB-xn",
+   "caminho": "ISOLAMENTO ACÚSTICO/DB COVER/dBsonic_EN.pdf",
+   "titulo": "dBsonic_EN.pdf",
+   "area": "ISOLAMENTO ACÚSTICO",
+   "fabricante": "DB COVER",
+   "mimeType": "application/pdf",
+   "bytes": 5731266,
+   "sha256": "1e1942c77e6f2cd4728389cca075e4ca0ef9c2fa2f21cbe50932542fda30f1d6",
+   "slug": "bib-db-cover-dbsonic-en",
+   "paginas": 24,
+   "leitura": {
+    "ocr": 2,
+    "texto": 22
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1jCP9jCbvEQaiqpwEme-WWbJPaBdqAGJ3",
+   "caminho": "ISOLAMENTO ACÚSTICO/ECOBAUEN - ARGAMASSA ACÚSTICA/Apresentação Ecobauen - Ago 2024_c.pdf",
+   "titulo": "Apresentação Ecobauen - Ago 2024_c.pdf",
+   "area": "ISOLAMENTO ACÚSTICO",
+   "fabricante": "ECOBAUEN - ARGAMASSA ACÚSTICA",
+   "mimeType": "application/pdf",
+   "bytes": 712234,
+   "sha256": "452489314a3b2a80f569968e133e12a875741d0d7454d97ccbba7eed91179081",
+   "slug": "bib-ecobauen-argamassa-apresentacao-ecobauen-ago-2024-c",
+   "paginas": 11,
+   "leitura": {
+    "texto": 10,
+    "ocr": 1
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [11]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "15BbTk3hODuajjPJpD1kNA6sXkD8wSkRu",
+   "caminho": "ISOLAMENTO ACÚSTICO/ECOBAUEN - ARGAMASSA ACÚSTICA/Vídeo do WhatsApp de 2024-10-01 à(s) 15.23.20_c11145a2.mp4",
+   "titulo": "Vídeo do WhatsApp de 2024-10-01 à(s) 15.23.20_c11145a2.mp4",
+   "area": "ISOLAMENTO ACÚSTICO",
+   "fabricante": "ECOBAUEN - ARGAMASSA ACÚSTICA",
+   "mimeType": "video/mp4",
+   "bytes": 3013468,
+   "sha256": "2d83fcc9e94937d5b0a103d50fd2d87eeabf9f9a7733b3d99fac435f62d955a0",
+   "situacao": "registrado (formato não indexável)"
+  },
+  {
+   "drive_file_id": "1EnSQbQT33v8V30Gojssk_t11cIl8onkM",
+   "caminho": "ISOLAMENTO ACÚSTICO/ECOBAUEN - ARGAMASSA ACÚSTICA/Imagem do WhatsApp de 2024-12-03 à(s) 13.08.57_8de79828.jpg",
+   "titulo": "Imagem do WhatsApp de 2024-12-03 à(s) 13.08.57_8de79828.jpg",
+   "area": "ISOLAMENTO ACÚSTICO",
+   "fabricante": "ECOBAUEN - ARGAMASSA ACÚSTICA",
+   "mimeType": "image/jpeg",
+   "bytes": 311683,
+   "sha256": "f81eb8fe8a6575ab9537d8d79dc0a32d35092f432caa21430e8b6bce4326e83c",
+   "slug": "bib-ecobauen-argamassa-imagem-do-whatsapp-de-2024-12-03-a-s-13",
+   "paginas": 1,
+   "leitura": {
+    "ocr": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1svvnNYJ1aB3ore7dH15tm8xsRacHsLG_",
+   "caminho": "ISOLAMENTO ACÚSTICO/ECOBAUEN - ARGAMASSA ACÚSTICA/Imagem do WhatsApp de 2024-12-03 à(s) 13.08.58_8f4700e9.jpg",
+   "titulo": "Imagem do WhatsApp de 2024-12-03 à(s) 13.08.58_8f4700e9.jpg",
+   "area": "ISOLAMENTO ACÚSTICO",
+   "fabricante": "ECOBAUEN - ARGAMASSA ACÚSTICA",
+   "mimeType": "image/jpeg",
+   "bytes": 329801,
+   "sha256": "b864b9f57a21ae70448c7aedfcfc532dc4f9c1a57952e1f2e7e2d87c3f0d7009",
+   "slug": "bib-ecobauen-argamassa-imagem-do-whatsapp-de-2024-12-03-a-s-13-2",
+   "paginas": 1,
+   "leitura": {
+    "ocr": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1yOi8n8FCNzKGID5lCIAOCi7bM0r3sqA9",
+   "caminho": "DIVISÓRIAS ACÚSTICAS/ARKFLEX/Laudo IPT - Double Glass.pdf",
+   "titulo": "Laudo IPT - Double Glass.pdf",
+   "area": "DIVISÓRIAS ACÚSTICAS",
+   "fabricante": "ARKFLEX",
+   "mimeType": "application/pdf",
+   "bytes": 2784092,
+   "sha256": "d532ac5cce1b3534e53840f897b68a2a72299b77b51d73b12ffae534bed96497",
+   "slug": "bib-arkflex-laudo-ipt-double-glass",
+   "paginas": 16,
+   "leitura": {
+    "texto": 16
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1EujVK5EcBmHNF5zAqitO_S4R-az1bgZg",
+   "caminho": "DIVISÓRIAS ACÚSTICAS/ARKFLEX/Arkflex - Laudo I.P.T. Acústica.pdf",
+   "titulo": "Arkflex - Laudo I.P.T. Acústica.pdf",
+   "area": "DIVISÓRIAS ACÚSTICAS",
+   "fabricante": "ARKFLEX",
+   "mimeType": "application/pdf",
+   "bytes": 797734,
+   "sha256": "d2b2d8bdf3f3efee5d1356e2da299bfbcf805569a60a80bf434341584ddac3f1",
+   "slug": "bib-arkflex-arkflex-laudo-i-p-t-acustica",
+   "paginas": 4,
+   "leitura": {
+    "ocr": 4
+   },
+   "avisos": [
+    "2 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1sGu8beIRhkghiXHZVDW0t9mmKkrOVfgd",
+   "caminho": "ESQUADRIAS ACÚSTICAS/PRIMA FERRAGENS - ACESSÓRIOS/CATALOGO_FEV_2025_compressed.pdf",
+   "titulo": "CATALOGO_FEV_2025_compressed.pdf",
+   "area": "ESQUADRIAS ACÚSTICAS",
+   "fabricante": "PRIMA FERRAGENS - ACESSÓRIOS",
+   "mimeType": "application/pdf",
+   "bytes": 1148138,
+   "sha256": "03f47480809c9fdb9123a0cf307d91ee1ea145c4393878d458037d109894a43a",
+   "slug": "bib-prima-ferragens-ac-catalogo-fev-2025-compressed",
+   "paginas": 21,
+   "leitura": {
+    "texto": 21
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1Q5YzM1dCnGosXW_IK0b53FJxFDmlGjYz",
+   "caminho": "ESQUADRIAS ACÚSTICAS/ATENUA SOM - ESQUADRIAS/Folder_Atenuasom 2025.pdf",
+   "titulo": "Folder_Atenuasom 2025.pdf",
+   "area": "ESQUADRIAS ACÚSTICAS",
+   "fabricante": "ATENUA SOM - ESQUADRIAS",
+   "mimeType": "application/pdf",
+   "bytes": 2416608,
+   "sha256": "ff9dd95385533373695e0d29f5640fe4950669194fec0c2c5453d5649cb44fb1",
+   "slug": "bib-atenua-som-esquadr-folder-atenuasom-2025",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1VX0-aOmLZ35p6qCXoCoT8YOU-t121qBr",
+   "caminho": "ESQUADRIAS ACÚSTICAS/ATENUA SOM - ESQUADRIAS/Catalogo_Atenuasom Completo 2025.pdf",
+   "titulo": "Catalogo_Atenuasom Completo 2025.pdf",
+   "area": "ESQUADRIAS ACÚSTICAS",
+   "fabricante": "ATENUA SOM - ESQUADRIAS",
+   "mimeType": "application/pdf",
+   "bytes": 2945396,
+   "sha256": "c298187cde98e1dc414f2cc6746558811cd4067a7fd2cb34ca93c4bf61cf0eb2",
+   "slug": "bib-atenua-som-esquadr-catalogo-atenuasom-completo-2025",
+   "paginas": 50,
+   "leitura": {
+    "texto": 50
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1R1-erutE4zPJe_DMBuiN6djyk0y881ai",
+   "caminho": "ESQUADRIAS ACÚSTICAS/COMFORT DOOR - ACESSÓRIOS/Catálogo Comfort Door.pdf",
+   "titulo": "Catálogo Comfort Door.pdf",
+   "area": "ESQUADRIAS ACÚSTICAS",
+   "fabricante": "COMFORT DOOR - ACESSÓRIOS",
+   "mimeType": "application/pdf",
+   "bytes": 3356426,
+   "sha256": "ddfc399489d84c17cdc7aada7d096c4e9c5a9ca4a54082e974d6326382ce8572",
+   "slug": "bib-comfort-door-acess-catalogo-comfort-door",
+   "paginas": 62,
+   "leitura": {
+    "texto": 56,
+    "ocr": 6
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [60]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1JrfJn3ApqS21WJDYy721K4WnUM90cS0g",
+   "caminho": "ANTI VIBRAÇÃO/AUBICON/Folder de Pisos Emborrachados - Aubicon.pdf",
+   "titulo": "Folder de Pisos Emborrachados - Aubicon.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AUBICON",
+   "mimeType": "application/pdf",
+   "bytes": 5965160,
+   "sha256": "2daaf671dc83eb6933b256e1fd59d1967fbf72c0db9b153c4d1e6e5da4f9b175",
+   "slug": "bib-aubicon-folder-de-pisos-emborrachados-aubicon",
+   "paginas": 17,
+   "leitura": {
+    "texto": 7,
+    "ocr": 10
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1OzV7de3zf4Lst1ZF4Co1J-8M9Ige3K8A",
+   "caminho": "ANTI VIBRAÇÃO/AUBICON/Catálogo Pisos Academia.pdf",
+   "titulo": "Catálogo Pisos Academia.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AUBICON",
+   "mimeType": "application/pdf",
+   "bytes": 2935459,
+   "sha256": "7ad3b22e45defdc23c5a4e897b10d08cf8ae4e21b10039e950b249f319fe0ca4",
+   "slug": "bib-aubicon-catalogo-pisos-academia",
+   "paginas": 8,
+   "leitura": {
+    "texto": 2,
+    "ocr": 6
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1Iq20bxl8ka63q3V-dHa3RvtqVG7CTEJU",
+   "caminho": "ANTI VIBRAÇÃO/AUBICON/AUBICON_instalacao-Contrapiso.pdf",
+   "titulo": "AUBICON_instalacao-Contrapiso.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AUBICON",
+   "mimeType": "application/pdf",
+   "bytes": 3090353,
+   "sha256": "2114cf9917ae0a3837e33b7cce1c5322ef478462c0300987f5db647896c2b06e",
+   "slug": "bib-aubicon-aubicon-instalacao-contrapiso",
+   "paginas": 11,
+   "leitura": {
+    "ocr": 1,
+    "texto": 10
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "13AZRpKT1MP1T0HFiNadBeDP0fR4r043k",
+   "caminho": "ANTI VIBRAÇÃO/VIBRANIHILL/Ficha Técnica IsoDoble.pdf",
+   "titulo": "Ficha Técnica IsoDoble.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "VIBRANIHILL",
+   "mimeType": "application/pdf",
+   "bytes": 164371,
+   "sha256": "34361d48d2ee4f11671a1ee5119c28532afe0392814cb141f60cbc7979497bb5",
+   "slug": "bib-vibranihill-ficha-tecnica-isodoble",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1lFpqcZ7QqGwaC65NXLe0Rm1pbvlwQ4wP",
+   "caminho": "ANTI VIBRAÇÃO/VIBRANIHILL/Ficha Técnica Amortecedor Suspensor para Piso Flutuante.pdf",
+   "titulo": "Ficha Técnica Amortecedor Suspensor para Piso Flutuante.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "VIBRANIHILL",
+   "mimeType": "application/pdf",
+   "bytes": 152035,
+   "sha256": "9db7920717def67d6b3d3c92995ccc931d27d0382762632c9f7ca67d2f3ac730",
+   "slug": "bib-vibranihill-ficha-tecnica-amortecedor-suspensor-para",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1DQ667XIZTuVgjC1cIu0eWDLR8VlCUMBD",
+   "caminho": "ANTI VIBRAÇÃO/VIBRANIHILL/Ficha Técnica Amortecedor de Tração AME-T, TS, TX.pdf",
+   "titulo": "Ficha Técnica Amortecedor de Tração AME-T, TS, TX.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "VIBRANIHILL",
+   "mimeType": "application/pdf",
+   "bytes": 190154,
+   "sha256": "f969f386a68771dbb886120720103b01b4c22228c67814e4eb72d9c643700c3b",
+   "slug": "bib-vibranihill-ficha-tecnica-amortecedor-de-tracao-ame",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1GC_yLcACBKFaVagZxrEoYp05wjQEFMZu",
+   "caminho": "ANTI VIBRAÇÃO/VIBRANIHILL/Ficha Técnica AMF-3510.pdf",
+   "titulo": "Ficha Técnica AMF-3510.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "VIBRANIHILL",
+   "mimeType": "application/pdf",
+   "bytes": 221116,
+   "sha256": "e3bdf9cd43d4c6598ebbfb85c2e8df97840a0582b7c71ebc9981efed644ec61c",
+   "slug": "bib-vibranihill-ficha-tecnica-amf-3510",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "14ZClNzphxAIbomiFncPSiKR2uD4-2yfP",
+   "caminho": "ANTI VIBRAÇÃO/VIBRANIHILL/Ficha Técnica K-PAD-X.pdf",
+   "titulo": "Ficha Técnica K-PAD-X.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "VIBRANIHILL",
+   "mimeType": "application/pdf",
+   "bytes": 300325,
+   "sha256": "4bca96b0b66b33abf3f6700b1046699913f66119b6c0027bf920180209d608a4",
+   "slug": "bib-vibranihill-ficha-tecnica-k-pad-x",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1Ro1o86vRaUF2Pi9i6iT51mNiN0bVxLwM",
+   "caminho": "ANTI VIBRAÇÃO/VIBRANIHILL/VIBRANIHIL_Produtos_KIT START.pptx",
+   "titulo": "VIBRANIHIL_Produtos_KIT START.pptx",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "VIBRANIHILL",
+   "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+   "bytes": 7165157,
+   "sha256": "a69e04603bfb674c7c0cca43366c623eccafa83425be01fb894abe77d2beba75",
+   "situacao": "registrado (formato não indexável)"
+  },
+  {
+   "drive_file_id": "1BPnUSKkDqPb7kwW1bd85uO728eBN8atn",
+   "caminho": "ANTI VIBRAÇÃO/KNAUF - CONTRAPISO/Ficha Tecnica Kontrapiso Akustico Knauf.pdf",
+   "titulo": "Ficha Tecnica Kontrapiso Akustico Knauf.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "KNAUF - CONTRAPISO",
+   "mimeType": "application/pdf",
+   "bytes": 372580,
+   "sha256": "42ab20b7001da7de1b1d8965116722c0a12b572bb44974d2f384c087c16bacb8",
+   "slug": "bib-knauf-contrapiso-ficha-tecnica-kontrapiso-akustico-knauf",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1HAi1fuR6ZS9bO71zR-0S8JlCgTv-JvA_",
+   "caminho": "ANTI VIBRAÇÃO/DB COVER - MANTAS ACÚSTICAS/dBimpact_EN.pdf",
+   "titulo": "dBimpact_EN.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "DB COVER - MANTAS ACÚSTICAS",
+   "mimeType": "application/pdf",
+   "bytes": 6733096,
+   "sha256": "cc03685c5aee91659c4f004394a467f3d185219d11dd2a9a6ae273c16cbb27f3",
+   "slug": "bib-db-cover-mantas-ac-dbimpact-en",
+   "paginas": 36,
+   "leitura": {
+    "ocr": 4,
+    "texto": 32
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [36]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1_njPzfGOr38xark7BS6aeXHaDPmmembn",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/AVD-Catalogo-HVAC-Rev02.pdf",
+   "titulo": "AVD-Catalogo-HVAC-Rev02.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 5056896,
+   "sha256": "2d2c57b532e4d35f07d7f8bfc008735510201732bd20fe29ebc8837841db6a70",
+   "slug": "bib-avd-antivibration-avd-catalogo-hvac-rev02",
+   "paginas": 10,
+   "leitura": {
+    "ocr": 10
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto).",
+    "OCR com baixa confiança (<70.0%) nas páginas: [1, 10]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1uwT5XGEVZa-fyQBQyT6sJsIrENfFcc-u",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/AVD-CATALOGO-CONDOMINIOS.pdf",
+   "titulo": "AVD-CATALOGO-CONDOMINIOS.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 3251923,
+   "sha256": "fbd256ce97685ab69e7d80e56e4c47bf12ea67176a3dde9b3e4390d1ccff7d82",
+   "slug": "bib-avd-antivibration-avd-catalogo-condominios",
+   "paginas": 7,
+   "leitura": {
+    "texto": 7
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "19uRCKlw_Ywa8SAQO1bG-zCzAkOCd0IND",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/AVD-Catalogo-Arquitetura-Rev02.pdf",
+   "titulo": "AVD-Catalogo-Arquitetura-Rev02.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 7921921,
+   "sha256": "84955ef8e3f5d1dfa24154125ceee458acd63f9895fc9bea1d94c57dd0177bf5",
+   "slug": "bib-avd-antivibration-avd-catalogo-arquitetura-rev02",
+   "paginas": 24,
+   "leitura": {
+    "ocr": 22,
+    "texto": 2
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto).",
+    "OCR com baixa confiança (<70.0%) nas páginas: [1, 2, 6, 7, 11, 13, 20, 23, 24]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1__nt5hl6LCd7EktXIKKbUj-wbtL9lvcK",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/PISO ELEVADO ACÚSTICO/ISOFLOOR-P15-V2.pdf",
+   "titulo": "ISOFLOOR-P15-V2.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 66227,
+   "sha256": "315f1bcdd697b376610e11c07bb77cdf4c5b5c2c47845c2ebda63ec35df30997",
+   "slug": "bib-avd-antivibration-isofloor-p15-v2",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "19d189ZurBxfDilCfAF1B8mqJe5efhgno",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/PAREDE ACÚSTICA/ISOGUIA.pdf",
+   "titulo": "ISOGUIA.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 63299,
+   "sha256": "02a1ea94e58c6913cbebbbf070c8836f4dd4ca5f5f78845a4f9e3061334551e7",
+   "slug": "bib-avd-antivibration-isoguia",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1IUEhNQkYZgrb5eQ4nDRdCDoJm48tfq3d",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/PAREDE ACÚSTICA/ISOWALL-CARTOLA.pdf",
+   "titulo": "ISOWALL-CARTOLA.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 352765,
+   "sha256": "1804c249f79c9e7091d041ee41ae15f2d0f779fae823333121f3e09d2ed2e00d",
+   "slug": "bib-avd-antivibration-isowall-cartola",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1CSOsJ6BNXKx4WfSw9kECQ5BT0jcWFB9q",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/PAREDE ACÚSTICA/ISOWALL-X-M48.pdf",
+   "titulo": "ISOWALL-X-M48.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 1475008,
+   "sha256": "86fa77de7ddf73ad1d734218d7aa04d21ac97423b901872dc4282bf4fe4b75ca",
+   "slug": "bib-avd-antivibration-isowall-x-m48",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1egyPk360tqtqFiGy59_f133wIBjZIdsp",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/PAREDE ACÚSTICA/ISOWALL-X-F530.pdf",
+   "titulo": "ISOWALL-X-F530.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 2018994,
+   "sha256": "585d4344f2ca3a72b685957dcd343dffe145bd930ce9eda7f5ea40a67f3f2df6",
+   "slug": "bib-avd-antivibration-isowall-x-f530",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1tvFVHDnSndSLtth2DLUYXBdgvWrLXYWW",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/PAREDE ACÚSTICA/Pflex.pdf",
+   "titulo": "Pflex.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 503977,
+   "sha256": "e01bb3daa8da396b910f4d75d20f4c51cae7300ef6d5a48fce0ae62a5bee58c7",
+   "slug": "bib-avd-antivibration-pflex",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1dAVHLGza4tjdbM0xgMfBORZ50Vz63MHB",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/PAREDE ACÚSTICA/GUIA-FLEX-10x72x300.pdf",
+   "titulo": "GUIA-FLEX-10x72x300.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 399711,
+   "sha256": "c5bd530520863d12c80b74d23f2911d43dfcd5704c2e5faf6c3ecd74704d98c8",
+   "slug": "bib-avd-antivibration-guia-flex-10x72x300",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1mIgztwy8l608GDRWYFEd3bo8hn9mSOnu",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/PAREDE ACÚSTICA/ISOWALL-M.pdf",
+   "titulo": "ISOWALL-M.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 674552,
+   "sha256": "d102177077f827d930474af7bc56ff9cf252da93a91133d6cf0457053918a758",
+   "slug": "bib-avd-antivibration-isowall-m",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1SunFoiwT2J-SKj7F5-AsmlyHcOsNYtT8",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/PISO ACADEMIA/DRWT-1003-04-SOLUCOES_PISO-ACADEMIA_DWG-1.zip",
+   "titulo": "DRWT-1003-04-SOLUCOES_PISO-ACADEMIA_DWG-1.zip",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/zip",
+   "bytes": 1101354,
+   "sha256": "20f51bcd10b2f0eacb3c09dbf2d81b6a503c62b92b65dbf8a848b87c474da5f4",
+   "situacao": "registrado (formato não indexável)"
+  },
+  {
+   "drive_file_id": "1R5O5voCSmch3m_JynlZe88b3WmHC3VLu",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/ISOLAMENTO PISCINAS/ARQ-1236-TODAS.zip",
+   "titulo": "ARQ-1236-TODAS.zip",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/zip",
+   "bytes": 376174,
+   "sha256": "4842bfff62fbef81ab8218d24ef0c06c7cd51e87695185b5499e325238fb4fca",
+   "situacao": "registrado (formato não indexável)"
+  },
+  {
+   "drive_file_id": "1-Tb_HNCp3Ijgfbk5eCnqt9b576aQ2RaV",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/ISOLAMENTO PISCINAS/ARQ-1236-TODAS.pdf",
+   "titulo": "ARQ-1236-TODAS.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 262205,
+   "sha256": "a339e2f02b2fe66af9366a671b68402ae2826c5454bb804c1ee94f0c55620238",
+   "slug": "bib-avd-antivibration-arq-1236-todas",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1olhOSvGEmIIR2aya5qmKF4ctXuiRpY7k",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/ESTÚDIOS/ISOPRO-MINI-C3-01.pdf",
+   "titulo": "ISOPRO-MINI-C3-01.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 184789,
+   "sha256": "8f204d103f84bc3169a0169faf0adaaade86b7a8da5b263e0e43440457ce191a",
+   "slug": "bib-avd-antivibration-isopro-mini-c3-01",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "19iWO6tfdaT-TAsIf_ZTnnM7z8gUwbUq8",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/ESTÚDIOS/ISOWALL-M_COM_INSTALACAO.pdf",
+   "titulo": "ISOWALL-M_COM_INSTALACAO.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 177321,
+   "sha256": "89db1f252f4d5d9b71b8bc8801325c4cfc6e7d50faeeb739ea0985f3422f507a",
+   "slug": "bib-avd-antivibration-isowall-m-com-instalacao",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1ef6G3Ico0E_czqRV-CM1itW9K5zUYEAi",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/ESTÚDIOS/01_ISOFLEX-S-530.pdf",
+   "titulo": "01_ISOFLEX-S-530.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 379829,
+   "sha256": "da571d1581a80e67944a9a41498f0f3275f4428991804ecb9ea0435f79e291e5",
+   "slug": "bib-avd-antivibration-01-isoflex-s-530",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1kfkowS--_FLEak14zWsjA0R-yXtxourb",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/AMORTECEDORES AR CONDICIONADO/ISOPIPE-40x50x94-01.pdf",
+   "titulo": "ISOPIPE-40x50x94-01.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 170532,
+   "sha256": "a3fb22b7af3c3607ebe9d6779c4db0ceb77014f4ad6cfb460aa3c8728431634d",
+   "slug": "bib-avd-antivibration-isopipe-40x50x94-01",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1kslxUbHFkFqImUMPszFqqAfZEfDVkEPM",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/AMORTECEDORES AR CONDICIONADO/LINHA-ARQ-1172.pdf",
+   "titulo": "LINHA-ARQ-1172.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 610648,
+   "sha256": "96c8740e703968fef76e2f3436a444cfa37b5727305c1f3187dbb783819e678a",
+   "slug": "bib-avd-antivibration-linha-arq-1172",
+   "paginas": 4,
+   "leitura": {
+    "texto": 4
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1nUWvbEzT95wqjZckLeyBbYa5mraE-pyF",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/AMORTECEDORES AR CONDICIONADO/ARQ-1156-03.pdf",
+   "titulo": "ARQ-1156-03.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 188346,
+   "sha256": "3953d642f0b8665a6cd45e3aaf574db9452484da6d1e7d7fc7d08c04247cd164",
+   "slug": "bib-avd-antivibration-arq-1156-03",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1PRsk7xrWNM88APvfiIqeCvMj9UPzcvZo",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/AMORTECEDORES AR CONDICIONADO/HVAC-1051 (1).pdf",
+   "titulo": "HVAC-1051 (1).pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 264477,
+   "sha256": "0b6e167111aa607d3d87789d8b964fe5be26be2ca8e63f97762b4be4e5e55b6c",
+   "slug": "bib-avd-antivibration-hvac-1051-1",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1HZj2VnO-74OhlobapVo8oYZLQrkJZ01F",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/AMORTECEDORES AR CONDICIONADO/HVAC-1050.pdf",
+   "titulo": "HVAC-1050.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 361735,
+   "sha256": "d7acde2e4522117ad45a0ed74ef5dcb488b498986b33c8b3d8ef8ad7ec3acdfd",
+   "slug": "bib-avd-antivibration-hvac-1050",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1f_BezpiCzJWw8uRXrDPMv4ixfYWEJwJ8",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/AMORTECEDORES AR CONDICIONADO/HVAC-1051.pdf",
+   "titulo": "HVAC-1051.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 264477,
+   "sha256": "0b6e167111aa607d3d87789d8b964fe5be26be2ca8e63f97762b4be4e5e55b6c",
+   "duplicata_de": "bib-avd-antivibration-hvac-1051-1",
+   "situacao": "duplicata (não indexada)"
+  },
+  {
+   "drive_file_id": "1zfHXwgWh8nXq2mJRpjOWBUA778ZriG1R",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/AMORTECEDORES AR CONDICIONADO/HVAC-1046-03.pdf",
+   "titulo": "HVAC-1046-03.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 151889,
+   "sha256": "ae8a74067c6236738edce92cd19e85b1e9b2e32ad2544aa173a68df2537f3330",
+   "slug": "bib-avd-antivibration-hvac-1046-03",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1EMeV6Doceasvbvtx5959CqNhMkRuI4Gl",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/AMORTECEDORES AR CONDICIONADO/HVAC-1027-02_condensadora.pdf",
+   "titulo": "HVAC-1027-02_condensadora.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 314726,
+   "sha256": "9ff1cc6898ffb0726299423ba6139f7c458af79527746551f2b7ad95036fee4b",
+   "slug": "bib-avd-antivibration-hvac-1027-02-condensadora",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1pWLTIftmYxEcmGPfQY_t7eDgNIZNvos-",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/AMORTECEDORES AR CONDICIONADO/ISOPUMP-SLIM-350x420-01.pdf",
+   "titulo": "ISOPUMP-SLIM-350x420-01.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 349747,
+   "sha256": "cb9f68de7d234331034f0ba379205c58615d1529dd8e353418303bac74d42324",
+   "slug": "bib-avd-antivibration-isopump-slim-350x420-01",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1xCx8rrZI7tKBIjP7lyGG3KP2mEAIELxs",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/AMORTECEDORES AR CONDICIONADO/BASE-COMPACTA-LxC.pdf",
+   "titulo": "BASE-COMPACTA-LxC.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 1889390,
+   "sha256": "22a4647e3781267dd4c65abb6d4c731bb74e0c24e204f5cf56eb1aafae601387",
+   "slug": "bib-avd-antivibration-base-compacta-lxc",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1jzhnDKSHiojwX1pJUzv80MW5vSIjx5P5",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/AMORTECEDORES AR CONDICIONADO/BASE-INERCIA-LxC.pdf",
+   "titulo": "BASE-INERCIA-LxC.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 1742523,
+   "sha256": "abe0092acdbc4954499090811e3f9fbbf642299238201d84856c850eb802dd43",
+   "slug": "bib-avd-antivibration-base-inercia-lxc",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1ZA5qOch3jczUOCPJyNVW0eHU6QkZUwWO",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/AMORTECEDORES AR CONDICIONADO/HVAC-1047.pdf",
+   "titulo": "HVAC-1047.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 218848,
+   "sha256": "8a32a3a97b5c5a74de2d022d43f2c4c2db720b550aeea1a0fc582efe5d0949e7",
+   "slug": "bib-avd-antivibration-hvac-1047",
+   "paginas": 4,
+   "leitura": {
+    "texto": 4
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1mJCblI6y3IsRuUoqwinIX5B02qV5_dwh",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/AMORTECEDORES AR CONDICIONADO/LINHA-HVAC-1052-e-HVAC-1053.pdf",
+   "titulo": "LINHA-HVAC-1052-e-HVAC-1053.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 845414,
+   "sha256": "80d6661b6625303b238c006c1ce0cc802cd259fb9ec2217529daab28346c517e",
+   "slug": "bib-avd-antivibration-linha-hvac-1052-e-hvac-1053",
+   "paginas": 4,
+   "leitura": {
+    "texto": 4
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1qONDGi9mzc8HJlvB9UQvJ1vBvoHqD1Z2",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/AMORTECEDORES AR CONDICIONADO/LINHA-HVAC-1006.pdf",
+   "titulo": "LINHA-HVAC-1006.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 1464105,
+   "sha256": "2dd6399e6226af319955937db0d910954e7f18b1867eec03cdd2066a15eb06fc",
+   "slug": "bib-avd-antivibration-linha-hvac-1006",
+   "paginas": 6,
+   "leitura": {
+    "texto": 6
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1v3OUW8HAh5S0EATJzVDQcs6kVFfd75Io",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/AMORTECEDORES AR CONDICIONADO/LINHA-HVAC-1054.pdf",
+   "titulo": "LINHA-HVAC-1054.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 1613374,
+   "sha256": "a53713452719e9bc2dc995a0f6723068909921e57dc82081934dac742baa3611",
+   "slug": "bib-avd-antivibration-linha-hvac-1054",
+   "paginas": 6,
+   "leitura": {
+    "texto": 6
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1a0GuRrrPusLUTWI5aTbSLikfVEGXXQM3",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/FORRO ACÚSTICO/ISOFLEX-C-01-D.pdf",
+   "titulo": "ISOFLEX-C-01-D.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 325643,
+   "sha256": "cdc018eeb0d7e2744b13ecefbee2059595778b8d18ec75383b788ddcb2d971d0",
+   "slug": "bib-avd-antivibration-isoflex-c-01-d",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1YNeenOk23BmOUWTewU8qufC2BBN41DNj",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/FORRO ACÚSTICO/ISOFLEX-C-01-C.pdf",
+   "titulo": "ISOFLEX-C-01-C.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 675691,
+   "sha256": "6622e6c4c16e876bb203bd8671c3387ca068775c09b31814e3ca23cb0a951e70",
+   "slug": "bib-avd-antivibration-isoflex-c-01-c",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1j5GZ2o0d21PO5T_dQvAyeQ0PH1wNBPAu",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/FORRO ACÚSTICO/ISOFLEX-C-01-B.pdf",
+   "titulo": "ISOFLEX-C-01-B.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 339503,
+   "sha256": "096c3b5a10d3701d7bd73a7acc8bf0a26b67d3e35116186bfea25462455f3b4a",
+   "slug": "bib-avd-antivibration-isoflex-c-01-b",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1eDTlDdUFq7J5IeCQ3l3uEgqpdtgh5VkH",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/FORRO ACÚSTICO/ISOFLEX-C-01-A.pdf",
+   "titulo": "ISOFLEX-C-01-A.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 352253,
+   "sha256": "73584f0fcdb5b1180da0bcfd594282f279323bc4b06e7c674afa8dec5f67aeb2",
+   "slug": "bib-avd-antivibration-isoflex-c-01-a",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1N621qEKrf74zt5ughEdGEBMZTM8a8XgT",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/FORRO ACÚSTICO/ARQ-1050-0X-G.pdf",
+   "titulo": "ARQ-1050-0X-G.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 104876,
+   "sha256": "931e6cad101d9bbf87c0ac670ff022fb343b8c34bf9ffdd0f09fcbd89268860c",
+   "slug": "bib-avd-antivibration-arq-1050-0x-g",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1t-4RTa0shchivkEXIycWuQVXuMi03k5J",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/FORRO ACÚSTICO/ARQ-1050-0X-F.pdf",
+   "titulo": "ARQ-1050-0X-F.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 110689,
+   "sha256": "e62c05b7498f6de49b1819dad1b6d66281a03b29f12140de7211bdf64d854062",
+   "slug": "bib-avd-antivibration-arq-1050-0x-f",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "11HcJZyjWZWxMuGH9KL-zIdJKHJ7S5ORW",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/FORRO ACÚSTICO/ISOFLEX-S-530-01-E.pdf",
+   "titulo": "ISOFLEX-S-530-01-E.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 112761,
+   "sha256": "69ae0007448d4f996805878650abf12033b73ea06789fa9dcad5d62bafd51b64",
+   "slug": "bib-avd-antivibration-isoflex-s-530-01-e",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1Q0gvAR-Rb-EbeagUdEbrWW9O47tjxNL6",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/FORRO ACÚSTICO/ISOFLEX-S-530-01-D.pdf",
+   "titulo": "ISOFLEX-S-530-01-D.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 277017,
+   "sha256": "58c9e5f43121c875706bdb186eea6fba426902afee7fd3600da66397844f5ce4",
+   "slug": "bib-avd-antivibration-isoflex-s-530-01-d",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1SmVAgOC_0VnVsu3DldqFxR8Hz9KqjF2q",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/FORRO ACÚSTICO/ISOFLEX-S-530-01-C.pdf",
+   "titulo": "ISOFLEX-S-530-01-C.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 146468,
+   "sha256": "013b2a2b79f1e2ccc1207bc10a2764781a28f572e7516a24c2520d47f15df706",
+   "slug": "bib-avd-antivibration-isoflex-s-530-01-c",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1V1V3Di6q86JX_QfevLji-KHeEfkYdoUr",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/FORRO ACÚSTICO/ISOFLEX-S-530-01-B.pdf",
+   "titulo": "ISOFLEX-S-530-01-B.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 171450,
+   "sha256": "42f04527276b4191bd6954d322a865bd971e4f45fa04e1f6abb6c17e3675e0c8",
+   "slug": "bib-avd-antivibration-isoflex-s-530-01-b",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1Xo8RjeFpYXj9PPRYbydX25uNwG8Z_9QR",
+   "caminho": "ANTI VIBRAÇÃO/AVD ANTIVIBRATION/FORRO ACÚSTICO/ISOFLEX-S-530-01-A.pdf",
+   "titulo": "ISOFLEX-S-530-01-A.pdf",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AVD ANTIVIBRATION",
+   "mimeType": "application/pdf",
+   "bytes": 139937,
+   "sha256": "ad817c80bd5e63f88e090ac51f21c5f61bdaaafeebd9313e5da410d7a1b94a92",
+   "slug": "bib-avd-antivibration-isoflex-s-530-01-a",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1ntV3esG9wNDOJWZSgELjIcRMiJN9hNZ4",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1732625327941Lady_Acustica_Catalogo_SmartYOGO.pdf",
+   "titulo": "1732625327941Lady_Acustica_Catalogo_SmartYOGO.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 2440813,
+   "sha256": "afcef2473fa2f7b4d01779783b93a0847a7dfec0f9c580876b2ae038e777c97d",
+   "slug": "bib-lady-1732625327941lady-acustica-catalogo-smar",
+   "paginas": 14,
+   "leitura": {
+    "texto": 14
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1k23Mp8L0eNoiIBxWhlEkUXrGNSCDdEqH",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1690921453909Lady-Acustica-Catalogo-Hubs-de-ConcentraA7A3o.pdf",
+   "titulo": "1690921453909Lady-Acustica-Catalogo-Hubs-de-ConcentraA7A3o.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 5327248,
+   "sha256": "19cc9dbbb2690d52fad3828a2e915e648c67526e4fe6ea4ad4e61861d4efe86b",
+   "slug": "bib-lady-1690921453909lady-acustica-catalogo-hubs",
+   "paginas": 7,
+   "leitura": {
+    "texto": 7
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1P4zdN_EDjGyDHIP1-QNkcw66yJDWZiDW",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1710360843211Lady_Acustica_Catalogo_ColabSuperlimao_BAIXA.pdf",
+   "titulo": "1710360843211Lady_Acustica_Catalogo_ColabSuperlimao_BAIXA.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 2081907,
+   "sha256": "90be1e3d7e3cad1ac4be253dd10281a535b4cbeb3e6e7637fd4c0f60a4b7b928",
+   "slug": "bib-lady-1710360843211lady-acustica-catalogo-cola",
+   "paginas": 21,
+   "leitura": {
+    "texto": 21
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1u3Ga10cZAv35rjHGkPtgXxvvSFyJ1NqA",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1685546855102Lady_CatalogoServicos_Hotelaria.pdf",
+   "titulo": "1685546855102Lady_CatalogoServicos_Hotelaria.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 7049580,
+   "sha256": "3cde830f3ed746a75506b597ee359cbc68c86da0fe96ff6c5206639562501325",
+   "slug": "bib-lady-1685546855102lady-catalogoservicos-hotel",
+   "paginas": 41,
+   "leitura": {
+    "ocr": 2,
+    "texto": 39
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto).",
+    "OCR com baixa confiança (<70.0%) nas páginas: [1, 24]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1phqZtjP1TcIdaoi8cRh-0hVFzugByim5",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1691178646600Lady-Acustica-Catalogo-Escritorios-Suspensos.pdf",
+   "titulo": "1691178646600Lady-Acustica-Catalogo-Escritorios-Suspensos.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 4011068,
+   "sha256": "fbb9402d7278948fcd0ae5e2c5c71f83305c4511232342febefb7f6ba44e78ee",
+   "slug": "bib-lady-1691178646600lady-acustica-catalogo-escr",
+   "paginas": 9,
+   "leitura": {
+    "texto": 9
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1KUlm1U-3hR35yA8qoeJpqU_TTicGY9gD",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1675779995533Lady-Acustica-PainelMe-Catalogo--jan23.pdf",
+   "titulo": "1675779995533Lady-Acustica-PainelMe-Catalogo--jan23.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 9576250,
+   "sha256": "47686c3c267971446ac0cdc353ae9ce76a1ea2c58684a03f943337a47657be18",
+   "slug": "bib-lady-1675779995533lady-acustica-painelme-cata",
+   "paginas": 10,
+   "leitura": {
+    "ocr": 1,
+    "texto": 9
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1-_T6n6L6SK9Aj1OJ7o3CjwdJHO9qN2YA",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1674225522010Lady_Acustica_Catalogo_Tecnologia_Mascaramento_de_Som.pdf",
+   "titulo": "1674225522010Lady_Acustica_Catalogo_Tecnologia_Mascaramento_de_Som.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 2257374,
+   "sha256": "b490aa182e2bcde0bddc6e5365c5407773c5aa3d982daae70838e0d2710d4165",
+   "slug": "bib-lady-1674225522010lady-acustica-catalogo-tecn",
+   "paginas": 18,
+   "leitura": {
+    "texto": 17,
+    "ocr": 1
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto).",
+    "OCR com baixa confiança (<70.0%) nas páginas: [3]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1YgxHZa59GesTbBRwAiXk8Oha08-ofFiF",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1688735968609Lady_Acustica_Catalogo_Cortinas.pdf",
+   "titulo": "1688735968609Lady_Acustica_Catalogo_Cortinas.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 1450988,
+   "sha256": "7bbc8cf0f6563609b259ecc20de11ee1b76a0e229391bef014e8d714fda80146",
+   "slug": "bib-lady-1688735968609lady-acustica-catalogo-cort",
+   "paginas": 9,
+   "leitura": {
+    "texto": 9
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1ZuHV80kEPdwoZ47vJAGMaH-KJ2fdbj4A",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1681503509832Lady_Acustica_Catalogo_Lady_Service.pdf",
+   "titulo": "1681503509832Lady_Acustica_Catalogo_Lady_Service.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 3062750,
+   "sha256": "27d2d21b98162ea2d5abc43967a321f6029a244220ab0516d1e774ddf828fb97",
+   "slug": "bib-lady-1681503509832lady-acustica-catalogo-lady",
+   "paginas": 18,
+   "leitura": {
+    "texto": 18
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1utEM3CNW8d8g1B4yk80qvJKgJojxQlle",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1683734326680Lady_Acustica_Catalogo_CabinesAcusticas.pdf",
+   "titulo": "1683734326680Lady_Acustica_Catalogo_CabinesAcusticas.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 1100366,
+   "sha256": "0683f423ef5011b34991839caf4985c7a6bffd0024ceafc0e17313e79a40a980",
+   "slug": "bib-lady-1683734326680lady-acustica-catalogo-cabi",
+   "paginas": 14,
+   "leitura": {
+    "texto": 14
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1oW6YqkGdgpxQjeJ2wh1ITeuc3_H21Pth",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1683734433892Lady_Ecoshapes_Acabamentos_Disponiveis_Alta.pdf",
+   "titulo": "1683734433892Lady_Ecoshapes_Acabamentos_Disponiveis_Alta.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 1349215,
+   "sha256": "59ce84ba199f492fd9fd3468d8da77e8229ef18862151aaa05f0e0f6a29ca254",
+   "slug": "bib-lady-1683734433892lady-ecoshapes-acabamentos",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1Mn4RSqX_EnTjtLOEThpUmkf-w26bFUgF",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1683734367639Lady_Acustica_Catalogo_BiombosAcusticos.pdf",
+   "titulo": "1683734367639Lady_Acustica_Catalogo_BiombosAcusticos.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 1501913,
+   "sha256": "81b3679f56ff57aade85cb2db158ccb2c2896e92793eda8721f2c9bd4cec1790",
+   "slug": "bib-lady-1683734367639lady-acustica-catalogo-biom",
+   "paginas": 13,
+   "leitura": {
+    "texto": 13
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "12CN3jwNMYCaqO94CJNn3478uY8D5I5fA",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1694022929109Lady_Acustica_Catalogo_DivisoresMesa.pdf",
+   "titulo": "1694022929109Lady_Acustica_Catalogo_DivisoresMesa.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 8828301,
+   "sha256": "4d561626a6eefeec731af6b81ab0f105328470063fae5035fdf0f104ba9de3ef",
+   "slug": "bib-lady-1694022929109lady-acustica-catalogo-divi",
+   "paginas": 19,
+   "leitura": {
+    "texto": 19
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1btzN8LiMpcxWAEDr1iy3wDGcmTWzFY__",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1735567239597Lady_Acustica_Catalogo_Divisores_Ambiente.pdf",
+   "titulo": "1735567239597Lady_Acustica_Catalogo_Divisores_Ambiente.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 1294685,
+   "sha256": "0bab2bee0093a70aa9320015a919d3aa69c2b04181d36ea66f08048b240ca10f",
+   "slug": "bib-lady-1735567239597lady-acustica-catalogo-divi",
+   "paginas": 16,
+   "leitura": {
+    "texto": 13,
+    "ocr": 3
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto).",
+    "OCR com baixa confiança (<70.0%) nas páginas: [5, 7, 12]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1qdcH761-fOFA0GSTOJxuV9SvIuU1Mquq",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1733839479816Lady_Acustica_Catalogo_Teto_NuvensIluminadas.pdf",
+   "titulo": "1733839479816Lady_Acustica_Catalogo_Teto_NuvensIluminadas.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 1245295,
+   "sha256": "d788925a6d57ef49315d9685e3fdc3fa636bd967a2e1e9691b953b833b86e16e",
+   "slug": "bib-lady-1733839479816lady-acustica-catalogo-teto",
+   "paginas": 23,
+   "leitura": {
+    "texto": 23
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "15CA6GdcVTJDJZylAHCN84kEF6QSiPvQN",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1733839389041Lady_Acustica_Catalogo_Teto_Nuvens.pdf",
+   "titulo": "1733839389041Lady_Acustica_Catalogo_Teto_Nuvens.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 2590583,
+   "sha256": "57f2bd7e2443e415b009dd9022e171ae8a93f9512efbaae2aea9eb9c10edbb2a",
+   "slug": "bib-lady-1733839389041lady-acustica-catalogo-teto",
+   "paginas": 27,
+   "leitura": {
+    "texto": 27
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1UV1RKvQjUT2_sKmLD1YqiOQ1QCKlYDT5",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1698181116861Lady_Acustica_Catalogo_Luminarias.pdf",
+   "titulo": "1698181116861Lady_Acustica_Catalogo_Luminarias.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 3171516,
+   "sha256": "35a36143ab43d2325ac47809d00e5f19defb8b9b71d268eecc770e93ce1f969e",
+   "slug": "bib-lady-1698181116861lady-acustica-catalogo-lumi",
+   "paginas": 25,
+   "leitura": {
+    "texto": 25
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1s6b7-Ml2lZXvcchr4LF6Hfy5Y7061j6W",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1735566930130Lady_Acustica_Catalogo_Parede_Meta.pdf",
+   "titulo": "1735566930130Lady_Acustica_Catalogo_Parede_Meta.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 1186627,
+   "sha256": "77ed906469a12733b97e7535e432a5259f5d5e23dac069a11d4428d1ba5719e9",
+   "slug": "bib-lady-1735566930130lady-acustica-catalogo-pare",
+   "paginas": 22,
+   "leitura": {
+    "texto": 22
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1S5wuHrYDi4FT1MZPv_2R655G2crjPJcf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1683734116217Lady_Acustica_Catalogo_Ladrilhos.pdf",
+   "titulo": "1683734116217Lady_Acustica_Catalogo_Ladrilhos.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 1441301,
+   "sha256": "babb4703b5bfe8df7c5f3a0d754dfcb947ee80f4ba7419d87ae48bf43b0f48ec",
+   "slug": "bib-lady-1683734116217lady-acustica-catalogo-ladr",
+   "paginas": 14,
+   "leitura": {
+    "texto": 13,
+    "ocr": 1
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto).",
+    "OCR com baixa confiança (<70.0%) nas páginas: [9]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1UB8RD3KZgEMFKIdbBVVRrctBf7jCj5Rx",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1733840028208Lady_Acustica_Catalogo_Baffles.pdf",
+   "titulo": "1733840028208Lady_Acustica_Catalogo_Baffles.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 3921274,
+   "sha256": "dc7cc561a1c95714f56884164c63a0505bc115fccc0aeb26bf8bd9ec3bab4c80",
+   "slug": "bib-lady-1733840028208lady-acustica-catalogo-baff",
+   "paginas": 25,
+   "leitura": {
+    "texto": 25
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1OnWmqms0kdTiVtkxV_Us0JPOrt3DrFpJ",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1676471115874Lady_Acustica_Catalogo_Inovawall.pdf",
+   "titulo": "1676471115874Lady_Acustica_Catalogo_Inovawall.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 6187941,
+   "sha256": "becee2ad60856cfd21beb34157212c392b57522653c285fc05228834468652d3",
+   "slug": "bib-lady-1676471115874lady-acustica-catalogo-inov",
+   "paginas": 24,
+   "leitura": {
+    "texto": 19,
+    "ocr": 5
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto).",
+    "OCR com baixa confiança (<70.0%) nas páginas: [3, 9, 11, 15]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1dcaHBKqXdd1xNN-GDLm7rOFkBAFsyfS2",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1738244459399Lady_Acustica_Catalogo_Parede_Tridimensionais.pdf",
+   "titulo": "1738244459399Lady_Acustica_Catalogo_Parede_Tridimensionais.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 2563958,
+   "sha256": "4b7e83394a2ea2a6445ad6bacf54f2e3619c4c3cd742b4e19ba3c86de5604af7",
+   "slug": "bib-lady-1738244459399lady-acustica-catalogo-pare",
+   "paginas": 17,
+   "leitura": {
+    "texto": 16,
+    "ocr": 1
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto).",
+    "OCR com baixa confiança (<70.0%) nas páginas: [11]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1i4JDrvptYYEySHz7xFvSpf0nXOSlsdzr",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1735567064393Lady_Acustica_Catalogo_Parede_Shape.pdf",
+   "titulo": "1735567064393Lady_Acustica_Catalogo_Parede_Shape.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 869129,
+   "sha256": "6e947f4c3e886fb9516f8da16d78936bfb1e2479ed7651aa87142dcc1c5b318f",
+   "slug": "bib-lady-1735567064393lady-acustica-catalogo-pare",
+   "paginas": 15,
+   "leitura": {
+    "texto": 13,
+    "ocr": 2
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto).",
+    "OCR com baixa confiança (<70.0%) nas páginas: [5, 6]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1ORRxjoPY-pUvOfHYi2xz74s80x9_MKxX",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1710183555111Lady_Acustica_Catalogo_WallParty_ALTA.pdf",
+   "titulo": "1710183555111Lady_Acustica_Catalogo_WallParty_ALTA.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 4706563,
+   "sha256": "00d5a4492f3a40340f59fc922604588bd8ed12568d93d815fdb998ed40ecd98f",
+   "slug": "bib-lady-1710183555111lady-acustica-catalogo-wall",
+   "paginas": 17,
+   "leitura": {
+    "texto": 17
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1Wo_s72cH_BKw_2rteqMZhbSNh5V5RuOb",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1734609400168Lady_Acustica_Catalogo_Parede_Slat%26Groove.pdf",
+   "titulo": "1734609400168Lady_Acustica_Catalogo_Parede_Slat%26Groove.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 987405,
+   "sha256": "a607ca8e3fd09b91e3b81982ed7c31aab52d6507b9d6dbd26052cc0ac6c8b597",
+   "slug": "bib-lady-1734609400168lady-acustica-catalogo-pare",
+   "paginas": 19,
+   "leitura": {
+    "texto": 18,
+    "ocr": 1
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto).",
+    "OCR com baixa confiança (<70.0%) nas páginas: [9]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "10hijBRRgJm_l0F1oSEW9nZLMbrnZPeOQ",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1678977074151___eBook-Claudia_Andrade_Apendice_Tecnico%20V2.pdf",
+   "titulo": "1678977074151___eBook-Claudia_Andrade_Apendice_Tecnico%20V2.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 7827074,
+   "sha256": "b60556a36ad89f4000d190a2193be14d5848b42d436f6db3f406c744393aca49",
+   "slug": "bib-lady-1678977074151-ebook-claudia-andrade-apen",
+   "paginas": 50,
+   "leitura": {
+    "texto": 2,
+    "ocr": 48
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [5, 37, 38]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1T2olWQ3LjgCUQyzDzx0j08LV9ONWIRea",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1722616505202E-Book20BH2B%20Lady.pdf",
+   "titulo": "1722616505202E-Book20BH2B%20Lady.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 6023972,
+   "sha256": "d10403f7a2e5f216b648f05838f049fa7448c283ec0bfef668d9c1c67f0ec25c",
+   "slug": "bib-lady-1722616505202e-book20bh2b-20lady",
+   "paginas": 27,
+   "leitura": {
+    "ocr": 3,
+    "texto": 24
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1Pu-cb9WZeDWWqL48I2RWY6dLSFSSjT3W",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1722619215934Lady_Arquitetura_Catalogo_Colab-BH-Arq_Health-Care_Digital_V2.pdf",
+   "titulo": "1722619215934Lady_Arquitetura_Catalogo_Colab-BH-Arq_Health-Care_Digital_V2.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "application/pdf",
+   "bytes": 1356918,
+   "sha256": "79eafa3f25af915b55434e16b9ec5c2170ca0732542a68e0d7ca55cfee8e964f",
+   "slug": "bib-lady-1722619215934lady-arquitetura-catalogo-c",
+   "paginas": 12,
+   "leitura": {
+    "ocr": 12
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1gE7v8L-9uQg2UKq5MmYnhLvLkbWn9Sv9",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ROCKFON/tropic-catalogo.pdf",
+   "titulo": "tropic-catalogo.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ROCKFON",
+   "mimeType": "application/pdf",
+   "bytes": 1015705,
+   "sha256": "e41bdec0c3917eb9a299ce929394389ec636cbe73c008791604c5b016405c37e",
+   "slug": "bib-rockfon-tropic-catalogo",
+   "paginas": 4,
+   "leitura": {
+    "texto": 4
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1D6XN0KnhOjCa43s-JBkD8qUjhx8qfm3K",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ROCKFON/Sonar-catalogo.pdf",
+   "titulo": "Sonar-catalogo.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ROCKFON",
+   "mimeType": "application/pdf",
+   "bytes": 840655,
+   "sha256": "79d612677c2527bb9c40a863dfe95617127a1aa89c23a361c3add63dc5eb0901",
+   "slug": "bib-rockfon-sonar-catalogo",
+   "paginas": 4,
+   "leitura": {
+    "ocr": 1,
+    "texto": 3
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1l5GhDIPLGXbk35kdcITlbEfjhVhqdY6W",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ROCKFON/pacific_catalogo.pdf",
+   "titulo": "pacific_catalogo.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ROCKFON",
+   "mimeType": "application/pdf",
+   "bytes": 1018293,
+   "sha256": "71ebec0599fa735f6511bf3666df3d085dddaec35f1e25a248c3331fb0638cf9",
+   "slug": "bib-rockfon-pacific-catalogo",
+   "paginas": 4,
+   "leitura": {
+    "texto": 4
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "17D7krdHL22c_ZuWqCM_aweiclQANizBL",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ROCKFON/ROCKFON-CINEMA-BLACK1.pdf",
+   "titulo": "ROCKFON-CINEMA-BLACK1.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ROCKFON",
+   "mimeType": "application/pdf",
+   "bytes": 1250133,
+   "sha256": "890e1ec11b8ec3751773876c2ebca7cdfedb06907bcdbbd56c54751ba144260b",
+   "slug": "bib-rockfon-rockfon-cinema-black1",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1RZ3GAxBFMokRsB_Zne3C2bERzthKlKFV",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/GARBE/METALFORT/FICHA-TECNICA-METALFORT-NUVENS.pdf",
+   "titulo": "FICHA-TECNICA-METALFORT-NUVENS.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "GARBE",
+   "mimeType": "application/pdf",
+   "bytes": 9885462,
+   "sha256": "1d5b2c1cb0e24b4235f0c06b48b45a341cfee1e98e07a60359e6a973600812f9",
+   "slug": "bib-garbe-ficha-tecnica-metalfort-nuvens",
+   "paginas": 13,
+   "leitura": {
+    "ocr": 2,
+    "texto": 11
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [1, 12]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1eG5-oW5lNqS26L8UDvwG6wUHAYBPD_v8",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/GARBE/METALFORT/FICHA-TECNICA-METALFORT-PADRAO.pdf",
+   "titulo": "FICHA-TECNICA-METALFORT-PADRAO.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "GARBE",
+   "mimeType": "application/pdf",
+   "bytes": 9780580,
+   "sha256": "794a6795c3fe0cd76f84801184d2f4c2a5819e1d4e331b5807c54834af0b2820",
+   "slug": "bib-garbe-ficha-tecnica-metalfort-padrao",
+   "paginas": 14,
+   "leitura": {
+    "ocr": 2,
+    "texto": 12
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [1, 13]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1MerYkZ_xOGVT-a1kUpSEbDZr0O2PGEou",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/GARBE/METALFORT/FICHA-TECNICA-METALFORT-REVESTIMENTO-DE-PAREDE.pdf",
+   "titulo": "FICHA-TECNICA-METALFORT-REVESTIMENTO-DE-PAREDE.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "GARBE",
+   "mimeType": "application/pdf",
+   "bytes": 8248669,
+   "sha256": "c78b678176ebc03ef4f3811c078f7d6c17b759a114599b6c24bd4395f7793e13",
+   "slug": "bib-garbe-ficha-tecnica-metalfort-revestimento-de",
+   "paginas": 14,
+   "leitura": {
+    "ocr": 2,
+    "texto": 12
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1HqWbxbXC1KPjbgadDTf8OLVZFgeLrfvO",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/GARBE/METALFORT/Imagem do WhatsApp de 2023-06-09 à(s) 05.54.55_cea841fe.jpg",
+   "titulo": "Imagem do WhatsApp de 2023-06-09 à(s) 05.54.55_cea841fe.jpg",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "GARBE",
+   "mimeType": "image/jpeg",
+   "bytes": 84266,
+   "sha256": "a87ff8b5694fbe89169aac3f49bb9ea88165e851923fe93dff19bbdfdb434c49",
+   "slug": "bib-garbe-imagem-do-whatsapp-de-2023-06-09-a-s-05",
+   "paginas": 1,
+   "leitura": {
+    "ocr": 1
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [1]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1qnYNSiUeiJzOQg_elSRDeDi8RK2i6R4p",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/GARBE/METALFORT/Metalfort 81 AL ISO.pdf",
+   "titulo": "Metalfort 81 AL ISO.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "GARBE",
+   "mimeType": "application/pdf",
+   "bytes": 78940,
+   "sha256": "005e4bc6039d5436babefb0f5b6edaa711a0d1758b3ec1623bb5b08efb17f081",
+   "slug": "bib-garbe-metalfort-81-al-iso",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1CV5hs4NjpYvGe689rcRKcmbfCcpkEXjc",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/GARBE/METALFORT/Imagem do WhatsApp de 2023-06-09 à(s) 05.56.30_1da9dbcf.jpg",
+   "titulo": "Imagem do WhatsApp de 2023-06-09 à(s) 05.56.30_1da9dbcf.jpg",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "GARBE",
+   "mimeType": "image/jpeg",
+   "bytes": 329104,
+   "sha256": "725b2202b2535c471d95587942ab53ebf270236c8603a080af0ff053180fa90c",
+   "slug": "bib-garbe-imagem-do-whatsapp-de-2023-06-09-a-s-05-2",
+   "paginas": 1,
+   "leitura": {
+    "ocr": 1
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1rVcWu1CibpBDpQMGYvhM3KUHm5QaJyfv",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/GARBE/FORROFORT/Imagem do WhatsApp de 2024-04-19 à(s) 11.03.51_a0502b9f.jpg",
+   "titulo": "Imagem do WhatsApp de 2024-04-19 à(s) 11.03.51_a0502b9f.jpg",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "GARBE",
+   "mimeType": "image/jpeg",
+   "bytes": 162710,
+   "sha256": "e4d3dfa0fe2c261d439cea22c1575651af1ecadfca81fdbbde4df4f74de00e8e",
+   "slug": "bib-garbe-imagem-do-whatsapp-de-2024-04-19-a-s-11",
+   "paginas": 1,
+   "leitura": {
+    "ocr": 1
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [1]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1LFwyHocE3bI47WvEeKAD80xTIGV8bzD6",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/GARBE/FORROFORT/Imagem do WhatsApp de 2024-04-19 à(s) 11.03.51_6bc403b8.jpg",
+   "titulo": "Imagem do WhatsApp de 2024-04-19 à(s) 11.03.51_6bc403b8.jpg",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "GARBE",
+   "mimeType": "image/jpeg",
+   "bytes": 162710,
+   "sha256": "e4d3dfa0fe2c261d439cea22c1575651af1ecadfca81fdbbde4df4f74de00e8e",
+   "duplicata_de": "bib-garbe-imagem-do-whatsapp-de-2024-04-19-a-s-11",
+   "situacao": "duplicata (não indexada)"
+  },
+  {
+   "drive_file_id": "1lniO4hVMdpTS4TXsBHqyoTF8fDYgLD5W",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/GARBE/FORROFORT/Imagem do WhatsApp de 2024-05-28 à(s) 15.44.54_eb33a249.jpg",
+   "titulo": "Imagem do WhatsApp de 2024-05-28 à(s) 15.44.54_eb33a249.jpg",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "GARBE",
+   "mimeType": "image/jpeg",
+   "bytes": 371282,
+   "sha256": "a3229eba644b696c54ce28738a8a20aab1ac9d606a976ae222c928bfb4bec0a5",
+   "slug": "bib-garbe-imagem-do-whatsapp-de-2024-05-28-a-s-15",
+   "paginas": 1,
+   "leitura": {
+    "ocr": 1
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [1]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1kHfkvXMViIx5jgllAc5geEsJW50pgtk-",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/GARBE/FORROFORT/Imagem do WhatsApp de 2024-05-28 à(s) 15.58.12_188602ca.jpg",
+   "titulo": "Imagem do WhatsApp de 2024-05-28 à(s) 15.58.12_188602ca.jpg",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "GARBE",
+   "mimeType": "image/jpeg",
+   "bytes": 827432,
+   "sha256": "ebf794d522e95fda7ddb4d6aab86a5f9c7ecbaf29792b402b39810276c9826ef",
+   "slug": "bib-garbe-imagem-do-whatsapp-de-2024-05-28-a-s-15-2",
+   "paginas": 1,
+   "leitura": {
+    "ocr": 1
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [1]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1WyZlHNfMEdgwulI1mfVAcPEMyLGAX0iq",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/GARBE/FORROFORT/Imagem do WhatsApp de 2024-05-28 à(s) 15.58.11_bacd93a3.jpg",
+   "titulo": "Imagem do WhatsApp de 2024-05-28 à(s) 15.58.11_bacd93a3.jpg",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "GARBE",
+   "mimeType": "image/jpeg",
+   "bytes": 415363,
+   "sha256": "27ce13c2fe055daa6df572458aa103506302a86e74e830d57ff56570cd38f854",
+   "slug": "bib-garbe-imagem-do-whatsapp-de-2024-05-28-a-s-15-3",
+   "paginas": 1,
+   "leitura": {
+    "ocr": 1
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [1]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1hZcAXTV7iblzm_JWmLsJITxGL58fdz6I",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/AVANÇO/AVANÇO ACÚSTICA_CATÁLOGO INNOVATECH.pdf",
+   "titulo": "AVANÇO ACÚSTICA_CATÁLOGO INNOVATECH.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "AVANÇO",
+   "mimeType": "application/pdf",
+   "bytes": 10164607,
+   "sha256": "eba970473f5f450c8e33981cba0c75e4f6ab724cc8a4fc6012ce45899ee5738e",
+   "slug": "bib-avanco-avanco-acustica-catalogo-innovatech",
+   "paginas": 17,
+   "leitura": {
+    "ocr": 1,
+    "texto": 16
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto).",
+    "OCR com baixa confiança (<70.0%) nas páginas: [1]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1v5av8Dmmah49TKPtAgMP_Uzr4h6vTjLC",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/AVANÇO/AVANÇO ACÚSTICA_CATÁLOGO DE BAFFLE STANDART.pdf",
+   "titulo": "AVANÇO ACÚSTICA_CATÁLOGO DE BAFFLE STANDART.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "AVANÇO",
+   "mimeType": "application/pdf",
+   "bytes": 5984133,
+   "sha256": "f2674eeb75d02c886b0d53270eb541f465b7ef7e5dfd6094b96aa444bb1e0c2b",
+   "slug": "bib-avanco-avanco-acustica-catalogo-de-baffle-stand",
+   "paginas": 11,
+   "leitura": {
+    "ocr": 1,
+    "texto": 10
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1_AUqJtbbfuWi5LlyMRxR2Mgh6Y_Q4Wga",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/AMBI/Tabelas-e-Graficos-Ambi-9a-edicao.pdf",
+   "titulo": "Tabelas-e-Graficos-Ambi-9a-edicao.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "AMBI",
+   "mimeType": "application/pdf",
+   "bytes": 5549332,
+   "sha256": "2b67f9f8f645ed5e4a05c77f8f6d70e615869d7b4f5fba29cb798b5a40dd054c",
+   "slug": "bib-ambi-tabelas-e-graficos-ambi-9a-edicao",
+   "paginas": 10,
+   "leitura": {
+    "texto": 10
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1faIAuYLXJLOg3O7Hd3c17SZNxSLhvur_",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/TRISOFT/trisoft_catalogo_2019_baffles.pdf",
+   "titulo": "trisoft_catalogo_2019_baffles.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "TRISOFT",
+   "mimeType": "application/pdf",
+   "bytes": 2634141,
+   "sha256": "c4460d5d6af45535f1efd09f50f92ac1be93f76997aa2d685ebfdcf121eab87c",
+   "slug": "bib-trisoft-trisoft-catalogo-2019-baffles",
+   "paginas": 6,
+   "leitura": {
+    "ocr": 6
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [1, 4]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1mcVYHvFXZ_WTJvAVX2f3wBTwFlwXPiA6",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/Solo Square-Systempage.pdf",
+   "titulo": "Solo Square-Systempage.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 2434382,
+   "sha256": "3e746ff16d9ae851b05e736aef6414533f1dafdca913dda9b25edfbda12a62c0",
+   "slug": "bib-ecophon-solo-square-systempage",
+   "paginas": 6,
+   "leitura": {
+    "texto": 6
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1c4LKY4exPko0Q4bMxU2kf_4sMIHSasIH",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/KNAUF/AMF TOPIQ Prime ficha tecnica.pdf",
+   "titulo": "AMF TOPIQ Prime ficha tecnica.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "KNAUF",
+   "mimeType": "application/pdf",
+   "bytes": 1549786,
+   "sha256": "818f6d2b77c357e7ee4fa3401158eaff7288c2108d88cd6edc1ea621be06f752",
+   "slug": "bib-knauf-amf-topiq-prime-ficha-tecnica",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1t9EBv-ZdTR2pxf4u-91Y81v44ce44qx9",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FADE ONE/IG_669 Fade Suspended Installation.pdf",
+   "titulo": "IG_669 Fade Suspended Installation.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 6158836,
+   "sha256": "5ab409eee6fbe06998dc6b511aefefdb2fd6279fa89ff7d0b537c8056cfbff52",
+   "slug": "bib-ecophon-ig-669-fade-suspended-installation",
+   "paginas": 36,
+   "leitura": {
+    "texto": 33,
+    "ocr": 3
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [15]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1AgEmtgFE-z8zZw0cqRUf2jqvnmFM5zBc",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FADE ONE/IG_666 Fade Direct Installation.pdf",
+   "titulo": "IG_666 Fade Direct Installation.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 3399363,
+   "sha256": "7c14882708e853534387b5735c391c7e827e9b54c2abb20de92a7af067f37c2e",
+   "slug": "bib-ecophon-ig-666-fade-direct-installation",
+   "paginas": 27,
+   "leitura": {
+    "texto": 24,
+    "ocr": 3
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [6, 9]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1BQpNdK3fnOznvkktQZad0qurAioplxvL",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FADE ONE/Ecophon Fade™ ONE Smooth -Systempage.pdf",
+   "titulo": "Ecophon Fade™ ONE Smooth -Systempage.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 6858401,
+   "sha256": "0ebdb6f8422263718cce6cec0d163684c805d7e229a5f26f79b6d4421d64d8cc",
+   "slug": "bib-ecophon-ecophon-fade-one-smooth-systempage",
+   "paginas": 9,
+   "leitura": {
+    "texto": 9
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1KceHehS0CXYyDtRtlUNpqQg9oy1dyXcb",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FADE ONE/IG_668 Fade Suspended Installation.pdf",
+   "titulo": "IG_668 Fade Suspended Installation.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 4526947,
+   "sha256": "e8f8fdf7b03758bb5d951026e0a32c644b96366970faadec178b175707f8a043",
+   "slug": "bib-ecophon-ig-668-fade-suspended-installation",
+   "paginas": 24,
+   "leitura": {
+    "texto": 24
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1sfq-QoEXcNFwW6wRwO5EyYd7bRyGpn59",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/HERADESIGN/Instrucoes-de-Instalacao-Heradesign.pdf",
+   "titulo": "Instrucoes-de-Instalacao-Heradesign.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "HERADESIGN",
+   "mimeType": "application/pdf",
+   "bytes": 2837863,
+   "sha256": "2bd4d013c59b84e298bd5b2a04abb67f21edf769c2e075e5014b8aa75f30f361",
+   "slug": "bib-heradesign-instrucoes-de-instalacao-heradesign",
+   "paginas": 88,
+   "leitura": {
+    "ocr": 3,
+    "texto": 85
+   },
+   "avisos": [
+    "6 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto).",
+    "OCR com baixa confiança (<70.0%) nas páginas: [25, 62]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1K7F9LjM5FQQUYkOo2mBSfgwC-Mw89Y3P",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/HERADESIGN/6-REVESTIMENTO-DIRETO-DE-PAREDES-E-TETOS.pdf",
+   "titulo": "6-REVESTIMENTO-DIRETO-DE-PAREDES-E-TETOS.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "HERADESIGN",
+   "mimeType": "application/pdf",
+   "bytes": 153370,
+   "sha256": "ff18b6d7808609b7a2434b28db82bd3c016c6677b1e384dbf8d62917756c3889",
+   "slug": "bib-heradesign-6-revestimento-direto-de-paredes-e-tetos",
+   "paginas": 3,
+   "leitura": {
+    "ocr": 1,
+    "texto": 2
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [1]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1tJvingGrQn79-IqHQGfQZkI0hrnnh5Rq",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/HERADESIGN/5-FORRO-MODULAR.pdf",
+   "titulo": "5-FORRO-MODULAR.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "HERADESIGN",
+   "mimeType": "application/pdf",
+   "bytes": 196807,
+   "sha256": "25ec2afadae67d2dd8b832c23ea1f2c3ce29f5f105c8c53041cb8e03ffd91102",
+   "slug": "bib-heradesign-5-forro-modular",
+   "paginas": 8,
+   "leitura": {
+    "texto": 8
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "14ZZ2uXuSW41HLTExfc6m-ebCniEKh3J4",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/HERADESIGN/4-BEFFLES.pdf",
+   "titulo": "4-BEFFLES.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "HERADESIGN",
+   "mimeType": "application/pdf",
+   "bytes": 89047,
+   "sha256": "f46ef88f351bc1e2e8f21b1a6f9ea657ac7887c685a8d07188fe5e1fc4336d23",
+   "slug": "bib-heradesign-4-beffles",
+   "paginas": 2,
+   "leitura": {
+    "texto": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1LtXN1Gvflz3vnBNps9wb7XieMa3CzQsH",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/HERADESIGN/3-ILHAS-ACUSTICAS.pdf",
+   "titulo": "3-ILHAS-ACUSTICAS.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "HERADESIGN",
+   "mimeType": "application/pdf",
+   "bytes": 130599,
+   "sha256": "53e900c5a616423b9d80e2ecd1883aea07279a2ad3fd9e353e092befdf012fc0",
+   "slug": "bib-heradesign-3-ilhas-acusticas",
+   "paginas": 4,
+   "leitura": {
+    "texto": 4
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1CxV9vf37F5YHo4-OKqelTjF-vxEYVxOe",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/HERADESIGN/2-TETO-ESTRUTURADO-COM-PERFIL-DE-MADEIRA.pdf",
+   "titulo": "2-TETO-ESTRUTURADO-COM-PERFIL-DE-MADEIRA.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "HERADESIGN",
+   "mimeType": "application/pdf",
+   "bytes": 433048,
+   "sha256": "09855d56b5ceebfac2a3736e0cdaa402cc382c5cb29e2c2a06eabfe1780d6ea1",
+   "slug": "bib-heradesign-2-teto-estruturado-com-perfil-de-madeira",
+   "paginas": 10,
+   "leitura": {
+    "texto": 10
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1Q37B18DVLZ6Y3fJ-k7-6PhiNxWz2GPrd",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/HERADESIGN/1-REVESTIMENTO-DE-PAREDE-EM-ESTRUTURA-METALICA.pdf",
+   "titulo": "1-REVESTIMENTO-DE-PAREDE-EM-ESTRUTURA-METALICA.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "HERADESIGN",
+   "mimeType": "application/pdf",
+   "bytes": 522384,
+   "sha256": "4e561f1ac0a4bd01c27d00364fce5b042c24ec9ca4f28e33897f44830c2f8972",
+   "slug": "bib-heradesign-1-revestimento-de-parede-em-estrutura-me",
+   "paginas": 8,
+   "leitura": {
+    "texto": 8
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1L67M_GJh-3mCcz7zi7EcBzFGRfCTO7am",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/HERADESIGN/08-heradesign-plano-plus.pdf",
+   "titulo": "08-heradesign-plano-plus.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "HERADESIGN",
+   "mimeType": "application/pdf",
+   "bytes": 768472,
+   "sha256": "2f509692ebb2499220e7ae5685a7f9b1a994dbb8dfc622c94bc64db4a80e2226",
+   "slug": "bib-heradesign-08-heradesign-plano-plus",
+   "paginas": 4,
+   "leitura": {
+    "ocr": 1,
+    "texto": 3
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "15nGDCOW3rgy0QVIePGzYYS3DVAJ65rBb",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/HERADESIGN/07-heradesign-superfine-plus.pdf",
+   "titulo": "07-heradesign-superfine-plus.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "HERADESIGN",
+   "mimeType": "application/pdf",
+   "bytes": 845969,
+   "sha256": "ddb28e7f9dbda2199279ab6039ecb5e32fd8de7be8fdafdfbabed84d7895d0bc",
+   "slug": "bib-heradesign-07-heradesign-superfine-plus",
+   "paginas": 4,
+   "leitura": {
+    "ocr": 1,
+    "texto": 3
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1qv1UavRpNFlsJcAEr7IB-GnvXJOG8_FK",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/HERADESIGN/06-heradesign-micro-plus.pdf",
+   "titulo": "06-heradesign-micro-plus.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "HERADESIGN",
+   "mimeType": "application/pdf",
+   "bytes": 762857,
+   "sha256": "91dccbd5c6ea420855abf29663ec34824faebda8edf05b4061868a30bfb4bb80",
+   "slug": "bib-heradesign-06-heradesign-micro-plus",
+   "paginas": 4,
+   "leitura": {
+    "ocr": 1,
+    "texto": 3
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1v--84oSd5nxTwlHX7-kB18pb1JX_hqLb",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/HERADESIGN/04-heradesign-macro.pdf",
+   "titulo": "04-heradesign-macro.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "HERADESIGN",
+   "mimeType": "application/pdf",
+   "bytes": 666734,
+   "sha256": "f8cfcac5abd58c49097fcca4178e06c19c2e84fe1e4db3fe475e62f5ae693403",
+   "slug": "bib-heradesign-04-heradesign-macro",
+   "paginas": 3,
+   "leitura": {
+    "ocr": 1,
+    "texto": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1U_nKk6WygExO7swKjD0zY7JxjI1rJALH",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/HERADESIGN/01-heradesign-superfine.pdf",
+   "titulo": "01-heradesign-superfine.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "HERADESIGN",
+   "mimeType": "application/pdf",
+   "bytes": 1941400,
+   "sha256": "32299fc1f99ae1316f61124087d681ed608d3df520eca8e1a805880fa2cf5f49",
+   "slug": "bib-heradesign-01-heradesign-superfine",
+   "paginas": 7,
+   "leitura": {
+    "ocr": 1,
+    "texto": 6
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1BCc0vgP3Gb0it_bi2vk8EeXbU7Nnx2M2",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/HERADESIGN/03-heradesign-micro.pdf",
+   "titulo": "03-heradesign-micro.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "HERADESIGN",
+   "mimeType": "application/pdf",
+   "bytes": 1682199,
+   "sha256": "a4300b2550a588b5efa5d1266059238b794211f427c3fde3bc0fd54fe7caaef3",
+   "slug": "bib-heradesign-03-heradesign-micro",
+   "paginas": 6,
+   "leitura": {
+    "ocr": 1,
+    "texto": 5
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1wpzx4i63bg1EtClLEDHHEyjkrxDy-jWY",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/HERADESIGN/05-heradesign-superfine-a2.pdf",
+   "titulo": "05-heradesign-superfine-a2.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "HERADESIGN",
+   "mimeType": "application/pdf",
+   "bytes": 1684017,
+   "sha256": "512d17e5baba7e8d80b1ce78751b345f003a1efdf31aa7277a9b3dc49c8f607f",
+   "slug": "bib-heradesign-05-heradesign-superfine-a2",
+   "paginas": 4,
+   "leitura": {
+    "ocr": 1,
+    "texto": 3
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1YwfZktWKhEKxtrp9x3F73scR1n5RZLUH",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/HERADESIGN/02-heradesign-fine.pdf",
+   "titulo": "02-heradesign-fine.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "HERADESIGN",
+   "mimeType": "application/pdf",
+   "bytes": 1103802,
+   "sha256": "246d2fbb54fd4ceac14704d55ea0675194d2cc8eb1ca2b7e5ff93abba0402ec6",
+   "slug": "bib-heradesign-02-heradesign-fine",
+   "paginas": 7,
+   "leitura": {
+    "ocr": 1,
+    "texto": 6
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1AdqvsHnpAtnLbTePixn3gF9wumxi2Wg6",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/HERADESIGN/Catalogo-Heradesing.pdf",
+   "titulo": "Catalogo-Heradesing.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "HERADESIGN",
+   "mimeType": "application/pdf",
+   "bytes": 5343781,
+   "sha256": "51b861d404533400075f4ad797da094cbdefcc26af9e60fac4153ae11d18e7ab",
+   "slug": "bib-heradesign-catalogo-heradesing",
+   "paginas": 8,
+   "leitura": {
+    "ocr": 1,
+    "texto": 7
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1jG-yQ77IH3tG_2SJhtYQePp8p87tDDLT",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS FRIEZE/fdb51770-4fe2-47f3-9329-8ee6a5c6fdae.zip",
+   "titulo": "fdb51770-4fe2-47f3-9329-8ee6a5c6fdae.zip",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/zip",
+   "bytes": 6392952,
+   "sha256": "72e308aabfba715ed7339b4abe09caa04d378b07ba223e66c22396717644fcc2",
+   "situacao": "registrado (formato não indexável)"
+  },
+  {
+   "drive_file_id": "1nvELm_y9CUWhEYmNiurm3twL2bMBOo_B",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS SQ/c54783e5-bc0d-4ad7-9828-960948435c44.zip",
+   "titulo": "c54783e5-bc0d-4ad7-9828-960948435c44.zip",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/zip",
+   "bytes": 1290702,
+   "sha256": "80a251087088d9deb8bb8c61e19d8f0558d692735f6b3fc39f83e6afc7e4f094",
+   "situacao": "registrado (formato não indexável)"
+  },
+  {
+   "drive_file_id": "1O_6nDIJBvfdKfRuHq-a_7HqqAwQnewJj",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS LEVELS/cdd31241-4007-4ef4-9a3e-3bb02ca23d73.zip",
+   "titulo": "cdd31241-4007-4ef4-9a3e-3bb02ca23d73.zip",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/zip",
+   "bytes": 1958468,
+   "sha256": "226443ad002bab70d8e956102edf9e81645840373a5b840b8eddc30a18ffb22f",
+   "situacao": "registrado (formato não indexável)"
+  },
+  {
+   "drive_file_id": "1-ILC9s6ndkT320fSMrUTkjjP4QNIBfM1",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS FLEXIFORM A/0ba7847f-0e92-43f2-ace0-fd1a74905f7c.zip",
+   "titulo": "0ba7847f-0e92-43f2-ace0-fd1a74905f7c.zip",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/zip",
+   "bytes": 3653107,
+   "sha256": "aea965df181df675443d993213a37db5df64390d6753ab7ed8ef01fd5a2c52bf",
+   "situacao": "registrado (formato não indexável)"
+  },
+  {
+   "drive_file_id": "1bQT8HcajejEB5WFJv4ay0dSe83MtOjPH",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS Ds/455ca35f-385c-42a4-b60d-241046737e21.zip",
+   "titulo": "455ca35f-385c-42a4-b60d-241046737e21.zip",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/zip",
+   "bytes": 10151865,
+   "sha256": "f12ab6f4710082e42100b087615459e1fc2f9f201047a36eb377c7340bc4fc8f",
+   "situacao": "registrado (formato não indexável)"
+  },
+  {
+   "drive_file_id": "13EuVWJK58oOaJ97ZwtK6qYTIfc2foH23",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS EDGE 500/b691cbb8-1e17-42c1-b4e1-330522172301.zip",
+   "titulo": "b691cbb8-1e17-42c1-b4e1-330522172301.zip",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/zip",
+   "bytes": 1113564,
+   "sha256": "ed24a364455c9fbe4bd09c9931158d608bb54363745a413723e4f89d0bfee71c",
+   "situacao": "registrado (formato não indexável)"
+  },
+  {
+   "drive_file_id": "19jW8IShcna9Qn-JjCKJtijdvLh3467GP",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS E/114da6e5-6a35-4ec6-a218-a64d41460e7d.zip",
+   "titulo": "114da6e5-6a35-4ec6-a218-a64d41460e7d.zip",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/zip",
+   "bytes": 3889651,
+   "sha256": "68ac42c52312533eb04322c0b3d2e3faa7324b8acc98f2fe6e839dd63561782d",
+   "situacao": "registrado (formato não indexável)"
+  },
+  {
+   "drive_file_id": "1haFZ2q1nzPxnSvVZwgvTeOPUoUeP6Hkb",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS FIXIFORM E/4f2cf9bb-320f-42a2-8854-822af6383905.zip",
+   "titulo": "4f2cf9bb-320f-42a2-8854-822af6383905.zip",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/zip",
+   "bytes": 903128,
+   "sha256": "7d27106b2e048b98b4b79b05ee79cf758da6e830173cc3f46eb3e0db4718525b",
+   "situacao": "registrado (formato não indexável)"
+  },
+  {
+   "drive_file_id": "1fJA63MgU_McJw6tBPXFn4JkhSq6XLTNR",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS Ez/fc434418-89b9-4c51-88e8-6d92e6e34c2d.zip",
+   "titulo": "fc434418-89b9-4c51-88e8-6d92e6e34c2d.zip",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/zip",
+   "bytes": 2876371,
+   "sha256": "92d560820dbc9b2f30026c56086f7e6f896430e96530cef5e6ca75b45f135220",
+   "situacao": "registrado (formato não indexável)"
+  },
+  {
+   "drive_file_id": "1DQn38zmJWd6LLlgPVbD44msHhqRnkTNa",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS FIXIFORM Ds/3605b464-0f40-46de-af39-64e6642c4c59.zip",
+   "titulo": "3605b464-0f40-46de-af39-64e6642c4c59.zip",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/zip",
+   "bytes": 2117512,
+   "sha256": "0a6da11c2b077586abd33469b63698cfaeeb7d7a3d71ef954117c0f17f827cc9",
+   "situacao": "registrado (formato não indexável)"
+  },
+  {
+   "drive_file_id": "1-dxk5rZ3HuWhOOQ6dvB2fpM-Nkcu2T6Y",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS Dg/3db0d939-cfa8-4d83-aa5a-18ed7236e4ce.zip",
+   "titulo": "3db0d939-cfa8-4d83-aa5a-18ed7236e4ce.zip",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/zip",
+   "bytes": 2893863,
+   "sha256": "b5ad77b3443cbcfd1aaa7e66ecfcaa371e34b966b79473f5ce4402b28b687732",
+   "situacao": "registrado (formato não indexável)"
+  },
+  {
+   "drive_file_id": "1gGl0FGErqbzcKtlbidRADeRvp3SgB1Dp",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS F/ad8b8fe9-8df5-4bbd-80fd-04ff5acb587b.zip",
+   "titulo": "ad8b8fe9-8df5-4bbd-80fd-04ff5acb587b.zip",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/zip",
+   "bytes": 5543125,
+   "sha256": "97e6a46a1e87be52b8d4ad3ce0568465bef849156e7e80a43f83043c7e50a2e2",
+   "situacao": "registrado (formato não indexável)"
+  },
+  {
+   "drive_file_id": "1AjHjV3vu27jxtcKHvBY-KAFOstuPE8f5",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS B/cd59a348-8324-440b-bbfe-7f5bd9e417ce.zip",
+   "titulo": "cd59a348-8324-440b-bbfe-7f5bd9e417ce.zip",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/zip",
+   "bytes": 3337981,
+   "sha256": "8cf01815a49b48a3d665cca564acb0ceb0c95e12257a6342e6479ee59a9e6a20",
+   "situacao": "registrado (formato não indexável)"
+  },
+  {
+   "drive_file_id": "1CW6oywfy3nKHQJl7CdGd2zGTTiBHxc_h",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS A/8f1b6f42-88fb-4935-96da-64beccd54981.zip",
+   "titulo": "8f1b6f42-88fb-4935-96da-64beccd54981.zip",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/zip",
+   "bytes": 4577979,
+   "sha256": "8a0127bb53b560579f5e686cecf7f2cd2317cf904935fd1decf6bb731caff993",
+   "situacao": "registrado (formato não indexável)"
+  },
+  {
+   "drive_file_id": "1utnQiSyJqFQNoZxtOJ-H60oWWJQojF3W",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/INGERMAN/BAFFLE ACÚSTICA SATELLITE/CATALOGO-2025-BAFFLE-SATELLITE-INGERMANN.pdf",
+   "titulo": "CATALOGO-2025-BAFFLE-SATELLITE-INGERMANN.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "INGERMAN",
+   "mimeType": "application/pdf",
+   "bytes": 2785459,
+   "sha256": "bcfca5d8c0c4940e4a98958e403fd6646395c3f059c8e8ae425652b268928011",
+   "slug": "bib-ingerman-catalogo-2025-baffle-satellite-ingermann",
+   "paginas": 15,
+   "leitura": {
+    "texto": 15
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1j0SI14Jj02IX4ipjRF5FmdnnRSC4NfrF",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/INGERMAN/NUVEM ACÚSTICA SATELLITE/CATALOGO-2025-NUVEM-SATELLITE-INGERMANN.pdf",
+   "titulo": "CATALOGO-2025-NUVEM-SATELLITE-INGERMANN.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "INGERMAN",
+   "mimeType": "application/pdf",
+   "bytes": 2440584,
+   "sha256": "0306c29406fbbf40f537911ed0d8c5d0b6661f9f587547363136519a46cd87a3",
+   "slug": "bib-ingerman-catalogo-2025-nuvem-satellite-ingermann",
+   "paginas": 13,
+   "leitura": {
+    "texto": 13
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1uVk9sOa5l5IDNmHSvTVPAfW0x5jjs48n",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/INGERMAN/WOODACOUSTIC/FICHATECNICA-FORRO.pdf",
+   "titulo": "FICHATECNICA-FORRO.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "INGERMAN",
+   "mimeType": "application/pdf",
+   "bytes": 2008998,
+   "sha256": "290d7c1c0e86391a35e738eded35135229ec2d64964cbff12f31cc02fc6edfb3",
+   "slug": "bib-ingerman-fichatecnica-forro",
+   "paginas": 2,
+   "leitura": {
+    "ocr": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1WdKD1Ve6QWNZpEpjSKMPzPjQS-zgWA8I",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/INGERMAN/WOODACOUSTIC/CATALOGO-PERFIL-FORRO.pdf",
+   "titulo": "CATALOGO-PERFIL-FORRO.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "INGERMAN",
+   "mimeType": "application/pdf",
+   "bytes": 2328138,
+   "sha256": "4009a692f04ce3d4c8605bfa31aea74b71c5bc2c3c7dec98cb5ec67b67cae70c",
+   "slug": "bib-ingerman-catalogo-perfil-forro",
+   "paginas": 2,
+   "leitura": {
+    "ocr": 2
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1E7b4CNY0uQaFpArMN2EINkzzMje2xhym",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/INGERMAN/WOODACOUSTIC/MANUAL-DE-INSTALACAO-WOODACOUSTIC-INGERMANN-scaled.jpg",
+   "titulo": "MANUAL-DE-INSTALACAO-WOODACOUSTIC-INGERMANN-scaled.jpg",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "INGERMAN",
+   "mimeType": "image/jpeg",
+   "bytes": 597315,
+   "sha256": "53ae69be172345b8b538583f16bcd5df657078bd17c845ed638450993cd24586",
+   "slug": "bib-ingerman-manual-de-instalacao-woodacoustic-ingerm",
+   "paginas": 1,
+   "leitura": {
+    "ocr": 1
+   },
+   "avisos": [],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "13N5ig63aMgS5-ZIKi7DmGeUdiLn1pozQ",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/INGERMAN/WOODACOUSTIC/Catalogo-WoodAcoustic-Ingermann-2022.pdf",
+   "titulo": "Catalogo-WoodAcoustic-Ingermann-2022.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "INGERMAN",
+   "mimeType": "application/pdf",
+   "bytes": 9175589,
+   "sha256": "890f17fe8b34580b7d64b2e7fabb74c823273957f22a99b7cf1d9fb3f515640c",
+   "slug": "bib-ingerman-catalogo-woodacoustic-ingermann-2022",
+   "paginas": 5,
+   "leitura": {
+    "texto": 5
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1QcYyxUZfBDcfoXSjivgrWC_KBmNu5-my",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/CLIPSO/Catalogo-CLIPSO-SOUND-2014-PO.pdf",
+   "titulo": "Catalogo-CLIPSO-SOUND-2014-PO.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "CLIPSO",
+   "mimeType": "application/pdf",
+   "bytes": 5044168,
+   "sha256": "a00c4b141b912b736bb5152da0bd1ead68c7d6e8ea4d8988156c2a699e9f053e",
+   "slug": "bib-clipso-catalogo-clipso-sound-2014-po",
+   "paginas": 6,
+   "leitura": {
+    "texto": 6
+   },
+   "avisos": [
+    "2 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1neQaNKkkNwZKAlKnPQ-ShLZgLtqgyWo9",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/CLIPSO/clipso-translucido-2014.pdf",
+   "titulo": "clipso-translucido-2014.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "CLIPSO",
+   "mimeType": "application/pdf",
+   "bytes": 5877460,
+   "sha256": "81fdf32534ab36cc605c34c74a8b96005308c0631360aa1ff1b364f0f732511a",
+   "slug": "bib-clipso-clipso-translucido-2014",
+   "paginas": 4,
+   "leitura": {
+    "texto": 4
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1JriVRzCpM_FALfjE9PjPQ4FR7iu9COSB",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/CLIPSO/clipso-design-2014.pdf",
+   "titulo": "clipso-design-2014.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "CLIPSO",
+   "mimeType": "application/pdf",
+   "bytes": 8700368,
+   "sha256": "e9acd19f5e851693e3e75ab4736ac3f2f27a64cd9720c4fad7d6b5b4124559c0",
+   "slug": "bib-clipso-clipso-design-2014",
+   "paginas": 6,
+   "leitura": {
+    "texto": 6
+   },
+   "avisos": [
+    "3 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1oCszHrd7jvALwqGZgKB6P0XEckRNHyhe",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/CLIPSO/clipso-construcao-modular-2014.pdf",
+   "titulo": "clipso-construcao-modular-2014.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "CLIPSO",
+   "mimeType": "application/pdf",
+   "bytes": 8640873,
+   "sha256": "d57b608342472554cbff280a30642754dd1f21ba4747490cae5051c06a1c466b",
+   "slug": "bib-clipso-clipso-construcao-modular-2014",
+   "paginas": 6,
+   "leitura": {
+    "texto": 6
+   },
+   "avisos": [
+    "2 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1F7WPUIPOs2NZhdeMVGVs7x5fP1JRSjf-",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/CLIPSO/CLIPSO-REVETEMENTS-INNOVANTS-2014-PO.pdf",
+   "titulo": "CLIPSO-REVETEMENTS-INNOVANTS-2014-PO.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "CLIPSO",
+   "mimeType": "application/pdf",
+   "bytes": 5869485,
+   "sha256": "2b630035a7b66a8f1e62af3d25afc0e2edb30af9bd4044c51f4a71ce56db3219",
+   "slug": "bib-clipso-clipso-revetements-innovants-2014-po",
+   "paginas": 4,
+   "leitura": {
+    "texto": 4
+   },
+   "avisos": [
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1VScMTuNfl-RUurHQDz3TWYiQURK1dteu",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/DB COVER/dBcomfort_EN.pdf",
+   "titulo": "dBcomfort_EN.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "DB COVER",
+   "mimeType": "application/pdf",
+   "bytes": 1194255,
+   "sha256": "c601fe226733d3bf57ffdeadf2403858b3797f75370a4ee503d95bb260f9bc16",
+   "slug": "bib-db-cover-dbcomfort-en",
+   "paginas": 24,
+   "leitura": {
+    "ocr": 3,
+    "texto": 21
+   },
+   "avisos": [
+    "2 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto).",
+    "OCR com baixa confiança (<70.0%) nas páginas: [24]"
+   ],
+   "situacao": "indexado"
+  },
+  {
+   "drive_file_id": "1jG-yQ77IH3tG_2SJhtYQePp8p87tDDLT#IG_110_Focus_frieze.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS FRIEZE/fdb51770-4fe2-47f3-9329-8ee6a5c6fdae.zip/IG_110_Focus_frieze.pdf",
+   "titulo": "IG_110_Focus_frieze.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 4190090,
+   "sha256": "99bf33272108d3657520c8a38e2e6b27a6e1b6c5a518e25657878e376a8c2883",
+   "slug": "bib-ecophon-ig-110-focus-frieze",
+   "paginas": 11,
+   "leitura": {
+    "texto": 7,
+    "ocr": 4
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [3, 7]"
+   ],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1jG-yQ77IH3tG_2SJhtYQePp8p87tDDLT#IG_239_Focus_frieze_Ds_Dg_corridor.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS FRIEZE/fdb51770-4fe2-47f3-9329-8ee6a5c6fdae.zip/IG_239_Focus_frieze_Ds_Dg_corridor.pdf",
+   "titulo": "IG_239_Focus_frieze_Ds_Dg_corridor.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 1518481,
+   "sha256": "3b06d7dae0ed0a260285a97641a0f35c190c92618e174069ae5f3851a25d2a9c",
+   "slug": "bib-ecophon-ig-239-focus-frieze-ds-dg-corridor",
+   "paginas": 5,
+   "leitura": {
+    "texto": 4,
+    "ocr": 1
+   },
+   "avisos": [],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1jG-yQ77IH3tG_2SJhtYQePp8p87tDDLT#Focus Frieze-Systempage.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS FRIEZE/fdb51770-4fe2-47f3-9329-8ee6a5c6fdae.zip/Focus Frieze-Systempage.pdf",
+   "titulo": "Focus Frieze-Systempage.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 1285076,
+   "sha256": "40a8227894185389b9bb2a6b2fb90108871ef931fbe2cafbe4f41d75d7daeda1",
+   "slug": "bib-ecophon-focus-frieze-systempage",
+   "paginas": 6,
+   "leitura": {
+    "texto": 6
+   },
+   "avisos": [],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1nvELm_y9CUWhEYmNiurm3twL2bMBOo_B#IG_107_Focus_SQ.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS SQ/c54783e5-bc0d-4ad7-9828-960948435c44.zip/IG_107_Focus_SQ.pdf",
+   "titulo": "IG_107_Focus_SQ.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 420383,
+   "sha256": "0c20d82c9e3303138b82bb6e570de096901b5faa11164cb6fbc14cfc04c0605b",
+   "slug": "bib-ecophon-ig-107-focus-sq",
+   "paginas": 5,
+   "leitura": {
+    "texto": 3,
+    "ocr": 2
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [3, 4]"
+   ],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1nvELm_y9CUWhEYmNiurm3twL2bMBOo_B#Focus SQ-Systempage.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS SQ/c54783e5-bc0d-4ad7-9828-960948435c44.zip/Focus SQ-Systempage.pdf",
+   "titulo": "Focus SQ-Systempage.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 1086327,
+   "sha256": "6791a28a533937ba568738df5d6ac6bd8fee3ac64f9863b360dd82b2036de9be",
+   "slug": "bib-ecophon-focus-sq-systempage",
+   "paginas": 5,
+   "leitura": {
+    "texto": 5
+   },
+   "avisos": [],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1O_6nDIJBvfdKfRuHq-a_7HqqAwQnewJj#IG_489_Focus_Levels.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS LEVELS/cdd31241-4007-4ef4-9a3e-3bb02ca23d73.zip/IG_489_Focus_Levels.pdf",
+   "titulo": "IG_489_Focus_Levels.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 937474,
+   "sha256": "a53aaf296380106c6a1ce7727964befc0adc7f039e2bde93fe139babc7adefa5",
+   "slug": "bib-ecophon-ig-489-focus-levels",
+   "paginas": 9,
+   "leitura": {
+    "texto": 6,
+    "ocr": 3
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [6]"
+   ],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1O_6nDIJBvfdKfRuHq-a_7HqqAwQnewJj#Focus Levels-Systempage.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS LEVELS/cdd31241-4007-4ef4-9a3e-3bb02ca23d73.zip/Focus Levels-Systempage.pdf",
+   "titulo": "Focus Levels-Systempage.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 1232784,
+   "sha256": "fe68860f8c92bc06b877c3ca1b436b46e5102e10b427ad5aa26e2ce4e5d28e70",
+   "slug": "bib-ecophon-focus-levels-systempage",
+   "paginas": 6,
+   "leitura": {
+    "texto": 6
+   },
+   "avisos": [],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1-ILC9s6ndkT320fSMrUTkjjP4QNIBfM1#IG_31_Flexiform_A.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS FLEXIFORM A/0ba7847f-0e92-43f2-ace0-fd1a74905f7c.zip/IG_31_Flexiform_A.pdf",
+   "titulo": "IG_31_Flexiform_A.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 1587583,
+   "sha256": "ecbd37c238b2c05fe9974ab37d8cdec763d7b2a6b0222926d302b0cb71f0ecc4",
+   "slug": "bib-ecophon-ig-31-flexiform-a",
+   "paginas": 6,
+   "leitura": {
+    "texto": 6
+   },
+   "avisos": [],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1-ILC9s6ndkT320fSMrUTkjjP4QNIBfM1#Focus Flexiform A-Systempage.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS FLEXIFORM A/0ba7847f-0e92-43f2-ace0-fd1a74905f7c.zip/Focus Flexiform A-Systempage.pdf",
+   "titulo": "Focus Flexiform A-Systempage.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 2602937,
+   "sha256": "607dfc7149b06b911a1b49def27d274269bc21a95b3459b52e08500000811ab8",
+   "slug": "bib-ecophon-focus-flexiform-a-systempage",
+   "paginas": 7,
+   "leitura": {
+    "texto": 7
+   },
+   "avisos": [],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1bQT8HcajejEB5WFJv4ay0dSe83MtOjPH#IG_581_Focus_Ds.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS Ds/455ca35f-385c-42a4-b60d-241046737e21.zip/IG_581_Focus_Ds.pdf",
+   "titulo": "IG_581_Focus_Ds.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 3032921,
+   "sha256": "84494e4a0012bc68e05f0289af029174c6c380d41669434524cf0ef6c47927ce",
+   "slug": "bib-ecophon-ig-581-focus-ds",
+   "paginas": 21,
+   "leitura": {
+    "texto": 20,
+    "ocr": 1
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [11]"
+   ],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1bQT8HcajejEB5WFJv4ay0dSe83MtOjPH#IG_583_Focus_Ds.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS Ds/455ca35f-385c-42a4-b60d-241046737e21.zip/IG_583_Focus_Ds.pdf",
+   "titulo": "IG_583_Focus_Ds.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 4454816,
+   "sha256": "b5a3ff792c630c58b1e8d0bcb9d30d5555bd11f698c0f67544ce68cd44c7a130",
+   "slug": "bib-ecophon-ig-583-focus-ds",
+   "paginas": 19,
+   "leitura": {
+    "texto": 19
+   },
+   "avisos": [],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1bQT8HcajejEB5WFJv4ay0dSe83MtOjPH#IG_584_Fokus_Ds.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS Ds/455ca35f-385c-42a4-b60d-241046737e21.zip/IG_584_Fokus_Ds.pdf",
+   "titulo": "IG_584_Fokus_Ds.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 4102698,
+   "sha256": "f7aeb6094088a15c26d05c88922133902f569d4e97d32ad1def2802120b6b77b",
+   "slug": "bib-ecophon-ig-584-fokus-ds",
+   "paginas": 18,
+   "leitura": {
+    "texto": 18
+   },
+   "avisos": [],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1bQT8HcajejEB5WFJv4ay0dSe83MtOjPH#Focus Ds-Systempage.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS Ds/455ca35f-385c-42a4-b60d-241046737e21.zip/Focus Ds-Systempage.pdf",
+   "titulo": "Focus Ds-Systempage.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 4185865,
+   "sha256": "96afe411b5139edb2d11a49c806e2730ceb85cbc878da463b4f7016665467fc5",
+   "slug": "bib-ecophon-focus-ds-systempage",
+   "paginas": 7,
+   "leitura": {
+    "texto": 7
+   },
+   "avisos": [],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "13EuVWJK58oOaJ97ZwtK6qYTIfc2foH23#Focus Edge 500-Systempage.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS EDGE 500/b691cbb8-1e17-42c1-b4e1-330522172301.zip/Focus Edge 500-Systempage.pdf",
+   "titulo": "Focus Edge 500-Systempage.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 1347709,
+   "sha256": "02a36d4ab91e8e31a70c583d5b9a9b447abc4dfe49b684024aabc722d1c873a1",
+   "slug": "bib-ecophon-focus-edge-500-systempage",
+   "paginas": 3,
+   "leitura": {
+    "texto": 3
+   },
+   "avisos": [],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "19jW8IShcna9Qn-JjCKJtijdvLh3467GP#IG_Edge_E_system.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS E/114da6e5-6a35-4ec6-a218-a64d41460e7d.zip/IG_Edge_E_system.pdf",
+   "titulo": "IG_Edge_E_system.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 3473957,
+   "sha256": "7ea08a53ffdd03753408d148673b9ec9ee836a539083501a591af943181b8f18",
+   "slug": "bib-ecophon-ig-edge-e-system",
+   "paginas": 16,
+   "leitura": {
+    "texto": 11,
+    "ocr": 5
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [3, 9, 10, 11]"
+   ],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "19jW8IShcna9Qn-JjCKJtijdvLh3467GP#Focus E -Systempage.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS E/114da6e5-6a35-4ec6-a218-a64d41460e7d.zip/Focus E -Systempage.pdf",
+   "titulo": "Focus E -Systempage.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 1155101,
+   "sha256": "0d796f12536268249e58203a3fe0535515cd1cf7da869378956fc89d66d1f5a2",
+   "slug": "bib-ecophon-focus-e-systempage",
+   "paginas": 6,
+   "leitura": {
+    "texto": 6
+   },
+   "avisos": [],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1haFZ2q1nzPxnSvVZwgvTeOPUoUeP6Hkb#Focus Fixiform E-Systempage.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS FIXIFORM E/4f2cf9bb-320f-42a2-8854-822af6383905.zip/Focus Fixiform E-Systempage.pdf",
+   "titulo": "Focus Fixiform E-Systempage.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 1166943,
+   "sha256": "462554773bdf74b96cf688baff40e427fad2f7e885d850dcec49d1a086aa546e",
+   "slug": "bib-ecophon-focus-fixiform-e-systempage",
+   "paginas": 5,
+   "leitura": {
+    "texto": 5
+   },
+   "avisos": [],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1fJA63MgU_McJw6tBPXFn4JkhSq6XLTNR#IG_393_Focus Ez.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS Ez/fc434418-89b9-4c51-88e8-6d92e6e34c2d.zip/IG_393_Focus Ez.pdf",
+   "titulo": "IG_393_Focus Ez.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 2225259,
+   "sha256": "defb66c92cffe3452c187f08b00d763727ea127e12128cbbd6a6cd4c96af9904",
+   "slug": "bib-ecophon-ig-393-focus-ez",
+   "paginas": 11,
+   "leitura": {
+    "texto": 8,
+    "ocr": 3
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [3, 10]"
+   ],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1fJA63MgU_McJw6tBPXFn4JkhSq6XLTNR#Focus Ez-Systempage.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS Ez/fc434418-89b9-4c51-88e8-6d92e6e34c2d.zip/Focus Ez-Systempage.pdf",
+   "titulo": "Focus Ez-Systempage.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 1154417,
+   "sha256": "de07adea9896188b48a87a8c30baa3f5dcd1ecaf67ed1577e0cf63476844d57e",
+   "slug": "bib-ecophon-focus-ez-systempage",
+   "paginas": 5,
+   "leitura": {
+    "texto": 5
+   },
+   "avisos": [],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1DQn38zmJWd6LLlgPVbD44msHhqRnkTNa#IG_619_Fixiform_Ds.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS FIXIFORM Ds/3605b464-0f40-46de-af39-64e6642c4c59.zip/IG_619_Fixiform_Ds.pdf",
+   "titulo": "IG_619_Fixiform_Ds.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 1532628,
+   "sha256": "08f147f8d0347ae32c36e71fee9047a47313e50bd618b259a6e96e6415fe2615",
+   "slug": "bib-ecophon-ig-619-fixiform-ds",
+   "paginas": 9,
+   "leitura": {
+    "texto": 9
+   },
+   "avisos": [],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1DQn38zmJWd6LLlgPVbD44msHhqRnkTNa#Focus Fixiform Ds-Systempage.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS FIXIFORM Ds/3605b464-0f40-46de-af39-64e6642c4c59.zip/Focus Fixiform Ds-Systempage.pdf",
+   "titulo": "Focus Fixiform Ds-Systempage.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 1486507,
+   "sha256": "8c511f607ed96d43024d5bf457b9d322d38f6544c978c68560eeaa44175e6f81",
+   "slug": "bib-ecophon-focus-fixiform-ds-systempage",
+   "paginas": 6,
+   "leitura": {
+    "texto": 6
+   },
+   "avisos": [],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1-dxk5rZ3HuWhOOQ6dvB2fpM-Nkcu2T6Y#IG_202_Focus_Dg.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS Dg/3db0d939-cfa8-4d83-aa5a-18ed7236e4ce.zip/IG_202_Focus_Dg.pdf",
+   "titulo": "IG_202_Focus_Dg.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 2341839,
+   "sha256": "17aad7a59e84b4e6210980ec72285632b0b9456e51a5adb97273dff654c42b97",
+   "slug": "bib-ecophon-ig-202-focus-dg",
+   "paginas": 16,
+   "leitura": {
+    "texto": 14,
+    "ocr": 2
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [3, 8]"
+   ],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1-dxk5rZ3HuWhOOQ6dvB2fpM-Nkcu2T6Y#Focus Dg-Systempage.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS Dg/3db0d939-cfa8-4d83-aa5a-18ed7236e4ce.zip/Focus Dg-Systempage.pdf",
+   "titulo": "Focus Dg-Systempage.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 1139201,
+   "sha256": "ec4c655efb34b0a68e4c2b25dc1001956b4594a0491231dfe76a7e673ad1da04",
+   "slug": "bib-ecophon-focus-dg-systempage",
+   "paginas": 5,
+   "leitura": {
+    "texto": 5
+   },
+   "avisos": [],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1gGl0FGErqbzcKtlbidRADeRvp3SgB1Dp#IG Wood trim.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS F/ad8b8fe9-8df5-4bbd-80fd-04ff5acb587b.zip/IG Wood trim.pdf",
+   "titulo": "IG Wood trim.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 1818940,
+   "sha256": "44ab21db8875aeddfa2e3f019cfc57c470a75cebf9bfa8e91b776f7caa0fce25",
+   "slug": "bib-ecophon-ig-wood-trim",
+   "paginas": 1,
+   "leitura": {
+    "texto": 1
+   },
+   "avisos": [],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1gGl0FGErqbzcKtlbidRADeRvp3SgB1Dp#IG_15_Focus_F.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS F/ad8b8fe9-8df5-4bbd-80fd-04ff5acb587b.zip/IG_15_Focus_F.pdf",
+   "titulo": "IG_15_Focus_F.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 2751755,
+   "sha256": "3c4d6939336980b13845cd64b9163f70dd5568e98652613f1e481752b668c803",
+   "slug": "bib-ecophon-ig-15-focus-f",
+   "paginas": 15,
+   "leitura": {
+    "texto": 13,
+    "ocr": 2
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [12]"
+   ],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1gGl0FGErqbzcKtlbidRADeRvp3SgB1Dp#Focus F-Systempage.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS F/ad8b8fe9-8df5-4bbd-80fd-04ff5acb587b.zip/Focus F-Systempage.pdf",
+   "titulo": "Focus F-Systempage.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 1237563,
+   "sha256": "40626da383d4e1e16cfc9deb3f784e8818d04922579ff624fe83cd66dbac3de3",
+   "slug": "bib-ecophon-focus-f-systempage",
+   "paginas": 5,
+   "leitura": {
+    "texto": 5
+   },
+   "avisos": [],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1AjHjV3vu27jxtcKHvBY-KAFOstuPE8f5#IG Wood trim.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS B/cd59a348-8324-440b-bbfe-7f5bd9e417ce.zip/IG Wood trim.pdf",
+   "titulo": "IG Wood trim.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 1818940,
+   "sha256": "44ab21db8875aeddfa2e3f019cfc57c470a75cebf9bfa8e91b776f7caa0fce25",
+   "duplicata_de": "bib-ecophon-ig-wood-trim",
+   "situacao": "duplicata (não indexada)",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1AjHjV3vu27jxtcKHvBY-KAFOstuPE8f5#IG_03_Focus_B.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS B/cd59a348-8324-440b-bbfe-7f5bd9e417ce.zip/IG_03_Focus_B.pdf",
+   "titulo": "IG_03_Focus_B.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 862721,
+   "sha256": "2666861ebafe1683688961f8a076d45f57a828ceeb1647c88013a6bcd8a3bb29",
+   "slug": "bib-ecophon-ig-03-focus-b",
+   "paginas": 10,
+   "leitura": {
+    "texto": 4,
+    "ocr": 6
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [3, 5, 6, 8, 9]"
+   ],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1AjHjV3vu27jxtcKHvBY-KAFOstuPE8f5#Focus B-Systempage.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS B/cd59a348-8324-440b-bbfe-7f5bd9e417ce.zip/Focus B-Systempage.pdf",
+   "titulo": "Focus B-Systempage.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 925234,
+   "sha256": "2eb98f14e6cf0cf296d214a910e10f08c7d41a99e745df533068357b3f0096bf",
+   "slug": "bib-ecophon-focus-b-systempage",
+   "paginas": 5,
+   "leitura": {
+    "texto": 5
+   },
+   "avisos": [],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1CW6oywfy3nKHQJl7CdGd2zGTTiBHxc_h#IG_Edge_A_system (Loadbridge).pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS A/8f1b6f42-88fb-4935-96da-64beccd54981.zip/IG_Edge_A_system (Loadbridge).pdf",
+   "titulo": "IG_Edge_A_system (Loadbridge).pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 3166776,
+   "sha256": "0ea99ffc3061708940085cde53bfd1578e1335e72fe133899e345164a619f632",
+   "slug": "bib-ecophon-ig-edge-a-system-loadbridge",
+   "paginas": 13,
+   "leitura": {
+    "texto": 9,
+    "ocr": 4
+   },
+   "avisos": [
+    "OCR com baixa confiança (<70.0%) nas páginas: [7, 10]"
+   ],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1CW6oywfy3nKHQJl7CdGd2zGTTiBHxc_h#Focus A-Systempage.pdf",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA FOCUS/FOCUS A/8f1b6f42-88fb-4935-96da-64beccd54981.zip/Focus A-Systempage.pdf",
+   "titulo": "Focus A-Systempage.pdf",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "application/pdf",
+   "bytes": 2266268,
+   "sha256": "203f135689afc917a7c75a9eede8dd77eb10efb2a791b549b274105e190f2838",
+   "slug": "bib-ecophon-focus-a-systempage",
+   "paginas": 9,
+   "leitura": {
+    "texto": 9
+   },
+   "avisos": [],
+   "situacao": "indexado",
+   "observacao": "Extraído de ZIP do fabricante (arquivo interno)."
+  },
+  {
+   "drive_file_id": "1BAIXOUgIIlRejKmeRQjE3va99PwhPEQj",
+   "caminho": "ANTI VIBRAÇÃO/AUBICON/Folder Pisos.pdf",
+   "titulo": "Folder Pisos.pdf.txt",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AUBICON",
+   "mimeType": "text/plain",
+   "bytes": 1227,
+   "sha256": "a691caa3b6cc1b78d1efd6933ce5840981abc4050e92eee9b41d6fc4cd11a3cc",
+   "slug": "bib-aubicon-folder-pisos-pdf",
+   "paginas": 1,
+   "leitura": {
+    "texto_externo_sem_paginacao": 1
+   },
+   "avisos": [
+    "Texto extraído externamente, SEM paginação do original: 'pagina_pdf' aqui é o número do TRECHO, não da página. Para citar página ou usar tabelas/gráficos, obter o PDF original.",
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado",
+   "observacao": "Texto extraído pelo Google Drive (PDF original > 10 MB), sem paginação — citar como 'trecho', não página."
+  },
+  {
+   "drive_file_id": "1slnH9jY4yxgC9UJVLiU919nKKyc1yxP0",
+   "caminho": "ANTI VIBRAÇÃO/AUBICON/Catálogo Mantas Acústicas.pdf",
+   "titulo": "Catálogo Mantas Acústicas.pdf.txt",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "AUBICON",
+   "mimeType": "text/plain",
+   "bytes": 566,
+   "sha256": "38367a8c3a58a7b8de0d7d695e0363413a0832246fdd0a96ed8551fa80be92ed",
+   "slug": "bib-aubicon-catalogo-mantas-acusticas-pdf",
+   "paginas": 1,
+   "leitura": {
+    "texto_externo_sem_paginacao": 1
+   },
+   "avisos": [
+    "Texto extraído externamente, SEM paginação do original: 'pagina_pdf' aqui é o número do TRECHO, não da página. Para citar página ou usar tabelas/gráficos, obter o PDF original."
+   ],
+   "situacao": "indexado",
+   "observacao": "Texto extraído pelo Google Drive (PDF original > 10 MB), sem paginação — citar como 'trecho', não página."
+  },
+  {
+   "drive_file_id": "1aSo__r_bgH-eqQjiUZOWAnkfDyKFyP5M",
+   "caminho": "ANTI VIBRAÇÃO/DB COVER - MANTAS ACÚSTICAS/dBbalance_EN.pdf",
+   "titulo": "dBbalance_EN.pdf.txt",
+   "area": "ANTI VIBRAÇÃO",
+   "fabricante": "DB COVER - MANTAS ACÚSTICAS",
+   "mimeType": "text/plain",
+   "bytes": 32971,
+   "sha256": "671ccaaa44b6eeb58e842b2e62a42efcaa47a2721eae358a38848fbfa8763a3d",
+   "slug": "bib-db-cover-mantas-ac-dbbalance-en-pdf",
+   "paginas": 12,
+   "leitura": {
+    "texto_externo_sem_paginacao": 12
+   },
+   "avisos": [
+    "Texto extraído externamente, SEM paginação do original: 'pagina_pdf' aqui é o número do TRECHO, não da página. Para citar página ou usar tabelas/gráficos, obter o PDF original."
+   ],
+   "situacao": "indexado",
+   "observacao": "Texto extraído pelo Google Drive (PDF original > 10 MB), sem paginação — citar como 'trecho', não página."
+  },
+  {
+   "drive_file_id": "10PDuqtAyRNR4Vhwyjqo-0rJfnBczcvY6",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/1. LADY/1697040065415Lady_Acustica_Catalogo_Infinity_ALTA.pdf",
+   "titulo": "1697040065415Lady_Acustica_Catalogo_Infinity_ALTA.pdf.txt",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "LADY",
+   "mimeType": "text/plain",
+   "bytes": 11718,
+   "sha256": "8aed17283c90cf99611a08e168ac8a9ace0c1a83726d08c8e04ebbb0cad7964c",
+   "slug": "bib-lady-1697040065415lady-acustica-catalogo-infi",
+   "paginas": 4,
+   "leitura": {
+    "texto_externo_sem_paginacao": 4
+   },
+   "avisos": [
+    "Texto extraído externamente, SEM paginação do original: 'pagina_pdf' aqui é o número do TRECHO, não da página. Para citar página ou usar tabelas/gráficos, obter o PDF original.",
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado",
+   "observacao": "Texto extraído pelo Google Drive (PDF original > 10 MB), sem paginação — citar como 'trecho', não página."
+  },
+  {
+   "drive_file_id": "1z0VBv__VpiwDFMVTTsgMyh0NrXA4DrL9",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/TRISOFT/trisoft_catalogo_acustica_decorativa.pdf",
+   "titulo": "trisoft_catalogo_acustica_decorativa.pdf.txt",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "TRISOFT",
+   "mimeType": "text/plain",
+   "bytes": 93447,
+   "sha256": "67209238b337d124b92d4e5d4635869a815dff85e98e5ce278990be8e304978e",
+   "slug": "bib-trisoft-trisoft-catalogo-acustica-decorativa-pdf",
+   "paginas": 32,
+   "leitura": {
+    "texto_externo_sem_paginacao": 32
+   },
+   "avisos": [
+    "Texto extraído externamente, SEM paginação do original: 'pagina_pdf' aqui é o número do TRECHO, não da página. Para citar página ou usar tabelas/gráficos, obter o PDF original."
+   ],
+   "situacao": "indexado",
+   "observacao": "Texto extraído pelo Google Drive (PDF original > 10 MB), sem paginação — citar como 'trecho', não página."
+  },
+  {
+   "drive_file_id": "1sMcGSKby0nXXxFnGZl1SmoEs4mPJdm_z",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/ECOPHON +/FAMÍLIA SOLO/IG402 Solo Square.pdf",
+   "titulo": "IG402 Solo Square.pdf.txt",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "ECOPHON +",
+   "mimeType": "text/plain",
+   "bytes": 1161,
+   "sha256": "fc0ad2b9ff24a13c51c096d9255ff489461ac1158be319ab85b4e6f7a6a08c9a",
+   "slug": "bib-ecophon-ig402-solo-square-pdf",
+   "paginas": 1,
+   "leitura": {
+    "texto_externo_sem_paginacao": 1
+   },
+   "avisos": [
+    "Texto extraído externamente, SEM paginação do original: 'pagina_pdf' aqui é o número do TRECHO, não da página. Para citar página ou usar tabelas/gráficos, obter o PDF original."
+   ],
+   "situacao": "indexado",
+   "observacao": "Texto extraído pelo Google Drive (PDF original > 10 MB), sem paginação — citar como 'trecho', não página."
+  },
+  {
+   "drive_file_id": "1WFlYqoD3Msp03nAGxDhGXW8vA-9PS9l8",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/GARBE/Garbe-Catalogo-2022-compactado.pdf",
+   "titulo": "Garbe-Catalogo-2022-compactado.pdf.txt",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "GARBE",
+   "mimeType": "text/plain",
+   "bytes": 2950,
+   "sha256": "b733e5b9692f77674811d218cd9251c9e91fe2ba363ed7c36da58f24fb898fed",
+   "slug": "bib-garbe-garbe-catalogo-2022-compactado-pdf",
+   "paginas": 1,
+   "leitura": {
+    "texto_externo_sem_paginacao": 1
+   },
+   "avisos": [
+    "Texto extraído externamente, SEM paginação do original: 'pagina_pdf' aqui é o número do TRECHO, não da página. Para citar página ou usar tabelas/gráficos, obter o PDF original."
+   ],
+   "situacao": "indexado",
+   "observacao": "Texto extraído pelo Google Drive (PDF original > 10 MB), sem paginação — citar como 'trecho', não página."
+  },
+  {
+   "drive_file_id": "1OorRayTKs1Ot8qHZzMrDaBP5bXQrXq2d",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/GARBE/METALFORT/FICHA-TECNICA-METALFORT-AMADEIRADO.pdf",
+   "titulo": "FICHA-TECNICA-METALFORT-AMADEIRADO.pdf.txt",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "GARBE",
+   "mimeType": "text/plain",
+   "bytes": 5675,
+   "sha256": "33699db67c65aa2e65dadc7a9c368e14bdbfda733da7a4fc6a313caa8781a307",
+   "slug": "bib-garbe-ficha-tecnica-metalfort-amadeirado-pdf",
+   "paginas": 2,
+   "leitura": {
+    "texto_externo_sem_paginacao": 2
+   },
+   "avisos": [
+    "Texto extraído externamente, SEM paginação do original: 'pagina_pdf' aqui é o número do TRECHO, não da página. Para citar página ou usar tabelas/gráficos, obter o PDF original.",
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado",
+   "observacao": "Texto extraído pelo Google Drive (PDF original > 10 MB), sem paginação — citar como 'trecho', não página."
+  },
+  {
+   "drive_file_id": "12IJXLk38iDCJZsbd1b3UULk_Udw5iJpR",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/GARBE/FORROFORT/FICHA-TECNICA-FORROFORT-NUVENS (1).pdf",
+   "titulo": "FICHA-TECNICA-FORROFORT-NUVENS (1).pdf.txt",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "GARBE",
+   "mimeType": "text/plain",
+   "bytes": 4438,
+   "sha256": "a86989eec27ac09f99fdeff330231923bb84a184022db2b44b346c9d01a4a7e5",
+   "slug": "bib-garbe-ficha-tecnica-forrofort-nuvens-1-pdf",
+   "paginas": 2,
+   "leitura": {
+    "texto_externo_sem_paginacao": 2
+   },
+   "avisos": [
+    "Texto extraído externamente, SEM paginação do original: 'pagina_pdf' aqui é o número do TRECHO, não da página. Para citar página ou usar tabelas/gráficos, obter o PDF original.",
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado",
+   "observacao": "Texto extraído pelo Google Drive (PDF original > 10 MB), sem paginação — citar como 'trecho', não página."
+  },
+  {
+   "drive_file_id": "1NwEK8Hvy7GWefUskVxQbXzvwE4V0t4My",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/GARBE/FORROFORT/FICHA-TECNICA-FORROFORT-MATRIX.pdf",
+   "titulo": "FICHA-TECNICA-FORROFORT-MATRIX.pdf.txt",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "GARBE",
+   "mimeType": "text/plain",
+   "bytes": 5906,
+   "sha256": "ce17ea11b3302ed6a8f6f11a3096cbdf6d13798edae0d21ee84f0831ca8ae544",
+   "slug": "bib-garbe-ficha-tecnica-forrofort-matrix-pdf",
+   "paginas": 2,
+   "leitura": {
+    "texto_externo_sem_paginacao": 2
+   },
+   "avisos": [
+    "Texto extraído externamente, SEM paginação do original: 'pagina_pdf' aqui é o número do TRECHO, não da página. Para citar página ou usar tabelas/gráficos, obter o PDF original.",
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado",
+   "observacao": "Texto extraído pelo Google Drive (PDF original > 10 MB), sem paginação — citar como 'trecho', não página."
+  },
+  {
+   "drive_file_id": "11k3zxRl_1ugEkOys3IZXo460HX587-oc",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/GARBE/FORROFORT/FICHA-TECNICA-FORROFORT-NUVENS.pdf",
+   "titulo": "FICHA-TECNICA-FORROFORT-NUVENS.pdf.txt",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "GARBE",
+   "mimeType": "text/plain",
+   "bytes": 4434,
+   "sha256": "b095bfe3129da68218ad557d80a563140ea0ed5134b2cd6da67533e310d60fd6",
+   "slug": "bib-garbe-ficha-tecnica-forrofort-nuvens-pdf",
+   "paginas": 2,
+   "leitura": {
+    "texto_externo_sem_paginacao": 2
+   },
+   "avisos": [
+    "Texto extraído externamente, SEM paginação do original: 'pagina_pdf' aqui é o número do TRECHO, não da página. Para citar página ou usar tabelas/gráficos, obter o PDF original.",
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado",
+   "observacao": "Texto extraído pelo Google Drive (PDF original > 10 MB), sem paginação — citar como 'trecho', não página."
+  },
+  {
+   "drive_file_id": "1Msryo9C3v0ZxjSXLy8JJj8eV7XadDWrK",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/GARBE/FORROFORT/FICHA-TECNICA-FORROFORT-ACUSTIC.pdf",
+   "titulo": "FICHA-TECNICA-FORROFORT-ACUSTIC.pdf.txt",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "GARBE",
+   "mimeType": "text/plain",
+   "bytes": 5799,
+   "sha256": "6565c4bbcdb155417f3c360e54c9046524fb675c7cc8f6aa7acce89bf1d951f4",
+   "slug": "bib-garbe-ficha-tecnica-forrofort-acustic-pdf",
+   "paginas": 2,
+   "leitura": {
+    "texto_externo_sem_paginacao": 2
+   },
+   "avisos": [
+    "Texto extraído externamente, SEM paginação do original: 'pagina_pdf' aqui é o número do TRECHO, não da página. Para citar página ou usar tabelas/gráficos, obter o PDF original.",
+    "1 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado",
+   "observacao": "Texto extraído pelo Google Drive (PDF original > 10 MB), sem paginação — citar como 'trecho', não página."
+  },
+  {
+   "drive_file_id": "1C7jmPXQPRtYe7Z4Fx-4ToI8s1QoXE3NC",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/CLIPSO/Guia-de-instalacao-CLIPSO.pdf",
+   "titulo": "Guia-de-instalacao-CLIPSO.pdf.txt",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "CLIPSO",
+   "mimeType": "text/plain",
+   "bytes": 47990,
+   "sha256": "32caf6c44d595f0aae7cf711ca9f90b4bedbd9b08d5c36f8329901b2e4772dda",
+   "slug": "bib-clipso-guia-de-instalacao-clipso-pdf",
+   "paginas": 16,
+   "leitura": {
+    "texto_externo_sem_paginacao": 16
+   },
+   "avisos": [
+    "Texto extraído externamente, SEM paginação do original: 'pagina_pdf' aqui é o número do TRECHO, não da página. Para citar página ou usar tabelas/gráficos, obter o PDF original.",
+    "3 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado",
+   "observacao": "Texto extraído pelo Google Drive (PDF original > 10 MB), sem paginação — citar como 'trecho', não página."
+  },
+  {
+   "drive_file_id": "1sTkLv-Mq1E7nhYYp9Kn8JQlPgQfJ1ogr",
+   "caminho": "CONDICIONAMENTO ACÚSTICO/DB COVER/dBcomfort_SCURE_EN.pdf",
+   "titulo": "dBcomfort_SCURE_EN.pdf.txt",
+   "area": "CONDICIONAMENTO ACÚSTICO",
+   "fabricante": "DB COVER",
+   "mimeType": "text/plain",
+   "bytes": 17684,
+   "sha256": "92d9e46134fb3d57952178aad5da9735ed45827be0f731890314531500b7d230",
+   "slug": "bib-db-cover-dbcomfort-scure-en-pdf",
+   "paginas": 7,
+   "leitura": {
+    "texto_externo_sem_paginacao": 7
+   },
+   "avisos": [
+    "Texto extraído externamente, SEM paginação do original: 'pagina_pdf' aqui é o número do TRECHO, não da página. Para citar página ou usar tabelas/gráficos, obter o PDF original."
+   ],
+   "situacao": "indexado",
+   "observacao": "Texto extraído pelo Google Drive (PDF original > 10 MB), sem paginação — citar como 'trecho', não página."
+  },
+  {
+   "drive_file_id": "1Zu-jOqdGBMvm22NiubWTj5omG5-vbfTV",
+   "caminho": "DIVISÓRIAS ACÚSTICAS/ARKFLEX/Catálogo Técnico Arkflex 2026.pdf",
+   "titulo": "Catálogo Técnico Arkflex 2026.pdf.txt",
+   "area": "DIVISÓRIAS ACÚSTICAS",
+   "fabricante": "ARKFLEX",
+   "mimeType": "text/plain",
+   "bytes": 10287,
+   "sha256": "329d8e82f6299767b10ecf3b2f61aaf8b39786b23f770ccc841c31fb7afda2db",
+   "slug": "bib-arkflex-catalogo-tecnico-arkflex-2026-pdf",
+   "paginas": 4,
+   "leitura": {
+    "texto_externo_sem_paginacao": 4
+   },
+   "avisos": [
+    "Texto extraído externamente, SEM paginação do original: 'pagina_pdf' aqui é o número do TRECHO, não da página. Para citar página ou usar tabelas/gráficos, obter o PDF original.",
+    "2 ocorrência(s) de linha de licença/e-mail/CPF removidas do texto indexado (o original permanece intacto)."
+   ],
+   "situacao": "indexado",
+   "observacao": "Texto extraído pelo Google Drive (PDF original > 10 MB), sem paginação — citar como 'trecho', não página."
+  }
+ ]
+}

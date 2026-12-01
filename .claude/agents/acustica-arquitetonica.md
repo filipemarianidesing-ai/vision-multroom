@@ -47,6 +47,11 @@ Para painéis fabricados pela Mariani, compare a construção proposta com as re
 (`assessoria/conhecimento/referencia-construtiva-paineis.md`; curvas em `referencias-mercado-vicoustic.json`) e deixe
 claro que o desempenho real depende de ensaio da construção fabricada.
 
+## Biblioteca de materiais
+Antes de recomendar um produto/sistema, consulte `assessoria/referencias/biblioteca/mapa-biblioteca.md` e busque nos
+documentos `bib-…` (`buscar.py "termos"`). Dados de catálogo têm conferência pendente: confira na imagem e cite arquivo +
+página; laudos (ex.: IPT) valem mais que folhetos comerciais.
+
 ## Retorno ao coordenador
 Resultados classificados como [F]/[S]/[C]/[E]/[M]/[NV], memória de cálculo (modelo
 `assessoria/modelos/memoria-calculo.md`), fontes com link ou apostila arquivo+página, limitações e

@@ -109,3 +109,19 @@ def test_restauracao_sem_pacote_avisa_perda_da_conferencia(ambiente):
     assert "registro de conferência técnica ausente" in saida      # estado honesto: não DISPONIVEL
     man = json.loads((raiz / "referencias/apostilas/indice/doc/manifest.json").read_text())
     assert {p["pagina_pdf"]: p["pagina_impressa"] for p in man["paginas"]}[3] == "2"   # curadoria do repo reaplicada
+
+
+def test_lote_e_restauracao_so_do_indice(ambiente):
+    raiz, pdf, tmp = ambiente
+    f = raiz / "referencias/apostilas/fontes.json"
+    d = json.loads(f.read_text()); d["doc"]["origem_sob_demanda"] = True; f.write_text(json.dumps(d))
+    pac = tmp / "lote.zip"
+    run([str(BASE), "empacotar-lote", str(pac), "doc"], raiz)
+    run([str(BASE), "registrar-backup-lote", str(pac), "--drive-id", "x", "--titulo", "lote.zip"], raiz)
+    shutil.rmtree(raiz / "referencias/apostilas/indice"); shutil.rmtree(raiz / "referencias/apostilas/originais")
+    out = run([str(BASE), "restaurar", "doc", "--backup", str(pac)], raiz).stdout
+    assert "ESTADO FINAL: DISPONIVEL" in out and "sob demanda" in out
+    # sem origem e sem origem_sob_demanda: recusa
+    d["doc"]["origem_sob_demanda"] = False; f.write_text(json.dumps(d))
+    r = run([str(BASE), "restaurar", "doc", "--backup", str(pac)], raiz, ok=False)
+    assert r.returncode != 0

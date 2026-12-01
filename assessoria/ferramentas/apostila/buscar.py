@@ -106,6 +106,12 @@ def main() -> None:
     params.append(a.limite)
     try:
         rows = con.execute(sql, params).fetchall()
+        if not rows and " " in q and not re.search(r"\b(OR|AND|NOT|NEAR)\b", a.consulta):
+            # nenhuma página tem TODOS os termos: tenta qualquer termo, ordenado por relevância (BM25)
+            params[0] = " OR ".join(q.split())
+            rows = con.execute(sql, params).fetchall()
+            if rows:
+                print(f"(nenhuma página contém todos os termos; mostrando páginas com parte deles)\n", file=sys.stderr)
     except sqlite3.OperationalError as e:
         sys.exit(f"Consulta inválida para FTS5 ({e}). Use aspas para frases.")
     res = [{"doc": r[0], "arquivo": r[1], "pagina_pdf": r[2], "pagina_impressa": r[3],

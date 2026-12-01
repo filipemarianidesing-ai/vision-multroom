@@ -20,7 +20,7 @@ RAIZ = Path(__file__).resolve().parents[2]
 APOST = RAIZ / "referencias" / "apostilas"
 CAT = RAIZ / "referencias" / "biblioteca" / "catalogo-biblioteca.json"
 INDEXAR = RAIZ / "ferramentas" / "apostila" / "indexar.py"
-INDEXAVEL = {"application/pdf", "image/jpeg", "image/png"}
+INDEXAVEL = {"application/pdf", "image/jpeg", "image/png", "text/plain"}
 
 
 def slug(s, n=40):

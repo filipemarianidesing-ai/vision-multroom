@@ -1,0 +1,21 @@
+{
+  "documento": "bib-trisoft-trisoft-catalogo-2019-baffles",
+  "gerado_em": "2026-12-01",
+  "aviso": "Somente a situação da conferência; transcrições e correções ficam no pacote privado.",
+  "resumo": {
+    "pendente": 1
+  },
+  "itens": [
+    {
+      "id": "doc-geral",
+      "posicao": 1,
+      "pagina_impressa": null,
+      "tipo": "unidade/conceito",
+      "situacao": "pendente",
+      "tem_correcao_proposta": false
+    }
+  ],
+  "paginas_com_pendencia": [
+    1
+  ]
+}

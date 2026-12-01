@@ -427,13 +427,29 @@ def indexar(arquivo: Path, slug: str | None, forcar_ocr: bool, extra: dict) -> d
 
     eh_imagem = original.suffix.lower() in EXT_IMAGEM
     eh_zip = original.suffix.lower() == ".zip"
+    eh_txt = original.suffix.lower() == ".txt"
     saida = DIR_INDICE / slug
     (saida / "paginas").mkdir(parents=True, exist_ok=True)
 
     avisos: list[str] = []
     paginas: list[dict] = []
     imagens_paginas: list[str] = []
-    if eh_zip:
+    if eh_txt:
+        # Texto extraído externamente (ex.: Google Drive) SEM paginação: dividido em trechos de ~3000 caracteres.
+        bruto = original.read_text(encoding="utf-8", errors="replace")
+        blocos, atual = [], ""
+        for par in bruto.split("\n"):
+            if len(atual) + len(par) > 3000 and atual:
+                blocos.append(atual); atual = ""
+            atual += par + "\n"
+        if atual.strip():
+            blocos.append(atual)
+        for k, b_ in enumerate(blocos, 1):
+            paginas.append({"pagina_pdf": k, "texto": b_, "metodo": "texto_externo_sem_paginacao", "conf_ocr": None})
+        meta = {"paginas": len(blocos), "tipo": "texto_externo"}
+        avisos.append("Texto extraído externamente, SEM paginação do original: 'pagina_pdf' aqui é o número do TRECHO, "
+                      "não da página. Para citar página ou usar tabelas/gráficos, obter o PDF original.")
+    elif eh_zip:
         if not ocr_ok:
             sys.exit("ERRO: ZIP de imagens exige OCR e o tesseract não está instalado.")
         dir_img = saida / "imagens-originais"
@@ -507,6 +523,11 @@ def indexar(arquivo: Path, slug: str | None, forcar_ocr: bool, extra: dict) -> d
     # numeração impressa e consistência
     offset_tipico = reconciliar_numeracao(paginas)
 
+    if eh_txt:   # texto sem paginação: nenhum número no texto é página impressa
+        for p in paginas:
+            p["pagina_impressa"], p["numeracao"], p["pos_numero"] = None, "sem_paginacao", None
+        offset_tipico = None
+
     # curadoria manual (sobrevive a reindexações): indice/<slug>/curadoria.json
     #   {"metadados": {"titulo": ..., "autor": ..., "edicao": ...},
     #    "paginas_impressas": {"<pág. no arquivo>": "<impressa>" | null}, "notas": "..."}
@@ -555,7 +576,7 @@ def indexar(arquivo: Path, slug: str | None, forcar_ocr: bool, extra: dict) -> d
     if baixa:
         avisos.append(f"OCR com baixa confiança (<{OCR_CONF_BAIXA}%) nas páginas: {baixa}")
 
-    sumario = [] if (eh_imagem or eh_zip) else sumario_pdf(original)
+    sumario = [] if (eh_imagem or eh_zip or eh_txt) else sumario_pdf(original)
     manifest = {
         "slug": slug,
         "arquivo": original.name,

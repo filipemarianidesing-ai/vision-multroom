@@ -89,6 +89,10 @@ técnicas. Inclua links das fontes externas e **arquivo + página** da apostila.
   `assessoria/referencias/materiais/referencias-mercado-vicoustic.json` (valores DECLARADOS, ensaio não identificado →
   `materiais.superficie_referencia(..., aceitar_declarado=True)`, rótulo [S-declarado]) e lições construtivas em
   `assessoria/conhecimento/referencia-construtiva-paineis.md`. Desempenho do material Mariani só com ensaio próprio.
+- **Biblioteca de materiais** (catálogos de ~30 fabricantes: forros, painéis, drywall, argamassa acústica, pisos e
+  mantas antivibração, divisórias, portas e esquadrias): mapa em `assessoria/referencias/biblioteca/mapa-biblioteca.md`
+  (slugs `bib-…`). Toda a biblioteca está com conferência `pendente`: confira o dado na imagem do PDF antes de usá-lo
+  em cálculo ou especificação; textos marcados "X" não têm página (citar como trecho).
 - Busca: `python3 -I assessoria/ferramentas/apostila/buscar.py "termos"` · página: `--pagina <slug> <pág>` ·
   lista: `--listar`. Conferência visual: `renderizar_pagina.py <slug> <pág>`.
 - Citar sempre **arquivo — p. PDF X (impressa Y)**; informar leitura por OCR. Não presumir ter lido páginas não lidas.
