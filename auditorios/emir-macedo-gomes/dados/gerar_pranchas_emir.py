@@ -203,28 +203,20 @@ luz.append(R(-2.0, -6.04, 2.0, -5.88, cor="video", opacidade=0.9))
 luz.append(T(-4.0, 12.5, "Luz de plateia existente → controlada por DMX (dimmer/relé)", cor="luz", tam=6.2, negrito=True))
 luz.append(T(-5.0, 6.0, "Ângulo 40–50° sobre a área frontal; ajustar posição da vara ao pé-direito", cor="luz", tam=6))
 
-# ---------------- ACÚSTICA
+# ---------------- ACÚSTICA — placas difusoras diamante em todo o perímetro acima das janelas
 acu = []
 for s in (-1, 1):
     x0 = s * XW; x1 = s * (XW - 0.25)
-    acu.append(R(min(x0, x1), 4.0, max(x0, x1), 18.7, cor="acu", opacidade=0.85))
-acu.append(T(-8.9, 9.5, "PAREDE INFERIOR: painel 1,2 m → forro", cor="acu", rot=90, tam=5.6, negrito=True, txt_desloc=[12, 0]))
-acu.append(T(8.55, 9.5, "PAREDE INFERIOR: painel 1,2 m → forro", cor="acu", rot=90, tam=5.6, negrito=True))
+    acu.append(R(min(x0, x1), 0.3, max(x0, x1), 18.7, cor="acu", opacidade=0.85))
+acu.append(T(-8.9, 9.5, "PAREDE INFERIOR: placas diamante do topo das janelas → forro", cor="acu", rot=90, tam=5.6, negrito=True, txt_desloc=[12, 0]))
+acu.append(T(8.55, 9.5, "PAREDE INFERIOR: placas diamante do topo das janelas → forro", cor="acu", rot=90, tam=5.6, negrito=True))
 for zz in (ZZ_E, ZZ_D):
     for a, b in zip(zz[:-1], zz[1:]):
         if abs(a[0] - b[0]) < 0.05: continue
-        curta = abs(a[1] - b[1]) < 0.6
-        ymed = (a[1] + b[1]) / 2
-        if curta or ymed > 9.0:
-            acu.append(L([a, b], cor="acu", espessura=3.2))
-        else:
-            acu.append(L([a, b], cor=(0.6, 0.4, 0.1), espessura=3.2))
-acu.append(T(-6.9, 6.2, "faces voltadas ao palco: REFLETORAS", cor=(0.6, 0.4, 0.1), tam=5.6, negrito=True))
-acu.append(T(-6.9, 14.2, "faces superiores: ABSORVENTES", cor="acu", tam=5.6, negrito=True))
-acu.append(R(-XW, 18.45, XW, 18.7, cor="acu", opacidade=0.85, tag="FUNDO: absorvente + difusor central (completo)", tag_desloc=[-150, -10]))
-acu.append(R(-2.0, 18.3, 2.0, 18.45, cor=(0.6, 0.4, 0.1), opacidade=0.9))
-acu.append(R(-6.0, 6.0, 6.0, 17.0, cor="acu", opacidade=0.10, tracejado=True, tag="NUVENS / FORRO ACÚSTICO ≈150 m² (completo)", tag_desloc=[-100, 10]))
-acu.append(R(-6.0, 0.5, 6.0, 5.5, cor=(0.4, 0.4, 0.4), opacidade=0.06, tracejado=True))
+        acu.append(L([a, b], cor="acu", espessura=3.2))
+acu.append(T(-6.9, 14.2, "DENTE DE SERRA: placas diamante em todas as faces", cor="acu", tam=5.6, negrito=True))
+acu.append(R(-XW, 18.45, XW, 18.7, cor="acu", opacidade=0.85, tag="FUNDO: placas diamante em toda a parede (acima das portas/janelas → forro)", tag_desloc=[-190, -10]))
+acu.append(R(-6.0, 6.0, 6.0, 17.0, cor="acu", opacidade=0.06, tracejado=True, tag="NUVENS / FORRO ACÚSTICO (opcional — só se a medição pedir)", tag_desloc=[-120, 10]))
 acu.append(T(-4.8, 3.2, "Teto frontal refletor (mantém reflexão útil da fala)", cor="cinza", tam=6))
 acu.append(L([[-3.0, -6.05], [3.0, -6.05]], cor="acu", espessura=3.0, tag="CORTINA DE FUNDO", tag_desloc=[30, -2]))
 for s in (-1, 1):
@@ -332,20 +324,20 @@ layout = {"pranchas": [
         "Cargas: refletores LED reduzem consumo e calor; circuitos e pontos DMX a confirmar com o quadro elétrico.",
         "Fixações em teto/estrutura exigem validação estrutural, cabo de segurança em cada refletor e acesso seguro para foco (NR-35).",
      ]},
-    {"codigo": "ACU-01", "titulo": "Tratamento acústico — superfícies prioritárias", "descricao": "Painéis absorventes, nuvens, difusores, cortinas e pontos de vedação",
+    {"codigo": "ACU-01", "titulo": "Tratamento acústico — placas difusoras diamante", "descricao": "Perímetro acima das janelas (laterais e fundo), cortinas de palco e pontos de vedação",
      "itens": acu,
      "legenda": LEG_BASE + [
-        ("acu", "ret", "Painéis absorventes (lã mineral 50 mm + tecido, classe de reação ao fogo conforme CBMES), faixa 1,2–3,6 m."),
-        ("acu", "trac", "Nuvens/forro acústico no terço central e posterior (cenário completo)."),
-        ((0.6, 0.4, 0.1), "ret", "Difusor central na parede do fundo (completo) — evita eco de retorno ao palco mantendo energia."),
+        ("acu", "ret", "Placas difusoras diamante ≈ 60 × 60 cm: espuma acústica 50 mm revestida de tecido, classe de reação ao fogo conforme CBMES — do topo das janelas ao forro."),
+        ("acu", "trac", "Nuvens/forro acústico — opcional, só se a medição final pedir."),
         ("acu", "linha", "Cortinas de palco: fundo, pernas, bambolinas e boca de cena (veludo pregueado com afastamento)."),
      ],
      "notas": [
-        "Estimativa (Sabine, hipóteses de pé-direito 4,5–6,5 m): TR atual 1,4–2,2 s com poltronas estofadas e até 4–5 s com cadeiras rígidas vazias. Meta pré-projeto: 0,8–1,1 s (500–1 kHz, ocupado).",
-        "Cenário essencial (≈ 120 m² de painéis + 60 m² de cortinas) leva a ≈ 0,9–1,2 s; completo (+ ≈ 150 m² de nuvens + difusor) a ≈ 0,6–0,9 s.",
+        "Difusores em placas diamante (espuma 50 mm revestida de tecido acústico) em todo o perímetro acima das janelas — laterais e fundo, até o forro (≈ 215 m² com pé-direito de 5,5 m). TR estimado cai de 1,4–2,2 s para ≈ 0,86–0,96 s (meta 0,8–1,1 s), sem nuvens.",
+        "Área estimada: ≈ 147 / 215 / 284 m² para pé-direito de 4,5 / 5,5 / 6,5 m. Altura do topo das janelas adotada 2,20 m (hipótese — medir na vistoria).",
+        "Espuma absorve pouco nos graves (125 Hz): o TR em baixa frequência fica um pouco acima da meta; corrigir, se preciso, com cortinas pesadas ou caixas de grave no fundo do palco.",
         "Áreas finais só após medir TR (ISO 3382-2) e ruído de fundo (NBR 10152:2017) e levantar pé-direito, forro e materiais.",
-        "Paredes superiores em dente de serra: as faces longas voltadas ao palco (metade frontal) ficam REFLETORAS — elas já distribuem a voz para a plateia; as faces curtas (voltadas ao fundo) e todas as faces da metade posterior recebem absorção, evitando eco de retorno ao palco.",
-        "Parede inferior (sob a faixa da parede superior): painéis de 1,2 m até o forro/viga dessa faixa; altura a levantar.",
+        "Paredes superiores em dente de serra: as placas acompanham todas as faces, mantendo o desenho original; as quinas em diamante espalham o som que não é absorvido, evitando eco e reflexões concentradas.",
+        "Janelas ficam livres (ventilação e luz natural); as placas começam no topo das janelas e vão até o forro, em todo o perímetro.",
         "Contorno do palco em leque: cortinas de fundo (≈ 6 m) e pernas acompanham o leque. Se o serrilhado da base representar cortinas existentes, avaliar reaproveitamento.",
         "Verificar ruído da climatização e transmissão por janelas, portas e cobertura; propor vedação apenas onde a medição mostrar transmissão relevante.",
         "Painéis não podem cobrir extintores, sinalização, iluminação de emergência ou detectores.",

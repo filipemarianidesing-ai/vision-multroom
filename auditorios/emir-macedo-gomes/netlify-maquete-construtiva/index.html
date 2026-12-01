@@ -1,13 +1,5 @@
-<!doctype html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Maquete 3D construtiva do auditório da EEEM Emir de Macedo Gomes (Linhares–ES) — Mariani Áudio & Vídeo. Simulação de pré-projeto.">
-<meta property="og:title" content="Auditório Emir de Macedo Gomes – Mariani Áudio & Vídeo">
-<meta property="og:description" content="Veja a obra sendo montada camada por camada: estrutura metálica, madeira, carpete, poltronas, corredor da formatura, acústica, som e luz.">
-<style>html,body{margin:0;padding:0}*{-webkit-tap-highlight-color:transparent}</style>
-<title>Auditório Emir de Macedo Gomes – Mariani Áudio &amp; Vídeo</title>
+<title>Maquete Construtiva Emir</title>
+<meta name="claude:viewport-fit-sides" content="cover">
 <style>
 /* Layout: visor 3D em tela cheia; linha do tempo de etapas embaixo; painel recolhível; botão ✕ para modo apresentação. Visual escuro de canteiro técnico. */
 :root {
@@ -78,8 +70,6 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;500;600&display=swap">
 
-</head>
-<body>
 <div id="cena" aria-label="Maquete construtiva 3D do auditório"></div>
 <button id="btAbrir" aria-label="Mostrar painéis">☰ Painel</button>
 <div id="hsCamada" aria-label="Pontos de detalhe"></div>
@@ -164,8 +154,8 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
       s: '<ul><li>Carpete em placas, náilon, tráfego intenso, classe de reação ao fogo exigida pelo CBMES</li><li>Faixa antiderrapante contrastante na borda de cada patamar</li><li>Corrimão duplo em aço inox (0,70 e 0,92 m) nas rampas</li><li>Guarda-corpo de vidro laminado no fundo (NBR 14718)</li></ul>' },
     { n: 'Poltronas', t: '<strong>Etapa 5:</strong> poltronas estofadas com assento rebatível, fixadas no patamar, e 6 espaços para cadeira de rodas. Use “Rebater assentos” para ver a passagem livre.',
       s: '<ul><li>Poltrona estofada, encosto alto, assento rebatível por mola/contrapeso</li><li>Braço compartilhado, prancheta escamoteável opcional</li><li>Fixação no patamar com chumbador</li><li>6 espaços P.C.R. + 6 assentos reservados (Dec. 5.296/2004)</li></ul>' },
-    { n: 'Acústica', t: '<strong>Etapa 6:</strong> difusores de madeira no fundo, painéis absorventes em tecido, madeira ripada nas faces refletoras do dente de serra, cortinas e nuvens.',
-      s: '<ul><li>Difusor QRD em madeira (N = 7) no centro da parede do fundo, ≈ 4,0 × 2,4 m</li><li>Painéis em lã mineral 50 mm revestidos de tecido, nas paredes laterais e no fundo</li><li>Ripado de madeira nas faces do dente de serra voltadas ao palco (refletoras)</li><li>Nuvens acústicas no teto · cortinas em veludo no palco</li></ul>' },
+    { n: 'Acústica', t: '<strong>Etapa 6:</strong> difusores em placas diamante de espuma revestida de tecido acústico em todo o perímetro acima das janelas (laterais e fundo), nuvens no teto e cortinas no palco.',
+      s: '<ul><li>Placas difusoras com facetas em diamante (≈ 60 × 60 cm), espuma acústica com classe de reação ao fogo exigida pelo CBMES, revestida de tecido acústico</li><li>Em todo o perímetro acima das janelas: paredes laterais (inferior e dente de serra) e parede do fundo, até o forro — ≈ 215 m²</li><li>Nuvens acústicas no teto · cortinas em veludo no palco</li></ul>' },
     { n: 'Som, LED e luz', t: '<strong>Etapa 7:</strong> Line Bonsai suspenso (2 × 8 caixas), 2 subwoofers 18" no chão, painel LED 4,00 × 3,00 m motorizado no fundo do palco, varas de luz e posição de operação.',
       s: '<ul><li>Line Bonsai: inclinações 10° a 32° por caixa (pré-ajuste)</li><li>Subwoofers 18" junto ao palco, desligáveis na palestra</li><li>Painel LED 4,00 × 3,00 m (P2,9) na parede do fundo do palco, com 2 talhas elétricas para subir e descer</li><li>Varas de luz LED com controle DMX</li></ul>' },
   ];
@@ -409,31 +399,37 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   const mTec = mat(0x5B6E8F, { map: tTecido, roughness: 1 });
   const mTecV = mat(0x7A3446, { map: tTecido, roughness: 1 });
   const mRip = mat(0xA87447, { map: tMadeira, roughness: 0.45 });
-  // painéis absorventes em tecido, em módulos com junta
-  [-1, 1].forEach(s => { for (let z = 4.2; z < YF - 0.8; z += 1.25) painel([s * (XW - 0.09), z], [s * (XW - 0.09), z + 1.18], 1.2, H_INF - 0.15, mTec, g6, 0.05); });
-  for (let x = -XW + 0.3; x < -2.2; x += 1.25) painel([x, YF - 0.1], [Math.min(x + 1.18, -2.2), YF - 0.1], 1.0, 3.4, mTec, g6, 0.05);
-  for (let x = 2.2; x < XW - 0.3; x += 1.25) painel([x, YF - 0.1], [Math.min(x + 1.18, XW - 0.3), YF - 0.1], 1.0, 3.4, mTec, g6, 0.05);
-  // difusor QRD N=7 (profundidades n² mod 7), madeira
-  const qrd = [], nW = 28, nH = 16, wl = 4.0 / nW;
-  for (let a = 0; a < nW; a++) for (let b = 0; b < nH; b++) {
-    const d = 0.03 + 0.04 * (((a * a) + (b * b)) % 7);
-    qrd.push([-2.0 + wl * (a + 0.5), 1.0 + (2.4 / nH) * (b + 0.5), YF - 0.08 - d / 2, 0, 0, 0, 1, 1, d / 0.1]);
-  }
-  instancias(new THREE.BoxGeometry(wl * 0.92, 2.4 / nH * 0.92, 0.1), mRip, qrd, g6);
-  caixa(4.1, 2.5, 0.04, 0, 2.2, YF - 0.06, mat(0x3A2615), g6);
-  // dente de serra: ripado nas faces refletoras (metade frontal), tecido nas demais
-  [ZZ_E, ZZ_D].forEach(zz => {
-    for (let i = 0; i < zz.length - 1; i++) {
-      const a = zz[i], b = zz[i + 1]; if (Math.abs(a[0] - b[0]) < 0.05) continue;
-      const curta = Math.abs(a[1] - b[1]) < 0.6, ym = (a[1] + b[1]) / 2;
-      if (curta || ym > 9) { painel(a, b, H_INF + 0.25, PE - 0.3, mTecV, g6, 0.12); continue; }
-      const L = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.floor(L / 0.07);
-      for (let k = 0; k < n; k++) {
-        const t0 = (k + 0.2) / n, t1 = (k + 0.8) / n;
-        painel([a[0] + (b[0] - a[0]) * t0, a[1] + (b[1] - a[1]) * t0], [a[0] + (b[0] - a[0]) * t1, a[1] + (b[1] - a[1]) * t1], H_INF + 0.25, PE - 0.3, mRip, g6, 0.14);
+  // ---------- difusores em placas "diamante" (espuma revestida de tecido acústico)
+  // cobrem todo o perímetro acima da altura das janelas: paredes laterais (inferior + dente de serra) e parede do fundo
+  const H_JAN = 2.20;   // topo das janelas — hipótese, medir na vistoria
+  function difusoresDiamante(grp, PE_TOPO) {
+    const T = 0.60, up = new THREE.Vector3(0, 1, 0), centro = new THREE.Vector3(0, 0, 8);
+    const geo = new THREE.ConeGeometry(T / 2, 0.10, 4, 1);
+    const tons = [0x3B4458, 0x4C5872, 0x2F3648].map(c => new THREE.MeshStandardMaterial({ color: c, roughness: 1, metalness: 0 }));
+    const fundoMat = new THREE.MeshStandardMaterial({ color: 0x252A38, roughness: 1 });
+    const listas = [[], [], []];
+    function face(a, b, z0, z1) {
+      const dx = b[0] - a[0], dz = b[1] - a[1], L = Math.hypot(dx, dz); if (L < 0.25 || z1 - z0 < 0.25) return;
+      const t = new THREE.Vector3(dx / L, 0, dz / L);
+      const mid = new THREE.Vector3((a[0] + b[0]) / 2, 0, (a[1] + b[1]) / 2);
+      let n = new THREE.Vector3(-t.z, 0, t.x); if (n.dot(centro.clone().sub(mid)) < 0) n.negate();
+      const v = new THREE.Vector3().crossVectors(t, n);
+      const base = new THREE.Matrix4().makeBasis(t, n, v);
+      const nu = Math.max(1, Math.round(L / T)), nv = Math.max(1, Math.round((z1 - z0) / T)), du = L / nu, dv = (z1 - z0) / nv;
+      const back = new THREE.Mesh(new THREE.BoxGeometry(L, z1 - z0, 0.025), fundoMat);
+      back.position.set(mid.x + n.x * 0.02, (z0 + z1) / 2, mid.z + n.z * 0.02); back.rotation.y = -Math.atan2(dz, dx); grp.add(back);
+      for (let i = 0; i < nu; i++) for (let j = 0; j < nv; j++) {
+        const p = new THREE.Vector3(a[0] + dx * (i + 0.5) / nu, z0 + dv * (j + 0.5), a[1] + dz * (i + 0.5) / nu).addScaledVector(n, 0.08);
+        const m = base.clone().scale(new THREE.Vector3(du / T, 1, dv / T)); m.setPosition(p);
+        listas[(i + 2 * j) % 3].push(m);
       }
     }
-  });
+    [-1, 1].forEach(s => face([s * (XW - 0.02), -0.97], [s * (XW - 0.02), YF - 0.02], H_JAN, H_INF));
+    [ZZ_E, ZZ_D].forEach(zz => { for (let i = 0; i < zz.length - 1; i++) face(zz[i], zz[i + 1], H_INF, PE_TOPO - 0.05); });
+    face([-XW + 0.02, YF - 0.02], [XW - 0.02, YF - 0.02], H_JAN, PE_TOPO - 0.05);
+    listas.forEach((l, k) => { if (!l.length) return; const im = new THREE.InstancedMesh(geo, tons[k], l.length); l.forEach((m, i) => im.setMatrixAt(i, m)); im.castShadow = true; im.receiveShadow = true; grp.add(im); });
+  }
+  difusoresDiamante(g6, PE);
   // nuvens acústicas
   const mNuvem = mat(0xDCE2EA, { roughness: 1, transparent: true, opacity: 0.55 });
   for (let z = 6.5; z < 17; z += 2.2) for (let x = -5; x <= 5; x += 2.5) {
@@ -572,9 +568,9 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     { l: 0, p: [-9.0, 1.2, 17.8], t: 'Portas do fundo mantidas', d: 'As duas portas nos cantos do fundo continuam no nível atual (+0,20), acessadas pelo corredor do fundo de 1,98 m.' },
     { l: 5, p: [-3.5, 0.95, 9.5], t: 'Poltrona com assento rebatível', d: 'Poltronas estofadas, assento que levanta sozinho e libera a passagem. A escola escolhe a cor e o tecido.' },
     { l: 5, p: [-5.9, 0.35, 11.35], t: 'Espaço para cadeira de rodas', d: 'São 6 espaços com lugar para acompanhante, na frente, no meio e no fundo, com boa visão do palco.' },
-    { l: 6, p: [0, 2.3, 18.45], t: 'Difusor de madeira', d: 'Os poços de profundidades diferentes espalham o som. Evita o eco que volta para o palco e deixa a voz natural.' },
-    { l: 6, p: [-7.9, 4.2, 4.6], t: 'Madeira nas faces voltadas ao palco', d: 'As paredes em dente de serra levam a voz para a plateia. As faces voltadas ao palco recebem ripado de madeira.' },
-    { l: 6, p: [-9.05, 2.2, 10.0], t: 'Painéis absorventes', d: 'Painéis revestidos em tecido nas paredes e no fundo reduzem a reverberação. A fala fica clara em todas as fileiras.' },
+    { l: 6, p: [0, 3.6, 18.5], t: 'Difusores diamante na parede do fundo', d: 'Placas com facetas em diamante, de espuma revestida de tecido acústico, do topo das janelas até o forro. Espalham e absorvem o som: acabam com o eco que volta ao palco.' },
+    { l: 6, p: [-7.9, 4.2, 4.6], t: 'Difusores no dente de serra', d: 'As paredes superiores em dente de serra recebem as mesmas placas diamante em todas as faces, fechando o ambiente acima das janelas.' },
+    { l: 6, p: [-9.05, 2.7, 10.0], t: 'Acima das janelas', d: 'Faixa de placas diamante logo acima das janelas, nas paredes laterais. As janelas continuam livres para ventilação e luz.' },
     { l: 6, p: [0, 4.85, 10.0], t: 'Nuvens acústicas', d: 'Módulos suspensos no teto absorvem o som que bate no forro.' },
     { l: 6, p: [0, 3.2, -6.0], t: 'Cortinas do palco', d: 'Cortina de fundo, pernas e boca de cena em veludo, acompanhando o leque do palco.' },
     { l: 7, p: [-5.2, 4.4, -0.3], t: 'Line Bonsai suspenso', d: 'Duas colunas de 8 caixas penduradas no teto. Cada caixa aponta para uma faixa da plateia, da 1ª à 15ª fileira.' },
@@ -646,6 +642,3 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   })();
 })();
 </script>
-
-</body>
-</html>

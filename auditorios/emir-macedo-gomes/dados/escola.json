@@ -248,6 +248,55 @@
             "area": 10.0
           }
         ]
+      },
+      {
+        "nome": "T3 difusores diamante acima das janelas (+ cortinas)",
+        "superficies": [
+          {
+            "material": "plateia_estofada_vazia",
+            "area": 201.5
+          },
+          {
+            "material": "piso_ceramico",
+            "area": 160.2
+          },
+          {
+            "material": "piso_madeira_palco",
+            "area": 89.6
+          },
+          {
+            "material": "forro_gesso_liso",
+            "area": 451.3
+          },
+          {
+            "material": "alvenaria_rebocada_pintada",
+            "area_por_m_altura": 14.500000000000007
+          },
+          {
+            "material": "alvenaria_rebocada_pintada",
+            "area": 138.98000000000002
+          },
+          {
+            "material": "placa_diamante_espuma_tecido",
+            "area_por_m_altura": 68.4
+          },
+          {
+            "material": "placa_diamante_espuma_tecido",
+            "area": -160.98000000000002
+          },
+          {
+            "material": "cortina_veludo_pregueada",
+            "area": 60.0
+          },
+          {
+            "material": "vidro_janela",
+            "area": 12.0
+          },
+          {
+            "material": "porta_madeira",
+            "area": 10.0
+          }
+        ]
       }
     ]
   },

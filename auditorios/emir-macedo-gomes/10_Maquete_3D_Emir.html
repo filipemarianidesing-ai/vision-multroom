@@ -94,9 +94,8 @@ body:not(.limpo) #btAbrir { display: none; }
     <span><i style="background:#8E6FD8"></i>Arquibancada (até +0,82)</span>
   <span><i style="background:#2E8B57"></i>Corredor do fundo +0,20 e portas</span>
   <span><i style="background:#8E2236"></i>Corredor central 1,50 m (formatura)</span>
-    <span><i style="background:#D9558B"></i>Superfície absorvente</span>
-    <span><i style="background:#9C6B3C"></i>Face refletora (voltada ao palco)</span>
-  </div>
+    <span><i style="background:#3B4458"></i>Difusores diamante (espuma + tecido) acima das janelas</span>
+      </div>
   </div>
 </div>
 
@@ -106,9 +105,8 @@ body:not(.limpo) #btAbrir { display: none; }
   <span><i style="background:#8E6FD8"></i>Arquibancada (até +0,82)</span>
   <span><i style="background:#2E8B57"></i>Corredor do fundo +0,20 e portas</span>
   <span><i style="background:#8E2236"></i>Corredor central 1,50 m (formatura)</span>
-  <span><i style="background:#D9558B"></i>Superfície absorvente</span>
-  <span><i style="background:#9C6B3C"></i>Face refletora (voltada ao palco)</span>
-  <span><i style="background:#3FD39A"></i>Painel LED 4,00 × 3,00 m (fundo do palco, motorizado)</span>
+  <span><i style="background:#3B4458"></i>Difusores diamante (espuma + tecido) acima das janelas</span>
+    <span><i style="background:#3FD39A"></i>Painel LED 4,00 × 3,00 m (fundo do palco, motorizado)</span>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -254,18 +252,37 @@ body:not(.limpo) #btAbrir { display: none; }
   // leque do palco
   for (let i = 0; i < PALCO_SUP.length - 1; i++) painelEntre(PALCO_SUP[i], PALCO_SUP[i + 1], 1.0, PE_DIREITO, mParedeSup, G.paredes, 0.1);
 
-  // ---------- tratamento acústico
-  const mAbs = mat(0xD9558B, { roughness: 1 }), mRef = mat(0x9C6B3C, { roughness: 0.5 });
-  [-1, 1].forEach(s => painelEntre([s * (XW - 0.09), 4.0], [s * (XW - 0.09), Y_FUNDO - 0.1], 1.2, H_INF - 0.1, mAbs, G.acu, 0.05));
-  painelEntre([-XW + 0.2, Y_FUNDO - 0.1], [XW - 0.2, Y_FUNDO - 0.1], 1.0, 3.6, mAbs, G.acu, 0.05);
-  [ZZ_E, ZZ_D].forEach(zz => {
-    for (let i = 0; i < zz.length - 1; i++) {
-      const a = zz[i], b = zz[i + 1];
-      if (Math.abs(a[0] - b[0]) < 0.05) continue;
-      const curta = Math.abs(a[1] - b[1]) < 0.6, ym = (a[1] + b[1]) / 2;
-      painelEntre(a, b, H_INF + 0.2, PE_DIREITO - 0.3, (curta || ym > 9) ? mAbs : mRef, G.acu, 0.14);
+  // ---------- difusores em placas "diamante" (espuma revestida de tecido acústico)
+  // cobrem todo o perímetro acima da altura das janelas: paredes laterais (inferior + dente de serra) e parede do fundo
+  const H_JAN = 2.20;   // topo das janelas — hipótese, medir na vistoria
+  function difusoresDiamante(grp, PE_TOPO) {
+    const T = 0.60, up = new THREE.Vector3(0, 1, 0), centro = new THREE.Vector3(0, 0, 8);
+    const geo = new THREE.ConeGeometry(T / 2, 0.10, 4, 1);
+    const tons = [0x3B4458, 0x4C5872, 0x2F3648].map(c => new THREE.MeshStandardMaterial({ color: c, roughness: 1, metalness: 0 }));
+    const fundoMat = new THREE.MeshStandardMaterial({ color: 0x252A38, roughness: 1 });
+    const listas = [[], [], []];
+    function face(a, b, z0, z1) {
+      const dx = b[0] - a[0], dz = b[1] - a[1], L = Math.hypot(dx, dz); if (L < 0.25 || z1 - z0 < 0.25) return;
+      const t = new THREE.Vector3(dx / L, 0, dz / L);
+      const mid = new THREE.Vector3((a[0] + b[0]) / 2, 0, (a[1] + b[1]) / 2);
+      let n = new THREE.Vector3(-t.z, 0, t.x); if (n.dot(centro.clone().sub(mid)) < 0) n.negate();
+      const v = new THREE.Vector3().crossVectors(t, n);
+      const base = new THREE.Matrix4().makeBasis(t, n, v);
+      const nu = Math.max(1, Math.round(L / T)), nv = Math.max(1, Math.round((z1 - z0) / T)), du = L / nu, dv = (z1 - z0) / nv;
+      const back = new THREE.Mesh(new THREE.BoxGeometry(L, z1 - z0, 0.025), fundoMat);
+      back.position.set(mid.x + n.x * 0.02, (z0 + z1) / 2, mid.z + n.z * 0.02); back.rotation.y = -Math.atan2(dz, dx); grp.add(back);
+      for (let i = 0; i < nu; i++) for (let j = 0; j < nv; j++) {
+        const p = new THREE.Vector3(a[0] + dx * (i + 0.5) / nu, z0 + dv * (j + 0.5), a[1] + dz * (i + 0.5) / nu).addScaledVector(n, 0.08);
+        const m = base.clone().scale(new THREE.Vector3(du / T, 1, dv / T)); m.setPosition(p);
+        listas[(i + 2 * j) % 3].push(m);
+      }
     }
-  });
+    [-1, 1].forEach(s => face([s * (XW - 0.02), -0.97], [s * (XW - 0.02), Y_FUNDO - 0.02], H_JAN, H_INF));
+    [ZZ_E, ZZ_D].forEach(zz => { for (let i = 0; i < zz.length - 1; i++) face(zz[i], zz[i + 1], H_INF, PE_TOPO - 0.05); });
+    face([-XW + 0.02, Y_FUNDO - 0.02], [XW - 0.02, Y_FUNDO - 0.02], H_JAN, PE_TOPO - 0.05);
+    listas.forEach((l, k) => { if (!l.length) return; const im = new THREE.InstancedMesh(geo, tons[k], l.length); l.forEach((m, i) => im.setMatrixAt(i, m)); im.castShadow = true; im.receiveShadow = true; grp.add(im); });
+  }
+  difusoresDiamante(G.acu, PE_DIREITO);
 
   // ---------- LED e varas de luz
   const cv = document.createElement('canvas'); cv.width = 1024; cv.height = 576;

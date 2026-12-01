@@ -40,6 +40,7 @@ MATERIAIS = {
     "painel_la_mineral_50mm_plenum100": [0.55, 0.95, 1.00, 1.00, 0.95, 0.90],
     "cortina_veludo_pregueada":   [0.14, 0.35, 0.55, 0.72, 0.70, 0.65],
     "difusor_madeira":            [0.20, 0.25, 0.25, 0.20, 0.20, 0.20],
+    "placa_diamante_espuma_tecido": [0.15, 0.45, 0.75, 0.85, 0.85, 0.80],   # espuma facetada 50 mm + tecido (valores típicos)
     # plateia — por m2 de área de plateia (método de área, Beranek)
     "plateia_estofada_vazia":     [0.49, 0.66, 0.80, 0.88, 0.82, 0.70],
     "plateia_estofada_ocupada":   [0.60, 0.74, 0.88, 0.96, 0.93, 0.85],

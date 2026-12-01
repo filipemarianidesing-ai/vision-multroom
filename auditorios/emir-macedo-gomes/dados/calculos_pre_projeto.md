@@ -61,6 +61,8 @@ Metas DIN 18041 (500–1000 Hz, ocupado): A1 música 1.56 s; A2 fala/palestra 1.
 | T1 essencial (painéis 120 m² + cortinas 60 m²) | ocupado | 1.05 | 1.03 | 0.90 | 0.83 | 0.80 | 0.77 | **0.86** |
 | T2 completo (T1 + nuvens 150 m² + difusor 20 m²) | vazio | 0.98 | 0.76 | 0.66 | 0.62 | 0.63 | 0.63 | **0.64** |
 | T2 completo (T1 + nuvens 150 m² + difusor 20 m²) | ocupado | 0.92 | 0.73 | 0.64 | 0.60 | 0.60 | 0.60 | **0.62** |
+| T3 difusores diamante acima das janelas (+ cortinas) | vazio | 1.16 | 1.16 | 0.95 | 0.85 | 0.82 | 0.81 | **0.90** |
+| T3 difusores diamante acima das janelas (+ cortinas) | ocupado | 1.07 | 1.09 | 0.91 | 0.81 | 0.78 | 0.75 | **0.86** |
 
 ### Pé-direito 5.5 m → V ≈ 2.482 m³
 Metas DIN 18041 (500–1000 Hz, ocupado): A1 música 1.60 s; A2 fala/palestra 1.12 s; A3 aula/comunicação 0.92 s
@@ -75,6 +77,8 @@ Metas DIN 18041 (500–1000 Hz, ocupado): A1 música 1.60 s; A2 fala/palestra 1.
 | T1 essencial (painéis 120 m² + cortinas 60 m²) | ocupado | 1.28 | 1.26 | 1.09 | 1.00 | 0.96 | 0.91 | **1.05** |
 | T2 completo (T1 + nuvens 150 m² + difusor 20 m²) | vazio | 1.20 | 0.92 | 0.81 | 0.75 | 0.76 | 0.75 | **0.78** |
 | T2 completo (T1 + nuvens 150 m² + difusor 20 m²) | ocupado | 1.12 | 0.89 | 0.78 | 0.73 | 0.73 | 0.71 | **0.76** |
+| T3 difusores diamante acima das janelas (+ cortinas) | vazio | 1.36 | 1.27 | 1.01 | 0.90 | 0.87 | 0.85 | **0.95** |
+| T3 difusores diamante acima das janelas (+ cortinas) | ocupado | 1.27 | 1.21 | 0.97 | 0.87 | 0.83 | 0.80 | **0.92** |
 
 ### Pé-direito 6.5 m → V ≈ 2.934 m³
 Metas DIN 18041 (500–1000 Hz, ocupado): A1 música 1.63 s; A2 fala/palestra 1.14 s; A3 aula/comunicação 0.94 s
@@ -89,6 +93,8 @@ Metas DIN 18041 (500–1000 Hz, ocupado): A1 música 1.63 s; A2 fala/palestra 1.
 | T1 essencial (painéis 120 m² + cortinas 60 m²) | ocupado | 1.50 | 1.48 | 1.29 | 1.18 | 1.12 | 1.05 | **1.23** |
 | T2 completo (T1 + nuvens 150 m² + difusor 20 m²) | vazio | 1.41 | 1.09 | 0.95 | 0.89 | 0.88 | 0.87 | **0.92** |
 | T2 completo (T1 + nuvens 150 m² + difusor 20 m²) | ocupado | 1.32 | 1.05 | 0.92 | 0.86 | 0.85 | 0.82 | **0.89** |
+| T3 difusores diamante acima das janelas (+ cortinas) | vazio | 1.56 | 1.37 | 1.06 | 0.94 | 0.90 | 0.88 | **1.00** |
+| T3 difusores diamante acima das janelas (+ cortinas) | ocupado | 1.45 | 1.31 | 1.02 | 0.91 | 0.86 | 0.83 | **0.96** |
 
 ## 5. Sonorização — cobertura e delays (estimativa geométrica)
 
