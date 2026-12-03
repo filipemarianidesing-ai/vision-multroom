@@ -1,6 +1,6 @@
 # Pré-projeto — Auditório EEEM Emir de Macedo Gomes (Linhares/ES)
 
-Mariani Áudio e Vídeo · Rev. 0 · 20/11/2026 · **Simulação de pré-projeto**
+Mariani Áudio e Vídeo · Rev. 1 · 03/12/2026 · **Simulação de pré-projeto**
 Apresentação online: https://claude.ai/artifact/9HhEhzUAs88HXJcxnyjDr8 (privada até ser compartilhada pelo menu Share)
 
 ## Arquivos
@@ -10,7 +10,7 @@ Apresentação online: https://claude.ai/artifact/9HhEhzUAs88HXJcxnyjDr8 (privad
 | `01_Indice_Anexos.md` | Anexos usados e documentos que faltam pedir |
 | `02_Diagnostico.md` | O que a planta confirma, divergências, problemas, hipóteses e pendências, com a fonte de cada dado |
 | `03_Pranchas_Pre_Projeto_Emir.pdf` | 10 pranchas A3: ARQ-01 arquibancada · SOM-01 · VID-01 · LUZ-01 · ACU-01 · INF-01 · ARQ-02 corte com linhas de visão · DIA-01/02/03 fluxos de áudio, imagem e luz |
-| `05_Quadro_Tecnico_e_Orcamento_Emir.xlsx` | Quadro item a item (51 itens: problema, local, porquê, quantidade, critério, dependências, teste) · orçamento por cenário com preço, fonte e data em aberto · resumo por categoria · pendências |
+| `05_Quadro_Tecnico_e_Orcamento_Emir.xlsx` | Quadro item a item (57 itens: problema, local, porquê, quantidade, critério, dependências, teste) · orçamento por cenário com preço, fonte e data em aberto · resumo por categoria · pendências |
 | `06_Cenarios_SEDU.md` | Cenários essencial e completo, o que exige obra civil e as etapas |
 | `07_Roteiro_Vistoria.md` | Medidas e fotos priorizadas |
 | `08_Plano_Testes_Entrega.md` | Testes com instrumento × demonstração e critérios de aceitação |
@@ -25,7 +25,7 @@ Apresentação online: https://claude.ai/artifact/9HhEhzUAs88HXJcxnyjDr8 (privad
 - Plateia 18,60 × 19,45 m; palco 1,00 m acima; 15 fileiras com passo de 1,00 m; última fileira a 16,4 m da borda do palco.
 - **Visibilidade:** com piso plano, C < 0,06 m da 4ª fileira em diante. O perfil B eleva até +0,82 no fundo, com rampas ≤ 8 %.
 - **P.C.R.:** são exigidos 6 espaços e há 2 no desenho; mais 6 assentos reservados.
-- **Reverberação estimada:** 1,4–2,2 s hoje e meta de 0,8–1,1 s. Essencial ≈ 0,9–1,2 s; completo ≈ 0,6–0,9 s.
+- **Reverberação estimada:** 1,4–2,2 s hoje e meta de 0,8–1,1 s. Essencial ≈ 0,9–1,2 s; completo ≈ 0,8–1,0 s (forro de madeira + placas, sem nuvens; T3 em `dados/calculos_pre_projeto.md`).
 - **Som:** 2 colunas de voz presas na parede ao lado da boca de cena, 2 colunas de delay (≈ 30 ms) nas paredes laterais no meio do auditório e 2 subwoofers de 18" lado a lado no chão, no centro, à frente do palco.
 - **Acústica:** forro de madeira cinza claro fechando as janelas altas, com placas difusoras diamante cinza escuro (120 × 60 cm) do topo da faixa azul (≈ 3,0 m) até o forro, nas paredes superiores e no fundo: ≈ 284 m². Sem nuvens.
 - **Luz:** 3 varas só dentro do palco, atrás da boca de cena, e 12 ribaltas RGBW (6 por lado) sobre a marquise, lavando o teto.

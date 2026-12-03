@@ -10,7 +10,7 @@
 |---|---|---|
 | Demais pranchas do PSCIP (01, 03–08) e memorial | Lotação aprovada, saídas, iluminação de emergência, situação no CBMES | SEDU |
 | Cortes / fachadas | Pé-direito, forro, janelas | SEDU |
-| Planta de forro / cobertura | Nuvens, varas de luz, fixações | SEDU |
+| Planta de forro / cobertura | Forro de madeira, ribaltas, varas de luz, fixações | SEDU |
 | Projeto elétrico | QD-AV, capacidade, circuitos | SEDU |
 | Projeto estrutural | Arquibancada, fixações de LED, caixas e varas | SEDU |
 | Fotos atuais | Estado, materiais, equipamentos existentes | Escola / vistoria |
