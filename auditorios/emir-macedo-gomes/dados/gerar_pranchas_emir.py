@@ -22,7 +22,7 @@ OUT = os.path.join(HERE, "..", "03_Pranchas_Pre_Projeto_Emir.pdf")
 # ---------------- geometria levantada da base (m)
 XW = 9.30                      # face interna das paredes laterais (±)
 Y_FUNDO = 18.70                # parede do fundo
-Y_APOIO = -0.97                # alinhamento frontal das salas de apoio
+Y_APOIO = -1.45                # parede frontal das salas de apoio e da plataforma (vetores da base: −1,45/−1,55 m)
 Y_PALCO_FUNDO = -6.97          # parede de fundo do palco (gráfico)
 XA = 0.75                      # meia largura do corredor central (1,50 m)
 BW = 6.26                      # largura de cada bloco de 9 poltronas
@@ -99,7 +99,6 @@ for s in (-1, 1):
     arq.append(S([s * (XB + XW) / 2, 5.2], [s * (XB + XW) / 2, 15.8], cor="arq", espessura=1.4))
     arq.append(T(s * (XB + XW) / 2 - 0.25, 10.0, "RAMPA i máx. 8% — 0,62 m", cor="arq", rot=90, tam=6, negrito=True))
     # corrimãos
-    arq.append(L([[s * (XB + 0.08), 4.72], [s * (XB + 0.08), 16.72]], cor="arq", espessura=0.6, tracejado=True))
     arq.append(L([[s * (XW - 0.08), 4.72], [s * (XW - 0.08), 16.72]], cor="arq", espessura=0.6, tracejado=True))
 # guarda-corpo na borda do patamar voltada à última fileira (onde houver desnível livre)
 arq.append(L([[-XB, 16.72], [-XA, 16.72]], cor="arq", espessura=1.6))  # guarda-corpo de vidro na borda da F15 (desnível 0,62 m)
@@ -133,35 +132,52 @@ arq.append(R(0.80, 15.80, 2.85, 16.62, cor="som", opacidade=0.5, tag="FOH na F15
 for s in (-1, 1):
     arq.append(R(s * XW - 0.3 if s > 0 else -XW, 17.1, s * XW if s > 0 else -XW + 0.3, 18.5, cor=(0.10, 0.55, 0.30), opacidade=0.85))
 arq.append(T(-8.9, 18.35, "PORTA (acesso mantido)", cor=(0.10, 0.55, 0.30), tam=6, negrito=True))
+# portas da frente (duplas 2 × 0,80 m, junto ao palco), escada de granito (direita) e plataforma elevatória (esquerda) — existentes, mantidas
+for s in (-1, 1):
+    arq.append(R(s * XW - 0.3 if s > 0 else -XW, -1.35, s * XW if s > 0 else -XW + 0.3, 0.25, cor=(0.10, 0.55, 0.30), opacidade=0.85))
+arq.append(T(-8.9, 0.75, "PORTA DA FRENTE 1,60 m (mantida)", cor=(0.10, 0.55, 0.30), tam=6, negrito=True))
+arq.append(T(5.6, 0.75, "PORTA DA FRENTE 1,60 m (mantida)", cor=(0.10, 0.55, 0.30), tam=6, negrito=True))
+arq.append(R(4.5, -1.45, 6.0, 0.0, cor="cinza", opacidade=0.35, espessura=0.6, tag="ESCADA DE GRANITO 5 deg. (mantida)", tag_desloc=[-10, 30]))
+arq.append(R(-6.0, -1.45, -4.5, 0.0, cor="cinza", opacidade=0.35, espessura=0.6, tag="ESCADA DE GRANITO (vistoria)", tag_desloc=[-40, 30]))
+arq.append(R(-6.05, -1.6, -5.15, -1.45, cor="alerta", opacidade=0.5, tracejado=True, tag="PLATAFORMA ELEVATÓRIA da planta — não vista na vistoria", tag_desloc=[-120, 44]))
+arq.append(R(-XW, -1.45, XW, 1.72, cor=(0.55, 0.70, 0.87), opacidade=0.10, espessura=0.01))
+arq.append(T(1.3, 0.35, "CORREDOR DA FRENTE (carpete azul claro)", cor="arq", tam=5.6))
 arq.append(T(6.2, 18.35, "PORTA (acesso mantido)", cor=(0.10, 0.55, 0.30), tam=6, negrito=True))
 arq.append(T(-4.5, 1.0, "FILEIRAS 1–3 MANTIDAS EM +0,20 (zona acessível)", cor="arq", tam=6.2, negrito=True))
 arq.append(T(-3.8, -3.5, "PALCO +1,20 (sem alteração)", cor="cinza", tam=7, negrito=True))
 
 # ---------------- SOM
+def zzx(zz, y):
+    for a, b in zip(zz[:-1], zz[1:]):
+        if (y - a[1]) * (y - b[1]) <= 0 and abs(b[1] - a[1]) > 0.05:
+            return a[0] + (b[0] - a[0]) * (y - a[1]) / (b[1] - a[1])
+    return zz[0][0]
 som = []
 for s in (-1, 1):
-    som.append(R(s * 5.2 - 0.23, -0.56, s * 5.2 + 0.23, -0.24, cor="som", opacidade=0.95, tag=f"LB-{1 if s<0 else 2} suspenso", tag_desloc=[8 if s > 0 else -70, 22]))
-    ang_c = 90 + (-18 if s < 0 else 18)  # virada 18° para o centro
-    som.append({"tipo": "leque", "pts": [[s * 5.2, -0.4]], "raio_m": 18.0, "ang_ini": ang_c - 55, "ang_fim": ang_c + 55, "cor": "som", "opacidade": 0.05})
-    som.append(R(s * 3.6 - 0.28, 0.05, s * 3.6 + 0.28, 0.80, cor="som", opacidade=0.8, tag=f"SUB-{1 if s<0 else 2} 18\"", tag_desloc=[-60 if s < 0 else 14, -6]))
-    som.append(R(s * 7.40 - (0.25 if s > 0 else 0), 10.75, s * 7.40 + (0.25 if s < 0 else 0), 11.05, cor="som", opacidade=0.6, tracejado=True,
-                 tag=f"DLY-{1 if s<0 else 2}*", tag_desloc=[-38 if s > 0 else 6, -6]))
+    n = 1 if s < 0 else 2
+    # colunas de voz principais: parede da frente, ao lado da boca de cena
+    som.append(R(s * 5.0 - 0.10, Y_APOIO, s * 5.0 + 0.10, Y_APOIO + 0.16, cor="som", opacidade=0.95, tag=f"CV-{n} coluna de voz (parede)", tag_desloc=[8 if s > 0 else -118, 30]))
+    ang = math.degrees(math.atan2(9.0 - Y_APOIO, s * 3.0 - s * 5.0))
+    som.append({"tipo": "leque", "pts": [[s * 5.0, Y_APOIO + 0.1]], "raio_m": 10.5, "ang_ini": ang - 42, "ang_fim": ang + 42, "cor": "som", "opacidade": 0.06})
+    # colunas de delay: paredes laterais, no meio do auditório, viradas para o fundo
+    xd = zzx(ZZ_E if s < 0 else ZZ_D, 8.5)
+    som.append(R(min(xd, xd - s * 0.14), 8.35, max(xd, xd - s * 0.14), 8.65, cor="som", opacidade=0.95, tag=f"DLY-{n} delay ≈ 30 ms", tag_desloc=[-70 if s > 0 else 8, -8]))
+    angd = math.degrees(math.atan2(16.2 - 8.5, s * 3.6 - xd))
+    som.append({"tipo": "leque", "pts": [[xd, 8.5]], "raio_m": 8.5, "ang_ini": angd - 36, "ang_fim": angd + 36, "cor": "som", "opacidade": 0.06})
     for xm in (1.6, 3.6):
         som.append(R(s * xm - 0.3, -1.25, s * xm + 0.3, -0.85, cor="som", opacidade=0.5, preenchido=True))
-for xf in (-2.0, 0.0, 2.0):
-    som.append(R(xf - 0.2, -0.18, xf + 0.2, -0.02, cor="som", opacidade=0.4, tracejado=True))
+# subwoofers juntos no centro, no chão da plateia, encostados no palco
+som.append(R(-0.58, 0.05, -0.02, 0.80, cor="som", opacidade=0.85, tag="SUB-1", tag_desloc=[-34, -6]))
+som.append(R(0.02, 0.05, 0.58, 0.80, cor="som", opacidade=0.85, tag="SUB-2 18\"", tag_desloc=[10, -6]))
 som.append(T(-2.0, -1.55, "MON (retornos)", cor="som", tam=5.8))
-som.append(T(-1.0, 0.45, "FF* front-fill", cor="som", tam=5.6))
-som.append(R(-7.2, -1.5, -6.6, -2.2, cor="infra", opacidade=0.9, tag="RACK", tag_desloc=[-30, 4]))
+som.append(R(-7.2, -1.6, -6.6, -2.3, cor="infra", opacidade=0.9, tag="RACK", tag_desloc=[-30, 4]))
 som.append(R(0.80, 15.80, 2.85, 16.62, cor="som", opacidade=0.6, tag="FOH: MESA + LUZ + VÍDEO", tag_desloc=[-48, -16]))
 for (x, y, n) in [(-3.5, -0.55, "CP1"), (3.5, -0.55, "CP2"), (0, -6.2, "CP3"), (-5.6, -4.5, "CP4")]:
     som.append(C(x, y, raio_m=0.22, cor="infra", tag=n, tag_desloc=[4, -4]))
 som.append(R(-3.45, -1.45, -2.95, -0.95, cor="video", opacidade=0.8, tag="PÚLPITO", tag_desloc=[-36, 14]))
-for nome, y0, y1, cz in [("FRENTE", 1.7, 5.7, "PA + FF"), ("CENTRO", 5.7, 11.7, "PA"), ("FUNDO", 11.7, 18.6, "PA (+DLY se a simulação indicar)")]:
+for nome, y0, y1, cz in [("FRENTE", 1.7, 9.7, "colunas CV-1/CV-2"), ("FUNDO", 9.7, 18.6, "CV + delay DLY-1/DLY-2")]:
     som.append(L([[-XB, y1], [XB, y1]], cor="som", espessura=0.5, tracejado=True))
     som.append(T(-2.5, (y0 + y1) / 2, f"ZONA {nome}: {cz}", cor="som", tam=6.5, negrito=True))
-som.append(T(-9.0, 7.0, "LATERAL", cor="som", tam=6.5, negrito=True))
-som.append(T(7.0, 7.0, "LATERAL", cor="som", tam=6.5, negrito=True))
 
 # ---------------- VÍDEO
 vid = []
@@ -180,51 +196,43 @@ vid.append(T(-2.6, -5.2, "ALT.: projeção laser + tela 16:9", cor="video", tam=
 
 # ---------------- LUZ
 luz = []
-luz.append(L([[-6.0, 3.0], [6.0, 3.0]], cor="luz", espessura=2.0, tag="VARA FOH-1", tag_desloc=[90, -4]))
-for x in (-4.5, -2.7, -0.9, 0.9, 2.7, 4.5):
-    luz.append(C(x, 3.0, raio_m=0.18, cor="luz"))
-    luz.append(S([x, 3.0], [x * 0.6, -1.2], cor="luz", espessura=0.5, tracejado=True))
-luz.append(L([[-5.0, 8.0], [5.0, 8.0]], cor="luz", espessura=1.4, tracejado=True, tag="VARA FOH-2 (completo)", tag_desloc=[70, -4]))
-luz.append(L([[-4.1, -1.9], [4.1, -1.9]], cor="luz", espessura=2.0, tag="VARA PALCO-1 (8,2 m)", tag_desloc=[40, 18]))
-for x in (-3.6, -2.2, -0.8, 0.8, 2.2, 3.6):
-    luz.append(C(x, -1.9, raio_m=0.16, cor="luz"))
-luz.append(L([[-3.2, -3.6], [3.2, -3.6]], cor="luz", espessura=2.0, tag="VARA PALCO-2 (6,4 m, contraluz)", tag_desloc=[40, 14]))
+for y, comp, nome in ((-1.6, 8.0, "VARA PALCO-1 (frontal)"), (-3.0, 7.4, "VARA PALCO-2 (preenchimento)"), (-4.4, 6.6, "VARA PALCO-3 (contraluz)")):
+    luz.append(L([[-comp / 2, y], [comp / 2, y]], cor="luz", espessura=2.0, tag=nome, tag_desloc=[comp * 7 + 6, 4]))
+    n = 6 if comp > 7 else 4
+    for k in range(n):
+        luz.append(C(-comp / 2 + comp * (k + 0.5) / n, y, raio_m=0.15, cor="luz"))
 for x in (-2.7, -0.9, 0.9, 2.7):
-    luz.append(C(x, -3.6, raio_m=0.16, cor="luz"))
-    luz.append(S([x, -3.6], [x, -1.2], cor="luz", espessura=0.5, tracejado=True))
-for s in (-1, 1):
-    for x, y in ((4.6, -1.15), (2.75, -4.8)):
-        luz.append(R(s * x - 0.2, y - 0.2, s * x + 0.2, y + 0.2, cor="luz", opacidade=0.8))
-luz.append(T(-6.2, -5.4, "TORRES (luz cruzada) dentro do leque", cor="luz", tam=5.8))
-luz.append(T(-5.6, -6.3, "Cenário/moving heads (completo) na vara PALCO-2", cor="luz", tam=5.8))
+    luz.append(S([x, -1.6], [x * 0.8, 0.6], cor="luz", espessura=0.5, tracejado=True))
+# ribaltas RGBW: 6 por lado, na extremidade de baixo da parede das janelas (sobre a marquise), lavando o teto
+for zz in (ZZ_E, ZZ_D):
+    faces = [(a, b) for a, b in zip(zz[:-1], zz[1:]) if math.dist(a, b) > 1.2]
+    faces.sort(key=lambda f: (f[0][1] + f[1][1]) / 2)
+    for j in range(6):
+        a, b = faces[round(j * (len(faces) - 1) / 5)]
+        mx, my = (a[0] + b[0]) / 2, (a[1] + b[1]) / 2
+        luz.append(R(mx - 0.25, my - 0.25, mx + 0.25, my + 0.25, cor="luz", opacidade=0.9))
+luz.append(T(-6.8, 1.2, "RIBALTAS RGBW (12): 6 por lado, sobre a marquise, viradas para o teto", cor="luz", tam=6, negrito=True))
 luz.append(R(0.80, 15.80, 2.85, 16.62, cor="luz", opacidade=0.5, tag="FOH: mesa DMX", tag_desloc=[-30, -16]))
-luz.append(R(-8.4, -1.5, -7.8, -2.2, cor="luz", opacidade=0.9, tag="SPLITTER DMX / QD-LUZ", tag_desloc=[-20, 30]))
+luz.append(R(-8.4, -1.6, -7.8, -2.3, cor="luz", opacidade=0.9, tag="SPLITTER DMX / QD-LUZ", tag_desloc=[-20, 30]))
 luz.append(R(-2.0, -6.04, 2.0, -5.88, cor="video", opacidade=0.9))
 luz.append(T(-4.0, 12.5, "Luz de plateia existente → controlada por DMX (dimmer/relé)", cor="luz", tam=6.2, negrito=True))
-luz.append(T(-5.0, 6.0, "Ângulo 40–50° sobre a área frontal; ajustar posição da vara ao pé-direito", cor="luz", tam=6))
+luz.append(T(-4.6, 6.0, "Varas só dentro do palco, atrás da boca de cena (nenhuma vara na plateia)", cor="luz", tam=6))
 
 # ---------------- ACÚSTICA — placas difusoras diamante em todo o perímetro acima das janelas
 acu = []
-for s in (-1, 1):
-    x0 = s * XW; x1 = s * (XW - 0.25)
-    acu.append(R(min(x0, x1), 0.3, max(x0, x1), 18.7, cor="acu", opacidade=0.85))
-acu.append(T(-8.9, 9.5, "PAREDE INFERIOR: placas diamante do topo das janelas → forro", cor="acu", rot=90, tam=5.6, negrito=True, txt_desloc=[12, 0]))
-acu.append(T(8.55, 9.5, "PAREDE INFERIOR: placas diamante do topo das janelas → forro", cor="acu", rot=90, tam=5.6, negrito=True))
 for zz in (ZZ_E, ZZ_D):
     for a, b in zip(zz[:-1], zz[1:]):
         if abs(a[0] - b[0]) < 0.05: continue
         acu.append(L([a, b], cor="acu", espessura=3.2))
-acu.append(T(-6.9, 14.2, "DENTE DE SERRA: placas diamante em todas as faces", cor="acu", tam=5.6, negrito=True))
-acu.append(R(-XW, 18.45, XW, 18.7, cor="acu", opacidade=0.85, tag="FUNDO: placas diamante em toda a parede (acima das portas/janelas → forro)", tag_desloc=[-190, -10]))
-acu.append(R(-6.0, 6.0, 6.0, 17.0, cor="acu", opacidade=0.06, tracejado=True, tag="NUVENS / FORRO ACÚSTICO (opcional — só se a medição pedir)", tag_desloc=[-120, 10]))
+acu.append(T(-6.9, 14.2, "PAREDES SUPERIORES: forro de madeira cinza claro (fecha as janelas) + placas diamante cinza escuro, do topo da faixa azul (≈ 3,0 m) ao forro", cor="acu", tam=5.6, negrito=True))
+acu.append(R(-XW, 18.45, XW, 18.7, cor="acu", opacidade=0.85, tag="FUNDO: forro de madeira + placas diamante, do topo da faixa azul (≈ 3,0 m) ao forro", tag_desloc=[-190, -10]))
 acu.append(T(-4.8, 3.2, "Teto frontal refletor (mantém reflexão útil da fala)", cor="cinza", tam=6))
 acu.append(L([[-3.0, -6.05], [3.0, -6.05]], cor="acu", espessura=3.0, tag="CORTINA DE FUNDO", tag_desloc=[30, -2]))
 for s in (-1, 1):
     for y, hw in ((-2.6, 4.05), (-4.0, 3.35)):
         acu.append(L([[s * (hw - 1.2), y], [s * hw, y]], cor="acu", espessura=2.4))
 acu.append(T(-6.2, -5.5, "PERNAS no leque (ou existentes?)", cor="acu", tam=5.8))
-acu.append(L([[-4.5, -0.15], [4.5, -0.15]], cor="acu", espessura=1.4, tracejado=True, tag="CORTINA BOCA DE CENA", tag_desloc=[40, 16]))
-acu.append(T(-9.1, 1.0, "Janelas/elementos na parede: verificar vedação", cor="alerta", tam=5.6))
+acu.append(L([[-4.5, -1.35], [4.5, -1.35]], cor="acu", espessura=1.4, tracejado=True, tag="CORTINA BOCA DE CENA", tag_desloc=[40, 16]))
 acu.append(T(-4.0, 13.5, "Medir TR e ruído de fundo antes de fechar áreas", cor="acu", tam=6.2, negrito=True))
 
 # ---------------- INFRA
@@ -258,7 +266,8 @@ layout = {"pranchas": [
      "legenda": LEG_BASE + [
         ("arq", "ret", "Patamares das fileiras — tom mais escuro = mais alto. Cotas absolutas F1…F15 (plateia existente +0,20). Escadas de 4 degraus (15,5 × 30 cm) descem da F15 ao corredor do fundo."),
         ((0.10, 0.55, 0.30), "ret", "Corredor do fundo mantido em +0,20 e as 2 portas existentes (cantos do fundo): rota de fuga e acesso preservados."),
-        ("arq", "trac", "Corredores laterais em rampa (2,29 m) com corrimão duplo nos dois lados; inclinação variável ≤ 8 %; desnível total 0,62 m."),
+        ("arq", "trac", "Corredores laterais em rampa (2,29 m) com corrimão duplo junto à parede (lado das poltronas livre para o acesso às fileiras); inclinação ≤ 8 %; desnível 0,62 m; carpete azul claro e fita LED nas duas bordas."),
+        ((0.10, 0.55, 0.30), "ret", "Portas existentes mantidas: 2 na frente (junto ao palco) e 2 no fundo, duplas de 1,60 m, com barra antipânico e placa SAÍDA. Escadas de granito nos dois lados do palco mantidas. Plataforma elevatória da planta (esquerda) não foi vista na vistoria: confirmar."),
         ("arq", "linha", "Guarda-corpo/borda de patamar (altura e tipo conforme NBR 14718 e NT CBMES)."),
         ((0.0, 0.35, 0.9), "ret", "Espaços P.C.R. propostos (6) + assento de acompanhante ao lado — distribuídos na frente, meio e fundo."),
         ("alerta", "trac", "Espaços P.C.R. do desenho original (2) — insuficientes para 270 lugares (Dec. 5.296/2004 art. 23)."),
@@ -274,22 +283,22 @@ layout = {"pranchas": [
         "Pé-direito livre sobre a F15 e, principalmente, NAS RAMPAS LATERAIS: elas ficam sob a faixa da parede superior em dente de serra (1,00–1,85 m da parede). Se ali houver forro/viga rebaixado, a elevação de até 0,62 m pode reduzir a altura livre — medir na vistoria (meta ≥ 2,50 m livres).",
         "Contagem gráfica do desenho: 14 fileiras × 18 + 14 poltronas na 1ª fileira = 266 poltronas + 2 espaços P.C.R. Legenda indica 270 lug. — validar lotação aprovada.",
      ]},
-    {"codigo": "SOM-01", "titulo": "Sonorização — posições e cobertura", "descricao": "Sistema principal frontal, subgraves, retornos, reforços opcionais, operação e rack",
+    {"codigo": "SOM-01", "titulo": "Sonorização — posições e cobertura", "descricao": "Colunas de voz na parede, colunas de delay, subgraves no centro, retornos, operação e rack",
      "itens": som,
      "legenda": LEG_BASE + [
-        ("som", "ret", "LB-1/LB-2: Line Bonsai suspenso no teto, 8 caixas por coluna, topo a ≈ 5,0 m, sobre as laterais da boca de cena, virado 18° para o centro. Inclinações 10°–32° (pré-ajuste)."),
-        ("som", "ret", "SUB-1/SUB-2: 2 subwoofers de 18\" no chão da plateia, junto à frente do palco — via independente, desligáveis em palestras."),
-        ("som", "trac", "FF* front-fills e DLY-* reforços com delay (≈ 44 ms iniciais): só se a simulação indicar. Infraestrutura prevista."),
+        ("som", "ret", "CV-1/CV-2: colunas de voz principais presas na parede da frente, ao lado da boca de cena (x = ±5,0 m, centro ≈ 3,3 m), inclinadas 6° para baixo e giradas 15° para o centro."),
+        ("som", "ret", "DLY-1/DLY-2: colunas de delay nas paredes laterais, no meio do auditório (y ≈ 8,5 m, centro ≈ 3,9 m), viradas para o fundo; atraso ≈ 30 ms no DSP."),
+        ("som", "ret", "SUB-1/SUB-2: 2 subwoofers de 18\" lado a lado no chão da plateia, no centro, encostados no palco — via independente, desligáveis em palestras."),
         ("som", "ret", "MON: 4 retornos de chão; posição para reduzir vazamento e microfonia."),
         ("infra", "circ", "CP1–CP4: caixas de piso/parede no palco (microfones, linha, rede, vídeo, energia)."),
         ("video", "ret", "Púlpito com microfone gooseneck e ponto de vídeo."),
      ],
      "notas": [
-        "Line Bonsai: cada caixa mira uma faixa da plateia (caixas 1–2 → F13–F15; 3–4 → F9–F11; 5–6 → F5–F7; 7–8 → F1–F3). Meta: ±3 dB (2 kHz) em toda a plateia. Ângulos finais no software do fabricante.",
-        "Suspenso, o som chega por cima das cabeças a todas as fileiras e concentra a energia na plateia, com menos reflexão nas paredes. Suspensão exige pontos de fixação validados pelo estrutural (peso do conjunto + bumper + cabos de segurança).",
+        "Caminho do som: as colunas da frente cobrem da 1ª fileira até o meio (leque claro); as colunas de delay cobrem do meio até a última fileira. Sem caixas suspensas no teto.",
+        "Atraso das colunas de delay ≈ 30 ms (≈ 10,3 m entre as colunas da frente e as de delay); ajuste fino por medição de resposta ao impulso, para o som chegar junto com o da frente e parecer vir do palco.",
+        "Subwoofers juntos no centro: os graves somam de forma uniforme em toda a plateia. Eles ocupam a chegada do corredor central: os formandos sobem ao palco pelas escadas de granito das laterais.",
         "Cobertura, SPL, STI e margem antes da microfonia: confirmar em simulação (EASE/fabricante) com pé-direito e materiais levantados.",
         "FOH na fileira 15, ao lado do corredor central (3 lugares a menos): escuta representativa, sem ocupar corredores.",
-        "Reforços DLY (se necessários) na face reta da parede superior junto ao símbolo ⊗ (≈ 11 m da borda): ponto alto, sem sombra da faixa rebaixada, alinhado às fileiras do fundo.",
         "As faces do dente de serra voltadas ao palco refletem a energia das colunas para a plateia; mirar as colunas para não excitar as faces curtas (voltadas ao fundo).",
         "Rack na sala de apoio esquerda (junto à plataforma): exige ventilação/climatização, porta com chave e acesso frontal e traseiro.",
      ]},
@@ -308,18 +317,18 @@ layout = {"pranchas": [
         "Posição a 3,0 m da borda preserva área de apresentação à frente; para teatro, avaliar trilho/estrutura móvel ou LED no fundo do palco (exigiria ≈ 5,5 × 3,1 m).",
         "Projeção (alternativa): laser ≈ 9.000 lm efetivos na mesma tela, exige controle de luz ambiente (janelas laterais) e tem menor contraste com luz acesa.",
      ]},
-    {"codigo": "LUZ-01", "titulo": "Iluminação cênica — varas e controle DMX", "descricao": "Luz frontal, preenchimento, contraluz, luz cruzada, cenário e controle",
+    {"codigo": "LUZ-01", "titulo": "Iluminação cênica — varas e controle DMX", "descricao": "Varas dentro do palco, ribaltas RGBW no teto, luz de plateia e controle",
      "itens": luz,
      "legenda": LEG_BASE + [
-        ("luz", "linha", "Varas (barras) de iluminação fixadas à estrutura/teto — posição final conforme pé-direito."),
-        ("luz", "circ", "Refletores LED: elipsoidais na FOH (luz frontal, com facas para não atingir o LED), wash RGBW/branco variável no palco."),
-        ("luz", "ret", "Torres laterais e splitter DMX/quadro de luz."),
+        ("luz", "linha", "3 varas de luz dentro do palco, atrás da boca de cena: PALCO-1 (8,0 m), PALCO-2 (7,4 m) e PALCO-3 (6,6 m), a ≈ 5,2 m."),
+        ("luz", "circ", "Refletores LED: elipsoidais na PALCO-1 (frontal, com facas para não atingir o LED), wash RGBW na PALCO-2 e contraluz/moving na PALCO-3."),
+        ("luz", "ret", "Ribaltas RGBW (12) sobre a marquise, lavando a parede de difusores e o teto; splitter DMX e quadro de luz."),
         ("video", "ret", "Painel LED (referência para controle de luz incidente)."),
      ],
      "notas": [
-        "Frontal: 40–50° de elevação sobre o apresentador, facas/recortes para não lavar a tela.",
-        "Varas do palco dimensionadas DENTRO do contorno em leque (8,93 m na boca → 6,1 m no fundo): PALCO-1 com 8,2 m e PALCO-2 com 6,4 m. Torres ficam junto às faces do leque.",
-        "Preenchimento (vara PALCO-1) reduz sombras; contraluz (vara PALCO-2) destaca pessoas do fundo — só acima do LED se o pé-direito permitir; senão, torres.",
+        "Frontal: a vara PALCO-1 fica logo atrás da boca de cena, escondida pela bambolina; o ângulo sobre o apresentador na borda do palco é mais íngreme (≈ 60°). Se as fotos/vídeos dos eventos pedirem luz de rosto melhor, prever 2 elipsoidais nas paredes laterais da frente.",
+        "Varas dimensionadas DENTRO do contorno em leque do palco (8,93 m na boca → 6,1 m no fundo).",
+        "Ribaltas: escolher faces fora da sombra do ar-condicionado existente; cores por cena (formatura, música, intervalo).",
         "Cenas programadas: Palestra, Cerimônia/Formatura, Apresentação, Vídeo, Plateia/Intervalo. Acionamento simples por botoeira/tablet; mesa DMX completa para o técnico.",
         "Cargas: refletores LED reduzem consumo e calor; circuitos e pontos DMX a confirmar com o quadro elétrico.",
         "Fixações em teto/estrutura exigem validação estrutural, cabo de segurança em cada refletor e acesso seguro para foco (NR-35).",
@@ -327,17 +336,16 @@ layout = {"pranchas": [
     {"codigo": "ACU-01", "titulo": "Tratamento acústico — placas difusoras diamante", "descricao": "Perímetro acima das janelas (laterais e fundo), cortinas de palco e pontos de vedação",
      "itens": acu,
      "legenda": LEG_BASE + [
-        ("acu", "ret", "Placas difusoras diamante ≈ 120 × 60 cm (retangulares): espuma acústica 50 mm revestida de tecido, classe de reação ao fogo conforme CBMES — do topo das janelas ao forro."),
-        ("acu", "trac", "Nuvens/forro acústico — opcional, só se a medição final pedir."),
+        ("acu", "ret", "Placas difusoras diamante ≈ 120 × 60 cm, cinza escuro: espuma acústica 50 mm revestida de tecido, classe de reação ao fogo conforme CBMES — sobre forro de madeira cinza claro que fecha as janelas altas, do topo da faixa azul (≈ 3,0 m) ao forro, nas paredes superiores e no fundo."),
         ("acu", "linha", "Cortinas de palco: fundo, pernas, bambolinas e boca de cena (veludo pregueado com afastamento)."),
      ],
      "notas": [
-        "Difusores em placas diamante (espuma 50 mm revestida de tecido acústico) em todo o perímetro acima das janelas — laterais e fundo, até o forro (≈ 215 m² com pé-direito de 5,5 m). TR estimado cai de 1,4–2,2 s para ≈ 0,86–0,96 s (meta 0,8–1,1 s), sem nuvens.",
-        "Área estimada: ≈ 147 / 215 / 284 m² para pé-direito de 4,5 / 5,5 / 6,5 m. Altura do topo das janelas adotada 2,20 m (hipótese — medir na vistoria).",
+        "Placas diamante cinza escuro (espuma 50 mm revestida de tecido acústico) sobre forro de madeira revestido de tecido cinza claro, que fecha as janelas altas: ≈ 284 m² com pé-direito de 6,5 m (estimado pelas fotos — confirmar com trena a laser). TR estimado cai de 1,4–2,2 s para ≈ 0,9–1,0 s (500–1 kHz, ocupado). Sem nuvens no teto.",
+        "Faixa azul-marinho existente (até ≈ 3,0 m) fica como está; as placas começam no topo dela e vão até o forro.",
         "Espuma absorve pouco nos graves (125 Hz): o TR em baixa frequência fica um pouco acima da meta; corrigir, se preciso, com cortinas pesadas ou caixas de grave no fundo do palco.",
         "Áreas finais só após medir TR (ISO 3382-2) e ruído de fundo (NBR 10152:2017) e levantar pé-direito, forro e materiais.",
         "Paredes superiores em dente de serra: as placas acompanham todas as faces, mantendo o desenho original; as quinas em diamante espalham o som que não é absorvido, evitando eco e reflexões concentradas.",
-        "Janelas ficam livres (ventilação e luz natural); as placas começam no topo das janelas e vão até o forro, em todo o perímetro.",
+        "As janelas altas são fechadas pelo forro de madeira: perdem luz natural e ventilação; a climatização existente atende (confirmar com a escola).",
         "Contorno do palco em leque: cortinas de fundo (≈ 6 m) e pernas acompanham o leque. Se o serrilhado da base representar cortinas existentes, avaliar reaproveitamento.",
         "Verificar ruído da climatização e transmissão por janelas, portas e cobertura; propor vedação apenas onde a medição mostrar transmissão relevante.",
         "Painéis não podem cobrir extintores, sinalização, iluminação de emergência ou detectores.",
@@ -374,7 +382,7 @@ for i, pr in enumerate(layout["pranchas"], 1):
 
 # ================= ARQ-02 corte longitudinal
 p = G.Prancha(doc, ESC, None, "Corte longitudinal — linhas de visão", "ARQ-02", len(layout["pranchas"]) + 1, total,
-              "Corte esquemático pelo eixo do palco: piso existente x perfis A/B, palco, LED, caixas e pé-direito a levantar")
+              "Corte esquemático pelo eixo do palco: piso existente x perfis A/B, palco, LED, colunas de voz e de delay, alturas estimadas")
 pg = p.page
 SC = 30.0  # pt por metro
 OX, OY = 50 + 7.4 * SC, 560  # y=0 (borda palco) e z=0 (plateia +0,20)
@@ -412,18 +420,23 @@ p.texto(pymupdf.Point(foco.x - 120, foco.y - 6), "ponto focal: 0,40 m acima do p
 # LED
 s = pg.new_shape(); s.draw_rect(pymupdf.Rect(Q(-6.04, 4.6), Q(-5.88, 1.6))); s.finish(color=G.hexrgb("video"), fill=G.hexrgb("video"), width=1); s.commit()
 p.texto(Q(-6.9, 5.0), "LED 3,00 m no fundo do palco (motorizado)", size=6.5, cor="video")
-# coluna PA (projeção no corte)
-s = pg.new_shape(); s.draw_rect(pymupdf.Rect(Q(-0.55, 5.0), Q(-0.25, 3.64))); s.finish(color=G.hexrgb("som"), fill=G.hexrgb("som"), width=1); s.commit()
-p.texto(Q(-0.2, 5.15), "Line Bonsai (suspenso)", size=6.5, cor="som")
-for yy in (0, 6, 12, 18):
-    s = pg.new_shape(); s.draw_line(Q(-0.4, 4.3), Q(yy + 2.4, 1.3 + (PERFIL_B[min(14, int(yy))] if yy else 0))); s.finish(color=G.hexrgb("som"), width=0.4, dashes="[1 2] 0"); s.commit()
-# vara FOH (hipótese)
-for H, lab in ((4.5, "4,5"), (5.5, "5,5"), (6.5, "6,5")):
+# colunas de voz (parede da frente) e de delay (paredes laterais) — projeção no corte
+s = pg.new_shape(); s.draw_rect(pymupdf.Rect(Q(-1.45, 4.0), Q(-1.30, 2.6))); s.finish(color=G.hexrgb("som"), fill=G.hexrgb("som"), width=1); s.commit()
+p.texto(Q(-4.6, 4.25), "coluna de voz CV (parede)", size=6.5, cor="som")
+for yy in (2.4, 5.4, 9.4):
+    s = pg.new_shape(); s.draw_line(Q(-1.3, 3.3), Q(yy, 1.12 + (PERFIL_B[min(14, int(yy - 2.05))] if yy > 2.05 else 0))); s.finish(color=G.hexrgb("som"), width=0.4, dashes="[1 2] 0"); s.commit()
+s = pg.new_shape(); s.draw_rect(pymupdf.Rect(Q(8.45, 4.35), Q(8.6, 3.45))); s.finish(color=G.hexrgb("som"), fill=G.hexrgb("som"), width=1); s.commit()
+p.texto(Q(8.8, 4.5), "coluna de delay DLY (≈ 30 ms)", size=6.5, cor="som")
+for yy in (11.4, 14.4, 17.0):
+    s = pg.new_shape(); s.draw_line(Q(8.6, 3.9), Q(yy, 1.12 + PERFIL_B[min(14, int(yy - 2.05))])); s.finish(color=G.hexrgb("som"), width=0.4, dashes="[1 2] 0"); s.commit()
+# pé-direito (estimado pelas fotos), faixa azul e marquise
+for H, lab in ((6.5, "forro ≈ 6,5 m (estimado pelas fotos — confirmar)"), (3.2, "marquise ≈ 3,2 m: ribaltas RGBW viradas para o teto"), (3.0, "topo da faixa azul ≈ 3,0 m: início das placas diamante")):
     s = pg.new_shape(); s.draw_line(Q(-7.0, H), Q(18.7, H)); s.finish(color=(0.6, 0.6, 0.6), width=0.5, dashes="[6 3] 0"); s.commit()
-    p.texto(Q(-6.9, H + 0.08), f"pé-direito hip. {lab} m (a levantar)", size=6, cor="cinza")
-s = pg.new_shape(); s.draw_circle(Q(3.0, 4.2), 4); s.finish(color=G.hexrgb("luz"), fill=G.hexrgb("luz")); s.commit()
-s = pg.new_shape(); s.draw_line(Q(3.0, 4.2), Q(-1.0, 2.6)); s.finish(color=G.hexrgb("luz"), width=0.6, dashes="[3 2] 0"); s.commit()
-p.texto(Q(3.3, 4.35), "vara FOH-1 (≈45°)", size=6.5, cor="luz")
+    p.texto(Q(10.0 if H < 4 else -6.9, H + 0.08), lab, size=6, cor="cinza")
+# vara de luz dentro do palco
+s = pg.new_shape(); s.draw_circle(Q(-1.6, 5.2), 4); s.finish(color=G.hexrgb("luz"), fill=G.hexrgb("luz")); s.commit()
+s = pg.new_shape(); s.draw_line(Q(-1.6, 5.2), Q(-0.4, 2.0)); s.finish(color=G.hexrgb("luz"), width=0.6, dashes="[3 2] 0"); s.commit()
+p.texto(Q(-4.8, 5.45), "vara PALCO-1 (atrás da boca de cena)", size=6.5, cor="luz")
 # porta fundo
 s = pg.new_shape(); s.draw_rect(pymupdf.Rect(Q(17.1, 2.3), Q(18.5, 0))); s.finish(color=(0.10, 0.55, 0.30), width=1.2, dashes="[3 2] 0"); s.commit()
 s = pg.new_shape(); s.draw_line(Q(16.72, 0.62 + 1.10), Q(16.72, 0.62)); s.finish(color=G.hexrgb("arq"), width=2.0); s.commit()
@@ -449,8 +462,8 @@ p.texto(pymupdf.Point(50, 80), "CORTE ESQUEMÁTICO — eixo longitudinal do audi
 p.legenda([("arq", "ret", "Perfil B (recomendado): fileiras 1–3 em +0,20; elevação progressiva até +0,82 na 15ª fileira; rampas laterais ≤ 8 %; corredor do fundo mantido em +0,20 com escadas de 4 degraus."),
            ((0.5, 0.5, 0.5), "trac", "Perfil A (visibilidade plena, C = 0,08 m): fundo em +1,28; corredores com degraus — não recomendado sem reprojeto de saídas."),
            ("arq", "trac", "Linhas de visão das fileiras 4, 8, 12 e 15 ao ponto focal."),
-           ("som", "trac", "Som direto da coluna PA à plateia elevada — incidência menos rasante sobre as cabeças."),
-           ("cinza", "trac", "Hipóteses de pé-direito (não consta na planta) — levantar em vistoria."),
+           ("som", "trac", "Som direto das colunas de voz (frente) e de delay (meio) à plateia elevada — incidência menos rasante sobre as cabeças."),
+           ("cinza", "trac", "Alturas estimadas pelas fotos e vídeos da vistoria (a planta não tem corte) — confirmar com trena a laser."),
           ],
           ["Por que elevar: com piso plano e palco 1,00 m acima, da 4ª fileira em diante a plateia vê o apresentador apenas da cintura para cima; com o perfil B todas as fileiras veem a partir de 0,40 m do piso do palco (poltronas alternadas).",
            "Ganho acústico: a elevação reduz a incidência rasante do som direto sobre as cabeças (efeito de absorção da plateia), melhora a voz natural, o teatro e a música acústica, e encurta o caminho livre das caixas até o fundo. Com sistema de som, o ganho principal vem da mira das colunas; a elevação complementa.",
@@ -475,8 +488,8 @@ for i, (t, s_) in enumerate(ent):
 G.caixa(pg, B(240, 160, 380, 400), "STAGEBOX DIGITAL", "16 entradas / 8 saídas no palco (CP1/CP2) — um cabo de rede até a mesa", cor="infra")
 G.caixa(pg, B(440, 160, 600, 400), "MESA DIGITAL (FOH)", "≥ 16 canais mic + estéreo; cenas salvas; controle por tablet; gravação USB; reserva ≥ 25 %", cor="som", fill=0.2)
 G.caixa(pg, B(660, 130, 820, 430), "DSP / MATRIZ (RACK)", "roteamento, EQ, delay, limitador por via; presets: PALESTRA · FORMATURA · MÚSICA · VÍDEO", cor="som", fill=0.2)
-outs = [("LB-1 / LB-2", "Line Bonsai 2 × 8 cx"), ("SUB-1 / SUB-2", "2 × 18\" — desligáveis"), ("Front-fill*", "se simulação indicar"),
-        ("Delay*", "≈ 44 ms iniciais"), ("Retornos ×4", "vias de monitor"), ("Gravação / transmissão", "saída de linha da mesa/DSP")]
+outs = [("CV-1 / CV-2", "colunas de voz na parede"), ("SUB-1 / SUB-2", "2 × 18\" no centro — desligáveis"), ("Front-fill*", "só se a medição indicar"),
+        ("DLY-1 / DLY-2", "colunas de delay ≈ 30 ms"), ("Retornos ×4", "vias de monitor"), ("Gravação / transmissão", "saída de linha da mesa/DSP")]
 G.caixa(pg, B(660, 470, 820, 560), "AMPLIFICAÇÃO", "multicanal classe D (ou caixas ativas com ponto de energia + sinal)", cor="som")
 for i, (t, s_) in enumerate(outs):
     G.caixa(pg, B(900 - 50, 100 + i * 75, 0, 0) if False else B(40 + i * 135, 640, 165 + i * 135, 690), t, s_, cor="som")
@@ -529,8 +542,8 @@ G.caixa(pg, B(40, 120, 220, 230), "BOTOEIRA / TABLET DE CENAS", "PALESTRA · CER
 G.caixa(pg, B(40, 270, 220, 380), "MESA DMX (FOH)", "técnico: ≥ 2 universos, fixtures com biblioteca, cue list", cor="luz", fill=0.2)
 G.caixa(pg, B(300, 190, 470, 320), "INTERFACE / NODE", "Art-Net/sACN ↔ DMX; guarda cenas para operação sem mesa", cor="luz")
 G.caixa(pg, B(540, 190, 700, 320), "SPLITTER DMX", "saídas isoladas por vara/torre", cor="luz")
-dest = [("VARA FOH-1", "6 elipsoidais LED — frontal"), ("VARA PALCO-1", "6 wash — preenchimento"), ("VARA PALCO-2", "4 wash + moving (completo) — contraluz/cenário"),
-        ("TORRES LATERAIS", "4 refletores — cruzada"), ("LUZ DE PLATEIA", "dimmer/relé DMX"), ("PAINEL LED", "brilho por cena (via processadora)")]
+dest = [("VARA PALCO-1", "elipsoidais LED — frontal"), ("VARA PALCO-2", "wash — preenchimento"), ("VARA PALCO-3", "wash + moving (completo) — contraluz/cenário"),
+        ("RIBALTAS RGBW ×12", "teto e parede de difusores"), ("LUZ DE PLATEIA", "dimmer/relé DMX"), ("PAINEL LED", "brilho por cena (via processadora)")]
 for i, (t, s_) in enumerate(dest):
     G.caixa(pg, B(760, 90 + i * 80, 845, 150 + i * 80), t, s_, cor="luz")
     G.seta(pg, (700, 255), (760, 120 + i * 80), cor="luz")

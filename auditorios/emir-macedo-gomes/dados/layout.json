@@ -1693,22 +1693,6 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.09,
-       4.72
-      ],
-      [
-       -7.09,
-       16.72
-      ]
-     ],
-     "cor": "arq",
-     "espessura": 0.6,
-     "tracejado": true
-    },
-    {
-     "tipo": "linha",
-     "pts": [
-      [
        -9.22,
        4.72
       ],
@@ -1770,22 +1754,6 @@
      "rot": 90,
      "tam": 6,
      "negrito": true
-    },
-    {
-     "tipo": "linha",
-     "pts": [
-      [
-       7.09,
-       4.72
-      ],
-      [
-       7.09,
-       16.72
-      ]
-     ],
-     "cor": "arq",
-     "espessura": 0.6,
-     "tracejado": true
     },
     {
      "tipo": "linha",
@@ -2283,6 +2251,188 @@
      "negrito": true
     },
     {
+     "tipo": "ret",
+     "pts": [
+      [
+       -9.3,
+       -1.35
+      ],
+      [
+       -9.0,
+       0.25
+      ]
+     ],
+     "cor": [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "opacidade": 0.85
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       9.0,
+       -1.35
+      ],
+      [
+       9.3,
+       0.25
+      ]
+     ],
+     "cor": [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "opacidade": 0.85
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.9,
+       0.75
+      ],
+      [
+       -8.9,
+       0.75
+      ]
+     ],
+     "texto": "PORTA DA FRENTE 1,60 m (mantida)",
+     "espessura": 0.01,
+     "cor": [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "tam": 6,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       5.6,
+       0.75
+      ],
+      [
+       5.6,
+       0.75
+      ]
+     ],
+     "texto": "PORTA DA FRENTE 1,60 m (mantida)",
+     "espessura": 0.01,
+     "cor": [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "tam": 6,
+     "negrito": true
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       4.5,
+       -1.45
+      ],
+      [
+       6.0,
+       0.0
+      ]
+     ],
+     "cor": "cinza",
+     "opacidade": 0.35,
+     "espessura": 0.6,
+     "tag": "ESCADA DE GRANITO 5 deg. (mantida)",
+     "tag_desloc": [
+      -10,
+      30
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -6.0,
+       -1.45
+      ],
+      [
+       -4.5,
+       0.0
+      ]
+     ],
+     "cor": "cinza",
+     "opacidade": 0.35,
+     "espessura": 0.6,
+     "tag": "ESCADA DE GRANITO (vistoria)",
+     "tag_desloc": [
+      -40,
+      30
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -6.05,
+       -1.6
+      ],
+      [
+       -5.15,
+       -1.45
+      ]
+     ],
+     "cor": "alerta",
+     "opacidade": 0.5,
+     "tracejado": true,
+     "tag": "PLATAFORMA ELEVATÓRIA da planta — não vista na vistoria",
+     "tag_desloc": [
+      -120,
+      44
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -9.3,
+       -1.45
+      ],
+      [
+       9.3,
+       1.72
+      ]
+     ],
+     "cor": [
+      0.55,
+      0.7,
+      0.87
+     ],
+     "opacidade": 0.1,
+     "espessura": 0.01
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       1.3,
+       0.35
+      ],
+      [
+       1.3,
+       0.35
+      ]
+     ],
+     "texto": "CORREDOR DA FRENTE (carpete azul claro)",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.6
+    },
+    {
      "tipo": "linha",
      "pts": [
       [
@@ -2373,7 +2523,16 @@
     [
      "arq",
      "trac",
-     "Corredores laterais em rampa (2,29 m) com corrimão duplo nos dois lados; inclinação variável ≤ 8 %; desnível total 0,62 m."
+     "Corredores laterais em rampa (2,29 m) com corrimão duplo junto à parede (lado das poltronas livre para o acesso às fileiras); inclinação ≤ 8 %; desnível 0,62 m; carpete azul claro e fita LED nas duas bordas."
+    ],
+    [
+     [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "ret",
+     "Portas existentes mantidas: 2 na frente (junto ao palco) e 2 no fundo, duplas de 1,60 m, com barra antipânico e placa SAÍDA. Escadas de granito nos dois lados do palco mantidas. Plataforma elevatória da planta (esquerda) não foi vista na vistoria: confirmar."
     ],
     [
      "arq",
@@ -2422,7 +2581,7 @@
   {
    "codigo": "SOM-01",
    "titulo": "Sonorização — posições e cobertura",
-   "descricao": "Sistema principal frontal, subgraves, retornos, reforços opcionais, operação e rack",
+   "descricao": "Colunas de voz na parede, colunas de delay, subgraves no centro, retornos, operação e rack",
    "itens": [
     {
      "tipo": "poli",
@@ -3024,76 +3183,69 @@
      "tipo": "ret",
      "pts": [
       [
-       -5.430000000000001,
-       -0.56
+       -5.1,
+       -1.45
       ],
       [
-       -4.97,
-       -0.24
+       -4.9,
+       -1.29
       ]
      ],
      "cor": "som",
      "opacidade": 0.95,
-     "tag": "LB-1 suspenso",
+     "tag": "CV-1 coluna de voz (parede)",
      "tag_desloc": [
-      -70,
-      22
+      -118,
+      30
      ]
     },
     {
      "tipo": "leque",
      "pts": [
       [
-       -5.2,
-       -0.4
+       -5.0,
+       -1.3499999999999999
       ]
      ],
-     "raio_m": 18.0,
-     "ang_ini": 17,
-     "ang_fim": 127,
+     "raio_m": 10.5,
+     "ang_ini": 37.1653211566219,
+     "ang_fim": 121.1653211566219,
      "cor": "som",
-     "opacidade": 0.05
+     "opacidade": 0.06
     },
     {
      "tipo": "ret",
      "pts": [
       [
-       -3.88,
-       0.05
+       -7.5134185282523,
+       8.35
       ],
       [
-       -3.3200000000000003,
-       0.8
+       -7.373418528252301,
+       8.65
       ]
      ],
      "cor": "som",
-     "opacidade": 0.8,
-     "tag": "SUB-1 18\"",
+     "opacidade": 0.95,
+     "tag": "DLY-1 delay ≈ 30 ms",
      "tag_desloc": [
-      -60,
-      -6
+      8,
+      -8
      ]
     },
     {
-     "tipo": "ret",
+     "tipo": "leque",
      "pts": [
       [
-       -7.4,
-       10.75
-      ],
-      [
-       -7.15,
-       11.05
+       -7.5134185282523,
+       8.5
       ]
      ],
+     "raio_m": 8.5,
+     "ang_ini": 27.05867553197428,
+     "ang_fim": 99.05867553197427,
      "cor": "som",
-     "opacidade": 0.6,
-     "tracejado": true,
-     "tag": "DLY-1*",
-     "tag_desloc": [
-      6,
-      -6
-     ]
+     "opacidade": 0.06
     },
     {
      "tipo": "ret",
@@ -3131,76 +3283,69 @@
      "tipo": "ret",
      "pts": [
       [
-       4.97,
-       -0.56
+       4.9,
+       -1.45
       ],
       [
-       5.430000000000001,
-       -0.24
+       5.1,
+       -1.29
       ]
      ],
      "cor": "som",
      "opacidade": 0.95,
-     "tag": "LB-2 suspenso",
+     "tag": "CV-2 coluna de voz (parede)",
      "tag_desloc": [
       8,
-      22
+      30
      ]
     },
     {
      "tipo": "leque",
      "pts": [
       [
-       5.2,
-       -0.4
+       5.0,
+       -1.3499999999999999
       ]
      ],
-     "raio_m": 18.0,
-     "ang_ini": 53,
-     "ang_fim": 163,
+     "raio_m": 10.5,
+     "ang_ini": 58.8346788433781,
+     "ang_fim": 142.8346788433781,
      "cor": "som",
-     "opacidade": 0.05
+     "opacidade": 0.06
     },
     {
      "tipo": "ret",
      "pts": [
       [
-       3.3200000000000003,
-       0.05
+       7.373418528252301,
+       8.35
       ],
       [
-       3.88,
-       0.8
+       7.5134185282523,
+       8.65
       ]
      ],
      "cor": "som",
-     "opacidade": 0.8,
-     "tag": "SUB-2 18\"",
+     "opacidade": 0.95,
+     "tag": "DLY-2 delay ≈ 30 ms",
      "tag_desloc": [
-      14,
-      -6
+      -70,
+      -8
      ]
     },
     {
-     "tipo": "ret",
+     "tipo": "leque",
      "pts": [
       [
-       7.15,
-       10.75
-      ],
-      [
-       7.4,
-       11.05
+       7.5134185282523,
+       8.5
       ]
      ],
+     "raio_m": 8.5,
+     "ang_ini": 80.94132446802571,
+     "ang_fim": 152.9413244680257,
      "cor": "som",
-     "opacidade": 0.6,
-     "tracejado": true,
-     "tag": "DLY-2*",
-     "tag_desloc": [
-      -38,
-      -6
-     ]
+     "opacidade": 0.06
     },
     {
      "tipo": "ret",
@@ -3238,49 +3383,41 @@
      "tipo": "ret",
      "pts": [
       [
-       -2.2,
-       -0.18
+       -0.58,
+       0.05
       ],
       [
-       -1.8,
-       -0.02
+       -0.02,
+       0.8
       ]
      ],
      "cor": "som",
-     "opacidade": 0.4,
-     "tracejado": true
+     "opacidade": 0.85,
+     "tag": "SUB-1",
+     "tag_desloc": [
+      -34,
+      -6
+     ]
     },
     {
      "tipo": "ret",
      "pts": [
       [
-       -0.2,
-       -0.18
+       0.02,
+       0.05
       ],
       [
-       0.2,
-       -0.02
+       0.58,
+       0.8
       ]
      ],
      "cor": "som",
-     "opacidade": 0.4,
-     "tracejado": true
-    },
-    {
-     "tipo": "ret",
-     "pts": [
-      [
-       1.8,
-       -0.18
-      ],
-      [
-       2.2,
-       -0.02
-      ]
-     ],
-     "cor": "som",
-     "opacidade": 0.4,
-     "tracejado": true
+     "opacidade": 0.85,
+     "tag": "SUB-2 18\"",
+     "tag_desloc": [
+      10,
+      -6
+     ]
     },
     {
      "tipo": "linha",
@@ -3300,32 +3437,15 @@
      "tam": 5.8
     },
     {
-     "tipo": "linha",
-     "pts": [
-      [
-       -1.0,
-       0.45
-      ],
-      [
-       -1.0,
-       0.45
-      ]
-     ],
-     "texto": "FF* front-fill",
-     "espessura": 0.01,
-     "cor": "som",
-     "tam": 5.6
-    },
-    {
      "tipo": "ret",
      "pts": [
       [
        -7.2,
-       -1.5
+       -1.6
       ],
       [
        -6.6,
-       -2.2
+       -2.3
       ]
      ],
      "cor": "infra",
@@ -3445,11 +3565,11 @@
      "pts": [
       [
        -7.01,
-       5.7
+       9.7
       ],
       [
        7.01,
-       5.7
+       9.7
       ]
      ],
      "cor": "som",
@@ -3461,48 +3581,14 @@
      "pts": [
       [
        -2.5,
-       3.7
+       5.699999999999999
       ],
       [
        -2.5,
-       3.7
+       5.699999999999999
       ]
      ],
-     "texto": "ZONA FRENTE: PA + FF",
-     "espessura": 0.01,
-     "cor": "som",
-     "tam": 6.5,
-     "negrito": true
-    },
-    {
-     "tipo": "linha",
-     "pts": [
-      [
-       -7.01,
-       11.7
-      ],
-      [
-       7.01,
-       11.7
-      ]
-     ],
-     "cor": "som",
-     "espessura": 0.5,
-     "tracejado": true
-    },
-    {
-     "tipo": "linha",
-     "pts": [
-      [
-       -2.5,
-       8.7
-      ],
-      [
-       -2.5,
-       8.7
-      ]
-     ],
-     "texto": "ZONA CENTRO: PA",
+     "texto": "ZONA FRENTE: colunas CV-1/CV-2",
      "espessura": 0.01,
      "cor": "som",
      "tam": 6.5,
@@ -3529,50 +3615,14 @@
      "pts": [
       [
        -2.5,
-       15.15
+       14.15
       ],
       [
        -2.5,
-       15.15
+       14.15
       ]
      ],
-     "texto": "ZONA FUNDO: PA (+DLY se a simulação indicar)",
-     "espessura": 0.01,
-     "cor": "som",
-     "tam": 6.5,
-     "negrito": true
-    },
-    {
-     "tipo": "linha",
-     "pts": [
-      [
-       -9.0,
-       7.0
-      ],
-      [
-       -9.0,
-       7.0
-      ]
-     ],
-     "texto": "LATERAL",
-     "espessura": 0.01,
-     "cor": "som",
-     "tam": 6.5,
-     "negrito": true
-    },
-    {
-     "tipo": "linha",
-     "pts": [
-      [
-       7.0,
-       7.0
-      ],
-      [
-       7.0,
-       7.0
-      ]
-     ],
-     "texto": "LATERAL",
+     "texto": "ZONA FUNDO: CV + delay DLY-1/DLY-2",
      "espessura": 0.01,
      "cor": "som",
      "tam": 6.5,
@@ -3597,17 +3647,17 @@
     [
      "som",
      "ret",
-     "LB-1/LB-2: Line Bonsai suspenso no teto, 8 caixas por coluna, topo a ≈ 5,0 m, sobre as laterais da boca de cena, virado 18° para o centro. Inclinações 10°–32° (pré-ajuste)."
+     "CV-1/CV-2: colunas de voz principais presas na parede da frente, ao lado da boca de cena (x = ±5,0 m, centro ≈ 3,3 m), inclinadas 6° para baixo e giradas 15° para o centro."
     ],
     [
      "som",
      "ret",
-     "SUB-1/SUB-2: 2 subwoofers de 18\" no chão da plateia, junto à frente do palco — via independente, desligáveis em palestras."
+     "DLY-1/DLY-2: colunas de delay nas paredes laterais, no meio do auditório (y ≈ 8,5 m, centro ≈ 3,9 m), viradas para o fundo; atraso ≈ 30 ms no DSP."
     ],
     [
      "som",
-     "trac",
-     "FF* front-fills e DLY-* reforços com delay (≈ 44 ms iniciais): só se a simulação indicar. Infraestrutura prevista."
+     "ret",
+     "SUB-1/SUB-2: 2 subwoofers de 18\" lado a lado no chão da plateia, no centro, encostados no palco — via independente, desligáveis em palestras."
     ],
     [
      "som",
@@ -3626,11 +3676,11 @@
     ]
    ],
    "notas": [
-    "Line Bonsai: cada caixa mira uma faixa da plateia (caixas 1–2 → F13–F15; 3–4 → F9–F11; 5–6 → F5–F7; 7–8 → F1–F3). Meta: ±3 dB (2 kHz) em toda a plateia. Ângulos finais no software do fabricante.",
-    "Suspenso, o som chega por cima das cabeças a todas as fileiras e concentra a energia na plateia, com menos reflexão nas paredes. Suspensão exige pontos de fixação validados pelo estrutural (peso do conjunto + bumper + cabos de segurança).",
+    "Caminho do som: as colunas da frente cobrem da 1ª fileira até o meio (leque claro); as colunas de delay cobrem do meio até a última fileira. Sem caixas suspensas no teto.",
+    "Atraso das colunas de delay ≈ 30 ms (≈ 10,3 m entre as colunas da frente e as de delay); ajuste fino por medição de resposta ao impulso, para o som chegar junto com o da frente e parecer vir do palco.",
+    "Subwoofers juntos no centro: os graves somam de forma uniforme em toda a plateia. Eles ocupam a chegada do corredor central: os formandos sobem ao palco pelas escadas de granito das laterais.",
     "Cobertura, SPL, STI e margem antes da microfonia: confirmar em simulação (EASE/fabricante) com pé-direito e materiais levantados.",
     "FOH na fileira 15, ao lado do corredor central (3 lugares a menos): escuta representativa, sem ocupar corredores.",
-    "Reforços DLY (se necessários) na face reta da parede superior junto ao símbolo ⊗ (≈ 11 m da borda): ponto alto, sem sombra da faixa rebaixada, alinhado às fileiras do fundo.",
     "As faces do dente de serra voltadas ao palco refletem a energia das colunas para a plateia; mirar as colunas para não excitar as faces curtas (voltadas ao fundo).",
     "Rack na sala de apoio esquerda (junto à plataforma): exige ventilação/climatização, porta com chave e acesso frontal e traseiro."
    ]
@@ -4501,7 +4551,7 @@
   {
    "codigo": "LUZ-01",
    "titulo": "Iluminação cênica — varas e controle DMX",
-   "descricao": "Luz frontal, preenchimento, contraluz, luz cruzada, cenário e controle",
+   "descricao": "Varas dentro do palco, ribaltas RGBW no teto, luz de plateia e controle",
    "itens": [
     {
      "tipo": "poli",
@@ -5103,413 +5153,296 @@
      "tipo": "linha",
      "pts": [
       [
-       -6.0,
-       3.0
+       -4.0,
+       -1.6
       ],
       [
-       6.0,
-       3.0
+       4.0,
+       -1.6
       ]
      ],
      "cor": "luz",
      "espessura": 2.0,
-     "tag": "VARA FOH-1",
+     "tag": "VARA PALCO-1 (frontal)",
      "tag_desloc": [
-      90,
-      -4
+      62.0,
+      4
      ]
     },
     {
      "tipo": "circ",
      "pts": [
       [
-       -4.5,
-       3.0
+       -3.3333333333333335,
+       -1.6
       ]
      ],
-     "raio_m": 0.18,
+     "raio_m": 0.15,
      "cor": "luz"
-    },
-    {
-     "tipo": "seta",
-     "pts": [
-      [
-       -4.5,
-       3.0
-      ],
-      [
-       -2.6999999999999997,
-       -1.2
-      ]
-     ],
-     "cor": "luz",
-     "espessura": 0.5,
-     "tracejado": true
     },
     {
      "tipo": "circ",
      "pts": [
       [
-       -2.7,
-       3.0
+       -2.0,
+       -1.6
       ]
      ],
-     "raio_m": 0.18,
+     "raio_m": 0.15,
      "cor": "luz"
-    },
-    {
-     "tipo": "seta",
-     "pts": [
-      [
-       -2.7,
-       3.0
-      ],
-      [
-       -1.62,
-       -1.2
-      ]
-     ],
-     "cor": "luz",
-     "espessura": 0.5,
-     "tracejado": true
     },
     {
      "tipo": "circ",
      "pts": [
       [
-       -0.9,
-       3.0
+       -0.6666666666666665,
+       -1.6
       ]
      ],
-     "raio_m": 0.18,
+     "raio_m": 0.15,
      "cor": "luz"
-    },
-    {
-     "tipo": "seta",
-     "pts": [
-      [
-       -0.9,
-       3.0
-      ],
-      [
-       -0.54,
-       -1.2
-      ]
-     ],
-     "cor": "luz",
-     "espessura": 0.5,
-     "tracejado": true
     },
     {
      "tipo": "circ",
      "pts": [
       [
-       0.9,
-       3.0
+       0.666666666666667,
+       -1.6
       ]
      ],
-     "raio_m": 0.18,
+     "raio_m": 0.15,
      "cor": "luz"
-    },
-    {
-     "tipo": "seta",
-     "pts": [
-      [
-       0.9,
-       3.0
-      ],
-      [
-       0.54,
-       -1.2
-      ]
-     ],
-     "cor": "luz",
-     "espessura": 0.5,
-     "tracejado": true
     },
     {
      "tipo": "circ",
      "pts": [
       [
-       2.7,
-       3.0
+       2.0,
+       -1.6
       ]
      ],
-     "raio_m": 0.18,
+     "raio_m": 0.15,
      "cor": "luz"
-    },
-    {
-     "tipo": "seta",
-     "pts": [
-      [
-       2.7,
-       3.0
-      ],
-      [
-       1.62,
-       -1.2
-      ]
-     ],
-     "cor": "luz",
-     "espessura": 0.5,
-     "tracejado": true
     },
     {
      "tipo": "circ",
      "pts": [
       [
-       4.5,
-       3.0
+       3.333333333333333,
+       -1.6
       ]
      ],
-     "raio_m": 0.18,
+     "raio_m": 0.15,
      "cor": "luz"
-    },
-    {
-     "tipo": "seta",
-     "pts": [
-      [
-       4.5,
-       3.0
-      ],
-      [
-       2.6999999999999997,
-       -1.2
-      ]
-     ],
-     "cor": "luz",
-     "espessura": 0.5,
-     "tracejado": true
     },
     {
      "tipo": "linha",
      "pts": [
       [
-       -5.0,
-       8.0
+       -3.7,
+       -3.0
       ],
       [
-       5.0,
-       8.0
-      ]
-     ],
-     "cor": "luz",
-     "espessura": 1.4,
-     "tracejado": true,
-     "tag": "VARA FOH-2 (completo)",
-     "tag_desloc": [
-      70,
-      -4
-     ]
-    },
-    {
-     "tipo": "linha",
-     "pts": [
-      [
-       -4.1,
-       -1.9
-      ],
-      [
-       4.1,
-       -1.9
+       3.7,
+       -3.0
       ]
      ],
      "cor": "luz",
      "espessura": 2.0,
-     "tag": "VARA PALCO-1 (8,2 m)",
+     "tag": "VARA PALCO-2 (preenchimento)",
      "tag_desloc": [
-      40,
-      18
+      57.800000000000004,
+      4
      ]
     },
     {
      "tipo": "circ",
      "pts": [
       [
-       -3.6,
-       -1.9
+       -3.0833333333333335,
+       -3.0
       ]
      ],
-     "raio_m": 0.16,
+     "raio_m": 0.15,
      "cor": "luz"
     },
     {
      "tipo": "circ",
      "pts": [
       [
-       -2.2,
-       -1.9
+       -1.8499999999999999,
+       -3.0
       ]
      ],
-     "raio_m": 0.16,
+     "raio_m": 0.15,
      "cor": "luz"
     },
     {
      "tipo": "circ",
      "pts": [
       [
-       -0.8,
-       -1.9
+       -0.6166666666666667,
+       -3.0
       ]
      ],
-     "raio_m": 0.16,
+     "raio_m": 0.15,
      "cor": "luz"
     },
     {
      "tipo": "circ",
      "pts": [
       [
-       0.8,
-       -1.9
+       0.6166666666666671,
+       -3.0
       ]
      ],
-     "raio_m": 0.16,
+     "raio_m": 0.15,
      "cor": "luz"
     },
     {
      "tipo": "circ",
      "pts": [
       [
-       2.2,
-       -1.9
+       1.8500000000000005,
+       -3.0
       ]
      ],
-     "raio_m": 0.16,
+     "raio_m": 0.15,
      "cor": "luz"
     },
     {
      "tipo": "circ",
      "pts": [
       [
-       3.6,
-       -1.9
+       3.083333333333334,
+       -3.0
       ]
      ],
-     "raio_m": 0.16,
+     "raio_m": 0.15,
      "cor": "luz"
     },
     {
      "tipo": "linha",
      "pts": [
       [
-       -3.2,
-       -3.6
+       -3.3,
+       -4.4
       ],
       [
-       3.2,
-       -3.6
+       3.3,
+       -4.4
       ]
      ],
      "cor": "luz",
      "espessura": 2.0,
-     "tag": "VARA PALCO-2 (6,4 m, contraluz)",
+     "tag": "VARA PALCO-3 (contraluz)",
      "tag_desloc": [
-      40,
-      14
+      52.199999999999996,
+      4
      ]
     },
     {
      "tipo": "circ",
      "pts": [
       [
-       -2.7,
-       -3.6
+       -2.4749999999999996,
+       -4.4
       ]
      ],
-     "raio_m": 0.16,
+     "raio_m": 0.15,
      "cor": "luz"
-    },
-    {
-     "tipo": "seta",
-     "pts": [
-      [
-       -2.7,
-       -3.6
-      ],
-      [
-       -2.7,
-       -1.2
-      ]
-     ],
-     "cor": "luz",
-     "espessura": 0.5,
-     "tracejado": true
     },
     {
      "tipo": "circ",
      "pts": [
       [
-       -0.9,
-       -3.6
+       -0.8250000000000002,
+       -4.4
       ]
      ],
-     "raio_m": 0.16,
+     "raio_m": 0.15,
      "cor": "luz"
-    },
-    {
-     "tipo": "seta",
-     "pts": [
-      [
-       -0.9,
-       -3.6
-      ],
-      [
-       -0.9,
-       -1.2
-      ]
-     ],
-     "cor": "luz",
-     "espessura": 0.5,
-     "tracejado": true
     },
     {
      "tipo": "circ",
      "pts": [
       [
-       0.9,
-       -3.6
+       0.8250000000000002,
+       -4.4
       ]
      ],
-     "raio_m": 0.16,
+     "raio_m": 0.15,
      "cor": "luz"
-    },
-    {
-     "tipo": "seta",
-     "pts": [
-      [
-       0.9,
-       -3.6
-      ],
-      [
-       0.9,
-       -1.2
-      ]
-     ],
-     "cor": "luz",
-     "espessura": 0.5,
-     "tracejado": true
     },
     {
      "tipo": "circ",
      "pts": [
       [
-       2.7,
-       -3.6
+       2.4749999999999996,
+       -4.4
       ]
      ],
-     "raio_m": 0.16,
+     "raio_m": 0.15,
      "cor": "luz"
     },
     {
      "tipo": "seta",
      "pts": [
       [
-       2.7,
-       -3.6
+       -2.7,
+       -1.6
       ],
       [
+       -2.16,
+       0.6
+      ]
+     ],
+     "cor": "luz",
+     "espessura": 0.5,
+     "tracejado": true
+    },
+    {
+     "tipo": "seta",
+     "pts": [
+      [
+       -0.9,
+       -1.6
+      ],
+      [
+       -0.7200000000000001,
+       0.6
+      ]
+     ],
+     "cor": "luz",
+     "espessura": 0.5,
+     "tracejado": true
+    },
+    {
+     "tipo": "seta",
+     "pts": [
+      [
+       0.9,
+       -1.6
+      ],
+      [
+       0.7200000000000001,
+       0.6
+      ]
+     ],
+     "cor": "luz",
+     "espessura": 0.5,
+     "tracejado": true
+    },
+    {
+     "tipo": "seta",
+     "pts": [
+      [
        2.7,
-       -1.2
+       -1.6
+      ],
+      [
+       2.16,
+       0.6
       ]
      ],
      "cor": "luz",
@@ -5520,95 +5453,199 @@
      "tipo": "ret",
      "pts": [
       [
-       -4.8,
-       -1.3499999999999999
+       -8.1235,
+       0.1050000000000001
       ],
       [
-       -4.3999999999999995,
-       -0.95
+       -7.6235,
+       0.6050000000000001
       ]
      ],
      "cor": "luz",
-     "opacidade": 0.8
+     "opacidade": 0.9
     },
     {
      "tipo": "ret",
      "pts": [
       [
-       -2.95,
-       -5.0
+       -7.698,
+       3.6215
       ],
       [
-       -2.55,
-       -4.6
+       -7.198,
+       4.1215
       ]
      ],
      "cor": "luz",
-     "opacidade": 0.8
+     "opacidade": 0.9
     },
     {
      "tipo": "ret",
      "pts": [
       [
-       4.3999999999999995,
-       -1.3499999999999999
+       -8.1235,
+       7.606
       ],
       [
-       4.8,
-       -0.95
+       -7.6235,
+       8.106
       ]
      ],
      "cor": "luz",
-     "opacidade": 0.8
+     "opacidade": 0.9
     },
     {
      "tipo": "ret",
      "pts": [
       [
-       2.55,
-       -5.0
+       -8.1235,
+       9.687000000000001
       ],
       [
-       2.95,
-       -4.6
+       -7.6235,
+       10.187000000000001
       ]
      ],
      "cor": "luz",
-     "opacidade": 0.8
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -8.1235,
+       13.025500000000001
+      ],
+      [
+       -7.6235,
+       13.525500000000001
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -8.1235,
+       17.188
+      ],
+      [
+       -7.6235,
+       17.688
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       7.6235,
+       0.1050000000000001
+      ],
+      [
+       8.1235,
+       0.6050000000000001
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       7.198,
+       3.6215
+      ],
+      [
+       7.698,
+       4.1215
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       7.6235,
+       7.606
+      ],
+      [
+       8.1235,
+       8.106
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       7.6235,
+       9.687000000000001
+      ],
+      [
+       8.1235,
+       10.187000000000001
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       7.6235,
+       13.025500000000001
+      ],
+      [
+       8.1235,
+       13.525500000000001
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       7.6235,
+       17.188
+      ],
+      [
+       8.1235,
+       17.688
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
     },
     {
      "tipo": "linha",
      "pts": [
       [
-       -6.2,
-       -5.4
+       -6.8,
+       1.2
       ],
       [
-       -6.2,
-       -5.4
+       -6.8,
+       1.2
       ]
      ],
-     "texto": "TORRES (luz cruzada) dentro do leque",
+     "texto": "RIBALTAS RGBW (12): 6 por lado, sobre a marquise, viradas para o teto",
      "espessura": 0.01,
      "cor": "luz",
-     "tam": 5.8
-    },
-    {
-     "tipo": "linha",
-     "pts": [
-      [
-       -5.6,
-       -6.3
-      ],
-      [
-       -5.6,
-       -6.3
-      ]
-     ],
-     "texto": "Cenário/moving heads (completo) na vara PALCO-2",
-     "espessura": 0.01,
-     "cor": "luz",
-     "tam": 5.8
+     "tam": 6,
+     "negrito": true
     },
     {
      "tipo": "ret",
@@ -5635,11 +5672,11 @@
      "pts": [
       [
        -8.4,
-       -1.5
+       -1.6
       ],
       [
        -7.8,
-       -2.2
+       -2.3
       ]
      ],
      "cor": "luz",
@@ -5687,15 +5724,15 @@
      "tipo": "linha",
      "pts": [
       [
-       -5.0,
+       -4.6,
        6.0
       ],
       [
-       -5.0,
+       -4.6,
        6.0
       ]
      ],
-     "texto": "Ângulo 40–50° sobre a área frontal; ajustar posição da vara ao pé-direito",
+     "texto": "Varas só dentro do palco, atrás da boca de cena (nenhuma vara na plateia)",
      "espessura": 0.01,
      "cor": "luz",
      "tam": 6
@@ -5719,17 +5756,17 @@
     [
      "luz",
      "linha",
-     "Varas (barras) de iluminação fixadas à estrutura/teto — posição final conforme pé-direito."
+     "3 varas de luz dentro do palco, atrás da boca de cena: PALCO-1 (8,0 m), PALCO-2 (7,4 m) e PALCO-3 (6,6 m), a ≈ 5,2 m."
     ],
     [
      "luz",
      "circ",
-     "Refletores LED: elipsoidais na FOH (luz frontal, com facas para não atingir o LED), wash RGBW/branco variável no palco."
+     "Refletores LED: elipsoidais na PALCO-1 (frontal, com facas para não atingir o LED), wash RGBW na PALCO-2 e contraluz/moving na PALCO-3."
     ],
     [
      "luz",
      "ret",
-     "Torres laterais e splitter DMX/quadro de luz."
+     "Ribaltas RGBW (12) sobre a marquise, lavando a parede de difusores e o teto; splitter DMX e quadro de luz."
     ],
     [
      "video",
@@ -5738,9 +5775,9 @@
     ]
    ],
    "notas": [
-    "Frontal: 40–50° de elevação sobre o apresentador, facas/recortes para não lavar a tela.",
-    "Varas do palco dimensionadas DENTRO do contorno em leque (8,93 m na boca → 6,1 m no fundo): PALCO-1 com 8,2 m e PALCO-2 com 6,4 m. Torres ficam junto às faces do leque.",
-    "Preenchimento (vara PALCO-1) reduz sombras; contraluz (vara PALCO-2) destaca pessoas do fundo — só acima do LED se o pé-direito permitir; senão, torres.",
+    "Frontal: a vara PALCO-1 fica logo atrás da boca de cena, escondida pela bambolina; o ângulo sobre o apresentador na borda do palco é mais íngreme (≈ 60°). Se as fotos/vídeos dos eventos pedirem luz de rosto melhor, prever 2 elipsoidais nas paredes laterais da frente.",
+    "Varas dimensionadas DENTRO do contorno em leque do palco (8,93 m na boca → 6,1 m no fundo).",
+    "Ribaltas: escolher faces fora da sombra do ar-condicionado existente; cores por cena (formatura, música, intervalo).",
     "Cenas programadas: Palestra, Cerimônia/Formatura, Apresentação, Vídeo, Plateia/Intervalo. Acionamento simples por botoeira/tablet; mesa DMX completa para o técnico.",
     "Cargas: refletores LED reduzem consumo e calor; circuitos e pontos DMX a confirmar com o quadro elétrico.",
     "Fixações em teto/estrutura exigem validação estrutural, cabo de segurança em cada refletor e acesso seguro para foco (NR-35)."
@@ -6348,78 +6385,6 @@
      "negrito": true
     },
     {
-     "tipo": "ret",
-     "pts": [
-      [
-       -9.3,
-       0.3
-      ],
-      [
-       -9.05,
-       18.7
-      ]
-     ],
-     "cor": "acu",
-     "opacidade": 0.85
-    },
-    {
-     "tipo": "ret",
-     "pts": [
-      [
-       9.05,
-       0.3
-      ],
-      [
-       9.3,
-       18.7
-      ]
-     ],
-     "cor": "acu",
-     "opacidade": 0.85
-    },
-    {
-     "tipo": "linha",
-     "pts": [
-      [
-       -8.9,
-       9.5
-      ],
-      [
-       -8.9,
-       9.5
-      ]
-     ],
-     "texto": "PAREDE INFERIOR: placas diamante do topo das janelas → forro",
-     "espessura": 0.01,
-     "cor": "acu",
-     "rot": 90,
-     "tam": 5.6,
-     "negrito": true,
-     "txt_desloc": [
-      12,
-      0
-     ]
-    },
-    {
-     "tipo": "linha",
-     "pts": [
-      [
-       8.55,
-       9.5
-      ],
-      [
-       8.55,
-       9.5
-      ]
-     ],
-     "texto": "PAREDE INFERIOR: placas diamante do topo das janelas → forro",
-     "espessura": 0.01,
-     "cor": "acu",
-     "rot": 90,
-     "tam": 5.6,
-     "negrito": true
-    },
-    {
      "tipo": "linha",
      "pts": [
       [
@@ -6911,7 +6876,7 @@
        14.2
       ]
      ],
-     "texto": "DENTE DE SERRA: placas diamante em todas as faces",
+     "texto": "PAREDES SUPERIORES: forro de madeira cinza claro (fecha as janelas) + placas diamante cinza escuro, do topo da faixa azul (≈ 3,0 m) ao forro",
      "espessura": 0.01,
      "cor": "acu",
      "tam": 5.6,
@@ -6931,31 +6896,10 @@
      ],
      "cor": "acu",
      "opacidade": 0.85,
-     "tag": "FUNDO: placas diamante em toda a parede (acima das portas/janelas → forro)",
+     "tag": "FUNDO: forro de madeira + placas diamante, do topo da faixa azul (≈ 3,0 m) ao forro",
      "tag_desloc": [
       -190,
       -10
-     ]
-    },
-    {
-     "tipo": "ret",
-     "pts": [
-      [
-       -6.0,
-       6.0
-      ],
-      [
-       6.0,
-       17.0
-      ]
-     ],
-     "cor": "acu",
-     "opacidade": 0.06,
-     "tracejado": true,
-     "tag": "NUVENS / FORRO ACÚSTICO (opcional — só se a medição pedir)",
-     "tag_desloc": [
-      -120,
-      10
      ]
     },
     {
@@ -7077,11 +7021,11 @@
      "pts": [
       [
        -4.5,
-       -0.15
+       -1.35
       ],
       [
        4.5,
-       -0.15
+       -1.35
       ]
      ],
      "cor": "acu",
@@ -7092,23 +7036,6 @@
       40,
       16
      ]
-    },
-    {
-     "tipo": "linha",
-     "pts": [
-      [
-       -9.1,
-       1.0
-      ],
-      [
-       -9.1,
-       1.0
-      ]
-     ],
-     "texto": "Janelas/elementos na parede: verificar vedação",
-     "espessura": 0.01,
-     "cor": "alerta",
-     "tam": 5.6
     },
     {
      "tipo": "linha",
@@ -7147,12 +7074,7 @@
     [
      "acu",
      "ret",
-     "Placas difusoras diamante ≈ 120 × 60 cm (retangulares): espuma acústica 50 mm revestida de tecido, classe de reação ao fogo conforme CBMES — do topo das janelas ao forro."
-    ],
-    [
-     "acu",
-     "trac",
-     "Nuvens/forro acústico — opcional, só se a medição final pedir."
+     "Placas difusoras diamante ≈ 120 × 60 cm, cinza escuro: espuma acústica 50 mm revestida de tecido, classe de reação ao fogo conforme CBMES — sobre forro de madeira cinza claro que fecha as janelas altas, do topo da faixa azul (≈ 3,0 m) ao forro, nas paredes superiores e no fundo."
     ],
     [
      "acu",
@@ -7161,12 +7083,12 @@
     ]
    ],
    "notas": [
-    "Difusores em placas diamante (espuma 50 mm revestida de tecido acústico) em todo o perímetro acima das janelas — laterais e fundo, até o forro (≈ 215 m² com pé-direito de 5,5 m). TR estimado cai de 1,4–2,2 s para ≈ 0,86–0,96 s (meta 0,8–1,1 s), sem nuvens.",
-    "Área estimada: ≈ 147 / 215 / 284 m² para pé-direito de 4,5 / 5,5 / 6,5 m. Altura do topo das janelas adotada 2,20 m (hipótese — medir na vistoria).",
+    "Placas diamante cinza escuro (espuma 50 mm revestida de tecido acústico) sobre forro de madeira revestido de tecido cinza claro, que fecha as janelas altas: ≈ 284 m² com pé-direito de 6,5 m (estimado pelas fotos — confirmar com trena a laser). TR estimado cai de 1,4–2,2 s para ≈ 0,9–1,0 s (500–1 kHz, ocupado). Sem nuvens no teto.",
+    "Faixa azul-marinho existente (até ≈ 3,0 m) fica como está; as placas começam no topo dela e vão até o forro.",
     "Espuma absorve pouco nos graves (125 Hz): o TR em baixa frequência fica um pouco acima da meta; corrigir, se preciso, com cortinas pesadas ou caixas de grave no fundo do palco.",
     "Áreas finais só após medir TR (ISO 3382-2) e ruído de fundo (NBR 10152:2017) e levantar pé-direito, forro e materiais.",
     "Paredes superiores em dente de serra: as placas acompanham todas as faces, mantendo o desenho original; as quinas em diamante espalham o som que não é absorvido, evitando eco e reflexões concentradas.",
-    "Janelas ficam livres (ventilação e luz natural); as placas começam no topo das janelas e vão até o forro, em todo o perímetro.",
+    "As janelas altas são fechadas pelo forro de madeira: perdem luz natural e ventilação; a climatização existente atende (confirmar com a escola).",
     "Contorno do palco em leque: cortinas de fundo (≈ 6 m) e pernas acompanham o leque. Se o serrilhado da base representar cortinas existentes, avaliar reaproveitamento.",
     "Verificar ruído da climatização e transmissão por janelas, portas e cobertura; propor vedação apenas onde a medição mostrar transmissão relevante.",
     "Painéis não podem cobrir extintores, sinalização, iluminação de emergência ou detectores."

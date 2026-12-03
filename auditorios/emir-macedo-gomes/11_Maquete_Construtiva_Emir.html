@@ -105,6 +105,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     <button data-v="difusor">Difusores</button>
     <button data-v="fundo">Da última fileira</button>
     <button data-v="portas">Portas do fundo</button>
+    <button data-v="frente">Portas da frente</button>
     <button data-v="formatura">Entrada da formatura</button>
   </div>
   <div id="detalhes">
@@ -135,6 +136,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   if (!location.hash) document.body.classList.add('intro');
   let vooP = null, vooT = null;
   // ===================== geometria (da planta calibrada)
+  const Z_REC = 1.45;   // recuo ao lado do palco, medido na planta vetorial
   const PE = 6.5, H_INF = 3.2, H_FAIXA = 3.0, XW = 9.30, YF = 18.70, XA = 0.75, BW = 6.26, XB = XA + BW, BC = (XA + XB) / 2, XE = XB + 0.84;   // XA = meio corredor central; XB = borda externa dos blocos; XE = eixo das escadas laterais
   const PERFIL = [0,0,0,0.01,0.04,0.07,0.11,0.15,0.20,0.26,0.32,0.39,0.46,0.54,0.62];
   const FR = PERFIL.map((_, i) => 2.05 + i);
@@ -234,23 +236,45 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   // PE, H_INF e H_FAIXA estimados pelas fotos e vídeos da vistoria (01/12/2026): pé-direito ≈ 6,5 m; faixa azul inferior ≈ 3,0 m
   // ===================== 0 — existente
   const g0 = E[0];
-  caixa(2 * XW, 0.12, YF + 0.97, 0, -0.06, (YF - 0.97) / 2, mat(0x6B7080), g0);
-  caixa(2 * XW - 0.02, 0.01, YF + 0.95, 0, 0.005, (YF - 0.97) / 2, mat(0xA8A39A, { roughness: 0.6 }), existentePiso);   // piso cerâmico atual
+  caixa(2 * XW, 0.12, YF + Z_REC, 0, -0.06, (YF - Z_REC) / 2, mat(0x6B7080), g0);
+  caixa(2 * XW - 0.02, 0.01, YF + Z_REC - 0.02, 0, 0.005, (YF - Z_REC) / 2, mat(0xA8A39A, { roughness: 0.6 }), existentePiso);   // piso cerâmico atual
   const mPalco = mat(0x8A5E36, { map: tMadeira, roughness: 0.55 });
-  caixa(12.6, 1.0, 6.0, 0, 0.5, -3.97, mPalco, g0);
-  caixa(9.0, 1.0, 0.97, 0, 0.5, -0.485, mPalco, g0);
-  [-1, 1].forEach(s => caixa(3.0, 3.0, 2.35, s * 7.8, 1.5, -2.145, mat(0x3B4356), g0));
-  [-1, 1].forEach(s => { caixa(0.08, 2.1, 1.4, s * (XW - 0.04), 1.05, 17.8, mat(0x6B4A2B, { map: tMadeira }), g0); caixa(0.1, 0.18, 0.5, s * (XW - 0.07), 2.35, 17.8, new THREE.MeshBasicMaterial({ color: 0x22C55E }), g0); });
+  const mAzul = mat(0x1E2A42, { roughness: 1, side: THREE.DoubleSide }), mAzul0 = mAzul;   // revestimento azul-marinho existente na faixa inferior
+  caixa(12.6, 1.0, 5.52, 0, 0.5, -Z_REC - 2.76, mPalco, g0);
+  caixa(9.0, 1.0, Z_REC, 0, 0.5, -Z_REC / 2, mPalco, g0);   // proscênio: boca de 9,00 m até a borda do palco
+  // recuo ao lado do palco (planta: parede das salas de apoio e da plataforma em y = -1,45 a -1,55 m; faixa de 4,80 m de cada lado, no nível da plateia)
+  [-1, 1].forEach(s => { caixa(4.8, 3.0, 1.77, s * 6.9, 1.5, -Z_REC - 0.1 - 0.885, mat(0x3B4356), g0); painel([s * 4.5, -Z_REC], [s * XW, -Z_REC], 0, H_FAIXA, mAzul0, g0, 0.04); });
+  // escadas de granito do palco, uma de cada lado (planta: 5 degraus de 30 cm entre |x| = 4,50 e 6,00 m, largura 1,45 m; fotos: granito nos dois lados)
+  const mGranito = mat(0x8E8C88, { roughness: 0.35, metalness: 0.05 });
+  [-1, 1].forEach(s => { for (let k = 1; k <= 5; k++) caixa(0.30, k / 6, Z_REC, s * (6.0 - 0.30 * k + 0.15), k / 12, -Z_REC / 2, mGranito, g0); });
+  // portas de saída: duplas, 2 folhas de 0,80 m (1,60 m), madeira com visor, barra antipânico e placa SAÍDA
+  function portaDupla(s, zc) {
+    const x = s * (XW - 0.05), mPorta = mat(0x6B3A24, { map: tMadeira, roughness: 0.5 }), mVis = mat(0xBFD6E6, { roughness: 0.1, metalness: 0.2 });
+    caixa(0.06, 2.2, 1.74, x, 1.1, zc, mat(0x4A2A1A, { roughness: 0.6 }), g0);   // batente
+    [-1, 1].forEach(l => {
+      const zf = zc + l * 0.405;
+      caixa(0.07, 2.1, 0.79, s * (XW - 0.08), 1.05, zf, mPorta, g0);
+      caixa(0.075, 0.9, 0.12, s * (XW - 0.08), 1.45, zf - l * 0.15, mVis, g0);
+      caixa(0.05, 0.05, 0.64, s * (XW - 0.14), 1.0, zf, mat(0xD8DCE0, { metalness: 0.8, roughness: 0.3 }), g0);   // barra antipânico
+    });
+    caixa(0.05, 0.2, 0.55, s * (XW - 0.07), 2.38, zc, new THREE.MeshBasicMaterial({ color: 0x22C55E }), g0);   // placa SAÍDA iluminada
+  }
+  [-1, 1].forEach(s => { portaDupla(s, -0.55); portaDupla(s, 17.8); });   // 2 portas da frente (junto ao palco) e 2 do fundo
+  // extintores existentes (planta: PÓ BC junto ao palco, ÁGUA 2A e PÓ BC no fundo; fotos: extintor ao lado da porta da frente)
+  const mExt = mat(0xC81E1E, { roughness: 0.35 });
+  [[-4.75, -Z_REC + 0.12], [7.2, -Z_REC + 0.12], [-(XW - 0.12), 14.3], [XW - 0.12, 14.3]].forEach(([x, z]) => {
+    const c = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.5, 16), mExt); c.position.set(x, 0.55, z); g0.add(c);
+    caixa(0.3, 0.3, 0.01, x, 1.25, z + (Math.abs(z) < 2 ? -0.06 : 0), mat(0xD62828), g0);   // placa de sinalização
+  });
   const mPar = mat(0xCDD2DB, { transparent: true, opacity: 0.30, side: THREE.DoubleSide, depthWrite: false });
   const mParS = mat(0xDDE1E8, { transparent: true, opacity: 0.36, side: THREE.DoubleSide, depthWrite: false });
-  const mAzul = mat(0x1E2A42, { roughness: 1, side: THREE.DoubleSide });   // revestimento azul-marinho existente na faixa inferior
-  [-1, 1].forEach(s => painel([s * XW, -0.97], [s * XW, YF], 0, H_INF, mAzul, g0, 0.15));
+  [-1, 1].forEach(s => painel([s * XW, -Z_REC], [s * XW, YF], 0, H_INF, mAzul, g0, 0.15));
   painel([-XW, YF], [XW, YF], 0, H_FAIXA, mAzul, g0, 0.15);
   painel([-XW, YF], [XW, YF], H_FAIXA, PE, mPar, g0, 0.15);
   // forro existente: laje branca com painéis de LED embutidos (oculto nas vistas de cima)
   const forro = new THREE.Group(); g0.add(forro); window.__forro = forro;
   const mForro = new THREE.MeshLambertMaterial({ color: 0xDADDE2, emissive: 0x5A5F68, side: THREE.DoubleSide }), mPainelLed = new THREE.MeshBasicMaterial({ color: 0xFFFFFF });
-  caixa(2 * XW, 0.06, YF + 0.97, 0, PE + 0.03, (YF - 0.97) / 2, mForro, forro);
+  caixa(2 * XW, 0.06, YF + Z_REC, 0, PE + 0.03, (YF - Z_REC) / 2, mForro, forro);
   for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) caixa(0.62, 0.02, 0.62, -3.3 + i * 2.2, PE - 0.005, 3.0 + j * 3.6, mPainelLed, forro);
   // ar-condicionado piso-teto existente nas paredes superiores (mantido)
   [-1, 1].forEach(s => [4.0, 9.5, 15.0].forEach(z => caixa(0.65, 0.24, 1.3, s * (XW - 1.55), H_INF + 0.45, z, mat(0xF4F5F7, { roughness: 0.5 }), g0)));
@@ -264,8 +288,8 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     const f = new THREE.Mesh(new THREE.ShapeGeometry(sh), mSof); f.rotation.x = Math.PI / 2; f.position.y = H_INF; g0.add(f);
     for (let z = 0.5; z < YF - 0.5; z += 3.0) caixa(0.12, 0.03, 1.2, s * (XW - 0.55), H_INF - 0.02, z + 0.6, new THREE.MeshBasicMaterial({ color: 0xFFFFFF }), g0);   // luminárias lineares da marquise
   });
-  [-1, 1].forEach(s => painel([s * 4.5, -0.97], [s * XW, -0.97], 3.0, PE, mPar, g0, 0.15));
-  painel([-4.5, -0.97], [4.5, -0.97], 4.6, PE, mPar, g0, 0.15);
+  [-1, 1].forEach(s => painel([s * 4.5, -Z_REC], [s * XW, -Z_REC], 3.0, PE, mPar, g0, 0.15));
+  painel([-4.5, -Z_REC], [4.5, -Z_REC], 4.6, PE, mPar, g0, 0.15);
   for (let i = 0; i < PALCO_SUP.length - 1; i++) painel(PALCO_SUP[i], PALCO_SUP[i + 1], 1.0, PE, mParS, g0, 0.1);
 
   // ===================== 1 — estrutura metálica
@@ -352,12 +376,12 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   const mCarp = mat(0x4A505C, { map: tCarpete, roughness: 1 }, true);
   const mFaixa = mat(0xE0B04A, { roughness: 0.8 }, true);
   const plano = (x, z, w, d, y, m, g, rx = 0) => { const p = new THREE.Mesh(new THREE.PlaneGeometry(w, d), m); p.rotation.x = -Math.PI / 2 + rx; p.position.set(x, y, z); p.receiveShadow = true; g.add(p); return p; };
-  plano(0, (1.72 - 0.97) / 2, 2 * XW, 1.72 + 0.97, 0.012, mCarp, g4);
-  FR.forEach((f, i) => { const h = PERFIL[i]; [-1, 1].forEach(s => { plano(s * BC, f + 0.17, BW, 1.0, h + 0.004 + (h > 0 ? 0 : 0.008), mCarp, g4); if (h - (PERFIL[i - 1] || 0) > 0.005) caixa(BW, 0.004, 0.05, s * BC, h + 0.006, f - 0.31, mFaixa, g4); }); });
   const mCarpL = mat(0x8DB3DE, { roughness: 1 }, true);   // circulação (corredores laterais, do fundo e central): carpete azul claro
+  plano(0, (1.72 - Z_REC) / 2, 2 * XW, 1.72 + Z_REC, 0.012, mCarpL, g4);   // corredor da frente (entre o palco e a 1ª fileira) e recuos: carpete azul claro
+  FR.forEach((f, i) => { const h = PERFIL[i]; [-1, 1].forEach(s => { plano(s * BC, f + 0.17, BW, 1.0, h + 0.004 + (h > 0 ? 0 : 0.008), mCarp, g4); if (h - (PERFIL[i - 1] || 0) > 0.005) caixa(BW, 0.004, 0.05, s * BC, h + 0.006, f - 0.31, mFaixa, g4); }); });
   const mCarpC = mCarpL;   // corredor central da formatura: mesmo carpete azul claro
   plano(0, (1.72 + FR[3] - 0.33) / 2, 2 * XA, FR[3] - 0.33 - 1.72, 0.014, mCarpC, g4);
-  rampasC.forEach(([z0, h0, h1]) => { const L = Math.hypot(1.0, h1 - h0), p = plano(0, z0 + 0.5, 2 * XA, L, (h0 + h1) / 2 + 0.006, mCarpC, g4); p.rotation.x = -Math.PI / 2 - Math.atan2(h1 - h0, 1.0); });
+  rampasC.forEach(([z0, h0, h1]) => { const L = Math.hypot(1.0, h1 - h0), p = plano(0, z0 + 0.5, 2 * XA, L, Math.max(DECK + 0.004, (h0 + h1) / 2 + 0.006), mCarpC, g4); p.rotation.x = -Math.PI / 2 - Math.atan2(h1 - h0, 1.0); });
   [0.465, 0.31, 0.155].forEach((hh, k) => plano(0, 16.72 + 0.15 + 0.30 * k, 2 * XA, 0.30, hh + 0.004, mCarpC, g4));
   [-1, 1].forEach(s => { const pts = []; for (let z = 1.75; z <= 16.7; z += 0.2) pts.push(new THREE.Vector3(s * (XA - 0.06), rampaEm(z) + 0.014, z)); g4.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 90, 0.02, 6), mLed)); });
   plano(0, (16.72 + YF) / 2, 2 * XW, YF - 16.72, 0.016, mCarpL, g4);
@@ -468,8 +492,8 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   }
   cortina(-3.0, 3.0, -6.18, 1.0, PE - 0.2, 0x15161A, g6);
   [-1, 1].forEach(s => { [[-2.6, 4.05], [-4.0, 3.35]].forEach(([z, hw]) => { const c = cortina(s * (hw - 1.1), s * hw, z, 1.0, PE - 0.2, 0x15161A, g6); }); });
-  [-1, 1].forEach(s => cortina(s * 4.5, s * 3.3, -0.85, 1.0, 4.6, 0x22305A, g6));
-  cortina(-4.5, 4.5, -0.85, 4.0, 4.6, 0x22305A, g6);
+  [-1, 1].forEach(s => cortina(s * 4.5, s * 3.3, -1.35, 1.0, 4.6, 0x22305A, g6));
+  cortina(-4.5, 4.5, -1.35, 4.0, 4.6, 0x22305A, g6);
 
   // ===================== 7 — som, LED, luz, FOH
   const g7 = E[7];
@@ -541,7 +565,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   function zzX(zz, z) { for (let i = 0; i < zz.length - 1; i++) { const [x0, y0] = zz[i], [x1, y1] = zz[i + 1]; if ((z - y0) * (z - y1) <= 0 && Math.abs(y1 - y0) > 0.05) return x0 + (x1 - x0) * (z - y0) / (y1 - y0); } return zz[0][0]; }
   [-1, 1].forEach(s => {
     // principais: parede da frente, ao lado da boca de cena, viradas para a plateia
-    colunaVoz(s * 5.0, 3.3, -0.85, 1.4, -s * 15, 6, 0.14);
+    colunaVoz(s * 5.0, 3.3, -1.33, 1.4, -s * 15, 6, 0.14);
     // delay: nas paredes laterais, no meio do auditório (acima da marquise), viradas para o fundo da plateia
     const xw = zzX(s < 0 ? ZZ_E : ZZ_D, 8.5) - s * 0.1;
     colunaVoz(xw, 3.9, 8.5, 0.9, s < 0 ? 90 - 55 : -90 + 55, 10, 0.11);
@@ -567,7 +591,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   }
   const COR_PRINC = 0xF2A541, COR_DELAY = 0x3FC1E8, COR_SUB = 0xB07CFF;
   [-1, 1].forEach(s => {
-    feixe([s * 5.0, 3.3, -0.75], [s * 3.0, 1.35, 9.0], COR_PRINC, 100, 34);          // colunas principais: da fileira 1 até o meio
+    feixe([s * 5.0, 3.3, -1.23], [s * 3.0, 1.35, 9.0], COR_PRINC, 100, 34);          // colunas principais: da fileira 1 até o meio
     const xw = zzX(s < 0 ? ZZ_E : ZZ_D, 8.5) - s * 0.2;
     feixe([xw, 3.9, 8.5], [s * 3.6, 1.75, 16.2], COR_DELAY, 90, 30);                  // delay: do meio até a última fileira
   });
@@ -605,6 +629,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     difusor: [[1.6, 2.1, 12.5], [0, 2.1, 18.6]],
     fundo: [[-3.2, 0.62 + 1.12 + 0.2, 16.3], [0, 2.4, -2]],
     portas: [[0.5, 2.6, 13.2], [-8.0, 0.6, 18.0]],
+    frente: [[-6.8, 2.0, 5.2], [6.0, 1.2, -0.9]],
     formatura: [[0.0, 2.1, 18.4], [0, 0.6, 3.5]],
     luz: [[-1.5, 2.6, 0.2], [-7.4, 0.2, 14.5]],
   };
@@ -644,6 +669,8 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     { l: 4, p: [0, 0.45, 9.0], t: 'Corredor central da formatura', d: 'Corredor de 1,50 m no meio da plateia, em rampa suave, com passadeira e LED nas bordas. Os formandos entram pela porta do fundo, sobem a escada central e descem por ele até os lugares, chamados um por um.' },
     { l: 4, p: [0, 0.55, 17.2], t: 'Escada central', d: 'Quatro degraus ligam o corredor do fundo ao topo do corredor central. É o caminho de entrada dos formandos.' },
     { l: 4, p: [-XE, 0.55, 17.2], t: 'Escada para as portas do fundo', d: 'Duas escadas de 4 degraus (15,5 cm) descem do topo ao corredor do fundo, junto às duas portas existentes. O corredor continua no nível atual e a rota de fuga fica igual.' },
+    { l: 0, p: [-9.0, 1.3, -0.55], t: 'Portas da frente', d: 'Duas portas duplas de saída (2 folhas de 0,80 m = 1,60 m), uma em cada parede lateral, junto ao palco, no nível da plateia. Mantidas, com barra antipânico e placa SAÍDA.' },
+    { l: 0, p: [5.25, 0.95, -0.72], t: 'Escadas de granito do palco', d: 'Duas escadas existentes, uma de cada lado do palco: 5 degraus de 30 cm, espelho de ≈ 16,7 cm, largura 1,45 m. Mantidas.' },
     { l: 0, p: [-9.0, 1.2, 17.8], t: 'Portas do fundo mantidas', d: 'As duas portas nos cantos do fundo continuam no nível atual (+0,20), acessadas pelo corredor do fundo de 1,98 m.' },
     { l: 5, p: [-3.5, 0.95, 9.5], t: 'Poltrona com assento rebatível', d: 'Poltronas estofadas, assento que levanta sozinho e libera a passagem. A escola escolhe a cor e o tecido.' },
     { l: 5, p: [-5.9, 0.35, 11.35], t: 'Espaço para cadeira de rodas', d: 'São 6 espaços com lugar para acompanhante, na frente, no meio e no fundo, com boa visão do palco.' },
@@ -652,8 +679,8 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     { l: 6, p: [-8.6, 2.0, 10.0], t: 'Faixa azul e marquise', d: 'A faixa azul-marinho existente e a marquise branca com luminárias ficam como estão, sobre o corredor lateral.' },
     { l: 7, p: [-7.6, 4.3, 6.0], t: 'Ribaltas RGBW', d: 'Seis barras de LED RGBW de cada lado, na extremidade de baixo da parede das janelas, lavando parede e teto com a cor da cena.' },
     { l: 6, p: [0, 3.2, -6.0], t: 'Cortinas do palco', d: 'Cortina de fundo, pernas e boca de cena em veludo, acompanhando o leque do palco.' },
-    { l: 7, p: [-5.0, 3.3, -0.85], t: 'Colunas de voz principais', d: 'Duas colunas de voz presas na parede, ao lado da boca de cena, viradas para a plateia.' },
-    { l: 7, p: [-7.5, 3.9, 8.5], t: 'Colunas de delay', d: 'Duas colunas menores nas paredes laterais, no meio do auditório, viradas para o fundo. O processador atrasa o sinal (≈ 25 ms) para o som delas chegar junto com o das colunas da frente.' },
+    { l: 7, p: [-5.0, 3.3, -1.33], t: 'Colunas de voz principais', d: 'Duas colunas de voz presas na parede, ao lado da boca de cena, viradas para a plateia.' },
+    { l: 7, p: [-7.5, 3.9, 8.5], t: 'Colunas de delay', d: 'Duas colunas menores nas paredes laterais, no meio do auditório, viradas para o fundo. O processador atrasa o sinal (≈ 30 ms) para o som delas chegar junto com o das colunas da frente.' },
     { l: 7, p: [0.3, 0.85, 0.42], t: 'Subwoofer 18"', d: 'Dois subwoofers lado a lado no chão da plateia, no centro, à frente do palco: graves para música e formaturas, desligados na palestra.' },
     { l: 7, p: [0, 4.75, -5.95], t: 'Painel de LED 4,00 × 3,00 m', d: 'Na parede do fundo do palco, com duas talhas elétricas que sobem e descem o painel. Libera o palco para apresentações e teatro e facilita a manutenção.' },
     { l: 7, p: [0, 5.0, -3.0], t: 'Varas de luz dentro do palco', d: 'Refletores LED em varas atrás da boca de cena, com cenas prontas: palestra, cerimônia, apresentação e vídeo.' },
@@ -713,7 +740,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   document.getElementById('btExplorar').addEventListener('click', () => document.body.classList.remove('intro'));
   const btSom = document.getElementById('btSom');
   const legSom = document.createElement('div'); legSom.id = 'legSom'; legSom.hidden = true;
-  legSom.innerHTML = '<b>Caminho do som</b><span><i style="background:#F2A541"></i>Colunas de voz principais: da 1ª fileira até o meio</span><span><i style="background:#3FC1E8"></i>Colunas de delay (≈ 25 ms): do meio até o fundo</span><span><i style="background:#B07CFF"></i>Subwoofers 18": graves para toda a plateia</span>';
+  legSom.innerHTML = '<b>Caminho do som</b><span><i style="background:#F2A541"></i>Colunas de voz principais: da 1ª fileira até o meio</span><span><i style="background:#3FC1E8"></i>Colunas de delay (≈ 30 ms): do meio até o fundo</span><span><i style="background:#B07CFF"></i>Subwoofers 18": graves para toda a plateia</span>';
   document.body.appendChild(legSom);
   btSom.addEventListener('click', () => {
     somOn = !somOn; btSom.classList.toggle('ativo', somOn); btSom.setAttribute('aria-pressed', somOn); legSom.hidden = !somOn;

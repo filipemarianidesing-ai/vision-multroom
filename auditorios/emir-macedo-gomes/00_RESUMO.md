@@ -26,11 +26,15 @@ Apresentação online: https://claude.ai/artifact/9HhEhzUAs88HXJcxnyjDr8 (privad
 - **Visibilidade:** com piso plano, C < 0,06 m da 4ª fileira em diante. O perfil B eleva até +0,82 no fundo, com rampas ≤ 8 %.
 - **P.C.R.:** são exigidos 6 espaços e há 2 no desenho; mais 6 assentos reservados.
 - **Reverberação estimada:** 1,4–2,2 s hoje e meta de 0,8–1,1 s. Essencial ≈ 0,9–1,2 s; completo ≈ 0,6–0,9 s.
-- **Som:** Line Bonsai suspenso, 2 colunas de 8 caixas (inclinações 10°–32°), e 2 subwoofers de 18" no chão.
+- **Som:** 2 colunas de voz presas na parede ao lado da boca de cena, 2 colunas de delay (≈ 30 ms) nas paredes laterais no meio do auditório e 2 subwoofers de 18" lado a lado no chão, no centro, à frente do palco.
+- **Acústica:** forro de madeira cinza claro fechando as janelas altas, com placas difusoras diamante cinza escuro (120 × 60 cm) do topo da faixa azul (≈ 3,0 m) até o forro, nas paredes superiores e no fundo: ≈ 284 m². Sem nuvens.
+- **Luz:** 3 varas só dentro do palco, atrás da boca de cena, e 12 ribaltas RGBW (6 por lado) sobre a marquise, lavando o teto.
+- **Circulação:** todos os corredores (laterais, central, fundo e frente) em carpete azul claro, com fita LED nas duas bordas das rampas; corrimão duplo só junto à parede.
+- **Portas:** 4 portas duplas de 1,60 m mantidas, 2 na frente (junto ao palco) e 2 no fundo; escadas de granito nos dois lados do palco.
 - **Portas do fundo:** corredor do fundo mantido em +0,20 ligando as 2 portas; 2 escadas laterais de 4 degraus descem da fileira 15.
 - **Capacidade (layout atual):** 257 poltronas + 8 espaços para cadeira de rodas = 265 lugares (15 fileiras × 18 posições, menos 3 da operação e 10 posições ocupadas pelos espaços P.C.R.). Opção: as 2 vagas P.C.R. da 1ª fileira voltam a ser 4 poltronas → 261 poltronas + 6 P.C.R. = 267 lugares. Lotação final depende do PSCIP.
 - **Corredor central (formatura):** 1,50 m em rampa com passadeira e LED, escada central de 4 degraus a partir do corredor do fundo; 2 blocos de 9 poltronas por fileira, laterais de 2,29 m.
-- **LED:** 5,00 × 2,81 m, P2,6–2,9; projeção laser ≈ 9.000 lm como alternativa.
+- **LED:** 4,00 × 3,00 m, P2,9, motorizado no fundo do palco; projeção laser ≈ 9.000 lm como alternativa.
 
 ## Decisões em aberto
 1. Essencial ou completo, ou essencial agora e completo por etapas.

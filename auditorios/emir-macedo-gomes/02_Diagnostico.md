@@ -26,7 +26,7 @@ Legenda das fontes: **[P]** = planta-base (`base/Planta_Auditorio_Emir_de_Macedo
 | Escada de acesso ao palco | 6 degraus, piso 30 cm, largura 145 cm (lado direito da planta) | numeração 01–06, cotas "30" e "145" | [P] |
 | Plataforma elevatória | indicada ao lado esquerdo do palco | rótulo "PLATAFORMA ELEVATÓRIA" | [P] |
 | Apoio | 2 salas de 6,81 m², 2 sanitários de 3,12 m², 2 depósitos de 2,58 m² | rótulos | [P] |
-| Saídas | 2 portas no fundo (cantos) + 1 porta na frente à esquerda, junto ao palco | símbolos de porta PV2 | [P] |
+| Saídas | 4 portas duplas de 1,60 m (2 folhas de 0,80 m): 2 no fundo (cantos, y 17,0–18,6 m) e 2 na frente, nas paredes laterais junto ao palco (y −1,35 a +0,25 m). A planta mostra a da frente só à esquerda; a da direita foi confirmada na vistoria | símbolos de porta PV2 + vistoria | [P]+[V] |
 | Incêndio | extintores (água 2A, pó BC 20BC), hidrante HP-13 2×15 m, iluminação de emergência, rotas de fuga sinalizadas | simbologia vermelha | [P] |
 | Paredes superiores da plateia | **dente de serra** recuado da parede inferior: vértice externo a 1,00 m e vértice interno a 1,85 m da face interna; dentes com passo ≈ 2,08 m (face longa ≈ 1,75 m voltada ao palco, face curta ≈ 0,97 m voltada ao fundo); 2 trechos retos de 1,34 m na linha interna junto aos símbolos ⊗ (a 3,9 m e 11,4 m da borda do palco); vai do fundo (0,5 m da parede) até o alinhamento das salas de apoio. Desenvolvimento ≈ 24,9 m por lado (contra 19,0 m de parede reta) | linhas tracejadas "PROJEÇÃO PAREDE SUP.", vértices extraídos do vetor (x = 53,9 / 73,2 pt à esquerda; 430,4 / 411,0 pt à direita) | [P]; altura de início e fechamento [V] |
 | Contorno superior do palco | **leque (trapézio)**: 8,93 m de largura a 1,65 m da borda, fechando para 6,12 m a 4,57 m da borda e seguindo paralelo até 6,22 m (fundo com 6,06 m) | linha serrilhada fina ao redor do palco | [P]; se são paredes, painéis ou cortinas [V] |
@@ -49,8 +49,8 @@ O auditório **não é uma caixa retangular**. Acima da parede de baixo, as late
 |---|---|
 | Arquibancada | As rampas laterais ficam sob a faixa da parede superior. Se ali houver forro ou viga rebaixada, a elevação de até 0,62 m reduz a altura livre. **Primeira medida da vistoria.** |
 | Acústica | Faces longas da metade frontal **ficam refletoras** (não tratar). Faces curtas, voltadas ao fundo, e todas as faces da metade posterior recebem absorção (evita eco de retorno ao palco). A parede inferior recebe painéis de 1,2 m até o forro da faixa. O desenvolvimento das paredes superiores é ≈ 30 % maior que o de paredes retas, o que entra na área de tratamento. |
-| Som | As colunas são miradas para usar as faces longas como reforço e evitar as faces curtas. Os reforços com delay (se necessários) vão na face reta da parede superior junto ao ⊗, a ≈ 11 m da borda: ponto alto, sem a sombra da faixa rebaixada. |
-| Luz | As varas do palco cabem dentro do leque: PALCO-1 com 8,2 m e PALCO-2 com 6,4 m. As torres ficam junto às faces do leque. As varas e as nuvens da plateia ficam dentro da linha interna do dente de serra (±7,45 m). |
+| Som | Colunas de voz presas na parede da frente, ao lado da boca de cena (x = ±5,0 m, centro ≈ 3,3 m). Colunas de delay nas paredes laterais, no meio do auditório (y ≈ 8,5 m, centro ≈ 3,9 m), viradas para o fundo, com atraso ≈ 30 ms. Subwoofers juntos no centro, à frente do palco. |
+| Luz | 3 varas só dentro do palco, atrás da boca de cena, dentro do leque: PALCO-1 8,0 m, PALCO-2 7,4 m, PALCO-3 6,6 m. Nenhuma vara na plateia. 12 ribaltas RGBW sobre a marquise lavam o teto. |
 | Imagem | Na posição do LED (3,0 m da borda) o leque tem ≈ 8,0 m. O painel de 5,0 m deixa ≈ 1,5 m livre de cada lado. |
 | Cortinas | A cortina de fundo fica com ≈ 6 m e as pernas acompanham o leque. Se o serrilhado da base for cortina existente, avaliar o reaproveitamento. |
 | Volume/TR | A faixa sob a parede superior (≈ 27 m² por lado) provavelmente tem pé-direito menor, o que reduz o volume. Os cálculos de TR seguem em três hipóteses até a medição. |
@@ -124,7 +124,25 @@ A planta arquitetônica disponível (recorte da prancha 02/08 do PSCIP) tem só 
 | Ar-condicionado | piso-teto nas paredes superiores, logo acima da marquise; splits sob a marquise | manter |
 | Pilares | pilares redondos brancos na borda da marquise | conferem com a planta |
 | Palco | ≈ 1,0 m, frente em granito, escadas de granito nas duas laterais, cortinas azuis com galão dourado, tela de projeção | — |
-| Portas | duas portas de saída no fundo (madeira, visor) e uma junto ao palco, à direita | manter |
+| Portas | duas portas duplas de saída no fundo e duas na frente, junto ao palco (madeira, visor, placa SAÍDA) | manter |
 | Piso | plano, carpete azul sobre o piso; cadeiras soltas | — |
 
 Consequências para o projeto: as janelas a fechar com o forro de madeira são as **altas**; os difusores vão da faixa azul (≈ 3,0–3,2 m) até o forro; o ar-condicionado existente garante a ventilação com as janelas fechadas (conferir capacidade e retorno de ar); as nuvens acústicas foram retiradas porque conflitam com os painéis de LED do forro.
+
+
+## Revisão de compatibilização (03/12/2026)
+
+Conferência do modelo 3D, das pranchas e da planilha contra a planta vetorial (prancha 02/08 do PSCIP) e as fotos da vistoria:
+
+| Ponto | Antes | Corrigido |
+|---|---|---|
+| Recuo ao lado do palco | 0,97 m (linha de cota lida como parede) | **1,45 m**: a parede das salas de apoio fica em y = −1,45 a −1,55 m; a faixa de 4,80 m de cada lado do palco é plateia |
+| Portas da frente | faltavam no modelo | 2 portas duplas de 1,60 m, uma em cada parede lateral, de y = −1,35 a +0,25 m |
+| Portas do fundo | 1,40 m simples | duplas de 1,60 m (2 × 0,80 m), de y = 17,0 a 18,6 m |
+| Escadas do palco | faltavam | 5 degraus de 30 cm, largura 1,45 m, entre |x| = 4,50 e 6,00 m, nos dois lados (granito, fotos) |
+| Plataforma elevatória | — | indicada na planta à esquerda do palco, não vista na vistoria: confirmar. Sem ela não há acesso de cadeirante ao palco (item ARQ-09) |
+| Boca de cena | cortina a 0,85 m da borda | cortina a 1,35 m (proscênio de 1,45 m) |
+| Colunas de voz principais | parede a 0,85 m | parede da frente em y = −1,45 m |
+| Extintores | faltavam | 4 posições da planta (PÓ BC na frente, ÁGUA 2A e PÓ BC no fundo) |
+| Corredor da frente | carpete cinza | carpete azul claro, como os outros corredores |
+| Pranchas e planilha | Line Bonsai, varas na plateia, nuvens, janelas livres, 215 m² | colunas de voz + delay, varas só no palco, ribaltas, forro de madeira + placas (≈ 284 m²) |
