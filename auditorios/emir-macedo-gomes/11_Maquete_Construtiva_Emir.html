@@ -67,6 +67,10 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   #legEtapa { font-size: 12px; }
   h1 { font-size: 15px; }
 }
+#legSom { position: fixed; right: max(12px, env(safe-area-inset-right, 0px)); top: calc(12px + env(safe-area-inset-top, 0px)); z-index: 6; display: grid; gap: 6px; max-width: 280px; padding: 12px 14px; border-radius: 10px; background: var(--panel); border: 1px solid var(--line); color: var(--fg); font-size: 13px; line-height: 1.35; }
+#legSom span { display: flex; gap: 8px; align-items: flex-start; }
+#legSom i { flex: none; width: 12px; height: 12px; border-radius: 3px; margin-top: 3px; }
+@media (max-width: 700px) { #legSom { top: calc(228px + env(safe-area-inset-top, 0px)); right: max(12px, env(safe-area-inset-right, 0px)); max-width: 240px; font-size: 12px; padding: 8px 10px; gap: 4px; } }
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;500;600&display=swap">
 
@@ -120,6 +124,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     <button id="btSeparar" aria-pressed="false">Separar camadas</button>
     <button id="btMedidas" aria-pressed="false">Medidas</button>
     <button id="btLuz" aria-pressed="false">Luz: degraus</button>
+    <button id="btSom" aria-pressed="false">Caminho do som</button>
   </div>
 </div>
 
@@ -156,8 +161,8 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
       s: '<ul><li>Poltrona estofada, encosto alto, assento rebatível por mola/contrapeso</li><li>Braço compartilhado, prancheta escamoteável opcional</li><li>Fixação no patamar com chumbador</li><li>6 espaços P.C.R. + 6 assentos reservados (Dec. 5.296/2004)</li></ul>' },
     { n: 'Acústica', t: '<strong>Etapa 6:</strong> forro de madeira cinza claro fechando as janelas altas, com difusores retangulares cinza escuro (facetas em diamante) do topo da faixa azul até o forro, nas paredes laterais e no fundo. Cortinas azuis no palco.',
       s: '<ul><li>Placas difusoras retangulares ≈ 120 × 60 cm, facetas em diamante, espuma acústica revestida de tecido, cinza escuro, com classe de reação ao fogo exigida pelo CBMES</li><li>Forro de madeira revestido, cinza claro, fecha as janelas altas e recebe as placas</li><li>Paredes do dente de serra e parede do fundo, do topo da faixa azul (≈ 3,0 m) até o forro — ≈ 284 m²</li><li>Faixa azul-marinho existente mantida embaixo</li></ul>' },
-    { n: 'Som, LED e luz', t: '<strong>Etapa 7:</strong> 2 colunas de voz na parede junto à boca de cena e 2 colunas no meio do auditório, 2 subwoofers 18" no chão, painel LED 4,00 × 3,00 m motorizado, varas de luz dentro do palco e 12 ribaltas RGBW lavando o teto.',
-      s: '<ul><li>Colunas de voz principais presas na parede, ao lado da boca de cena</li><li>Colunas do meio nas paredes laterais, com atraso ajustado no processador</li><li>2 subwoofers 18" lado a lado no chão da plateia, no centro, à frente do palco; desligáveis na palestra</li><li>Painel LED 4,00 × 3,00 m (P2,9) com 2 talhas elétricas</li><li>Varas de luz LED com DMX dentro do palco, atrás da boca de cena</li><li>12 ribaltas RGBW (6 por lado) na extremidade de baixo da parede das janelas, viradas para o teto</li></ul>' },
+    { n: 'Som, LED e luz', t: '<strong>Etapa 7:</strong> 2 colunas de voz na parede junto à boca de cena e 2 colunas de delay no meio do auditório, 2 subwoofers 18" no chão, painel LED 4,00 × 3,00 m motorizado, varas de luz dentro do palco e 12 ribaltas RGBW lavando o teto.',
+      s: '<ul><li>Colunas de voz principais presas na parede, ao lado da boca de cena</li><li>2 colunas de delay nas paredes laterais, no meio do auditório, com atraso ajustado no processador (chegam junto com o som da frente)</li><li>2 subwoofers 18" lado a lado no chão da plateia, no centro, à frente do palco; desligáveis na palestra</li><li>Painel LED 4,00 × 3,00 m (P2,9) com 2 talhas elétricas</li><li>Varas de luz LED com DMX dentro do palco, atrás da boca de cena</li><li>12 ribaltas RGBW (6 por lado) na extremidade de baixo da parede das janelas, viradas para o teto</li></ul>' },
   ];
   let etapa = ETAPAS.length - 1;
 
@@ -537,13 +542,37 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   [-1, 1].forEach(s => {
     // principais: parede da frente, ao lado da boca de cena, viradas para a plateia
     colunaVoz(s * 5.0, 3.3, -0.85, 1.4, -s * 15, 6, 0.14);
-    // meio do auditório: nas paredes laterais (acima da marquise), viradas para o fundo da plateia
+    // delay: nas paredes laterais, no meio do auditório (acima da marquise), viradas para o fundo da plateia
     const xw = zzX(s < 0 ? ZZ_E : ZZ_D, 8.5) - s * 0.1;
     colunaVoz(xw, 3.9, 8.5, 0.9, s < 0 ? 90 - 55 : -90 + 55, 10, 0.11);
     const sub = caixa(0.56, 0.70, 0.75, s * 0.30, 0.36, 0.42, mat(0x151719, { roughness: 0.7 }), g7);
     const cone = new THREE.Mesh(new THREE.CircleGeometry(0.22, 32), mat(0x2b2f36)); cone.position.set(0, 0.02, 0.376); sub.add(cone);
   });
 
+  // caminho do som: cobertura de cada fonte (feixe largo na horizontal e estreito na vertical, como coluna de voz) e frentes de onda andando
+  const somG = new THREE.Group(); somG.visible = false; scene.add(somG); const ONDAS = [];
+  function feixe(p0, p1, cor, abH, abV, nOndas = 4) {
+    const g = new THREE.Group(); g.position.set(...p0); g.lookAt(new THREE.Vector3(...p1)); somG.add(g);
+    const L = new THREE.Vector3(...p0).distanceTo(new THREE.Vector3(...p1));
+    const rH = L * Math.tan(THREE.MathUtils.degToRad(abH / 2)), rV = L * Math.tan(THREE.MathUtils.degToRad(abV / 2));
+    const geo = new THREE.ConeGeometry(1, 1, 48, 1, true); geo.translate(0, -0.5, 0); geo.rotateX(-Math.PI / 2);
+    const cone = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: cor, transparent: true, opacity: 0.16, side: THREE.DoubleSide, depthWrite: false }));
+    cone.scale.set(rH, rV, L); g.add(cone);
+    const eixo = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, L, 6), new THREE.MeshBasicMaterial({ color: cor })); eixo.rotation.x = Math.PI / 2; eixo.position.z = L / 2; g.add(eixo);
+    const ponta = new THREE.Mesh(new THREE.ConeGeometry(0.07, 0.2, 12), new THREE.MeshBasicMaterial({ color: cor })); ponta.rotation.x = Math.PI / 2; ponta.position.z = L; g.add(ponta);
+    for (let i = 0; i < nOndas; i++) {
+      const anel = new THREE.Mesh(new THREE.TorusGeometry(1, 0.025, 6, 64), new THREE.MeshBasicMaterial({ color: cor, transparent: true, opacity: 0.9, depthWrite: false }));
+      g.add(anel); ONDAS.push({ anel, rH, rV, L, f: i / nOndas });
+    }
+  }
+  const COR_PRINC = 0xF2A541, COR_DELAY = 0x3FC1E8, COR_SUB = 0xB07CFF;
+  [-1, 1].forEach(s => {
+    feixe([s * 5.0, 3.3, -0.75], [s * 3.0, 1.35, 9.0], COR_PRINC, 100, 34);          // colunas principais: da fileira 1 até o meio
+    const xw = zzX(s < 0 ? ZZ_E : ZZ_D, 8.5) - s * 0.2;
+    feixe([xw, 3.9, 8.5], [s * 3.6, 1.75, 16.2], COR_DELAY, 90, 30);                  // delay: do meio até a última fileira
+  });
+  feixe([0, 0.45, 0.85], [0, 1.0, 6.5], COR_SUB, 150, 50, 3);                         // subwoofers: graves, pouco direcionais
+  let somOn = false;
   // ===================== interação
   const trilho = document.getElementById('trilho');
   trilho.innerHTML = ETAPAS.map((e, i) => `<button data-e="${i}"><b>${i}</b>${e.n}</button>`).join('');
@@ -570,6 +599,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   btPlay.addEventListener('click', () => { if (tour) return pararTour(); btPlay.textContent = '❚❚ Pausar'; passoTour(0); });
   const VISTAS = {
     geral: [[-13.5, 10.5, 23], [0, 1.0, 6.5]],
+    som: [[-9.5, 13.5, 21.5], [0, 0.8, 7.0]],
     estrutura: [[-7.6, 2.6, 2.6], [-1.5, 0.2, 12.5]],
     poltronas: [[-3.0, 1.75, 6.0], [-4.6, 0.75, 9.6]],
     difusor: [[1.6, 2.1, 12.5], [0, 2.1, 18.6]],
@@ -580,7 +610,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   };
   function vista(v) {
     const [p, t] = VISTAS[v], asp = el.clientWidth / el.clientHeight, f = asp < 1 ? Math.min(2.0, 1.2 / asp) : 1;
-    const pos = (v === 'geral') ? p.map((c, i) => t[i] + (c - t[i]) * f) : p;
+    const pos = (v === 'geral' || v === 'som') ? p.map((c, i) => t[i] + (c - t[i]) * f) : p;
     vooP = null; camera.position.set(...pos); controls.target.set(...t); controls.update();
     document.querySelectorAll('#vistas button').forEach(b => b.classList.toggle('ativo', b.dataset.v === v));
   }
@@ -623,7 +653,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     { l: 7, p: [-7.6, 4.3, 6.0], t: 'Ribaltas RGBW', d: 'Seis barras de LED RGBW de cada lado, na extremidade de baixo da parede das janelas, lavando parede e teto com a cor da cena.' },
     { l: 6, p: [0, 3.2, -6.0], t: 'Cortinas do palco', d: 'Cortina de fundo, pernas e boca de cena em veludo, acompanhando o leque do palco.' },
     { l: 7, p: [-5.0, 3.3, -0.85], t: 'Colunas de voz principais', d: 'Duas colunas de voz presas na parede, ao lado da boca de cena, viradas para a plateia.' },
-    { l: 7, p: [-7.5, 3.9, 8.5], t: 'Colunas de voz do meio', d: 'Duas colunas menores nas paredes laterais, no meio do auditório, reforçando a voz no fundo (com atraso ajustado no processador).' },
+    { l: 7, p: [-7.5, 3.9, 8.5], t: 'Colunas de delay', d: 'Duas colunas menores nas paredes laterais, no meio do auditório, viradas para o fundo. O processador atrasa o sinal (≈ 25 ms) para o som delas chegar junto com o das colunas da frente.' },
     { l: 7, p: [0.3, 0.85, 0.42], t: 'Subwoofer 18"', d: 'Dois subwoofers lado a lado no chão da plateia, no centro, à frente do palco: graves para música e formaturas, desligados na palestra.' },
     { l: 7, p: [0, 4.75, -5.95], t: 'Painel de LED 4,00 × 3,00 m', d: 'Na parede do fundo do palco, com duas talhas elétricas que sobem e descem o painel. Libera o palco para apresentações e teatro e facilita a manutenção.' },
     { l: 7, p: [0, 5.0, -3.0], t: 'Varas de luz dentro do palco', d: 'Refletores LED em varas atrás da boca de cena, com cenas prontas: palestra, cerimônia, apresentação e vídeo.' },
@@ -681,13 +711,24 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   }
   document.getElementById('btVerApr').addEventListener('click', () => { document.body.classList.remove('intro'); btPlay.textContent = '❚❚ Pausar'; passoTour(0); });
   document.getElementById('btExplorar').addEventListener('click', () => document.body.classList.remove('intro'));
-  window.__maquete = { mostrar, vista, rebater: v => { alvoReb = v; rebatido = v; posAssentos(v); }, cortar: () => btCorte.click(), separar: () => btSep.click(), medidas: () => btMed.click(), luz: () => btLuz.click(), card: abrirCard, semIntro: () => document.body.classList.remove('intro') };
+  const btSom = document.getElementById('btSom');
+  const legSom = document.createElement('div'); legSom.id = 'legSom'; legSom.hidden = true;
+  legSom.innerHTML = '<b>Caminho do som</b><span><i style="background:#F2A541"></i>Colunas de voz principais: da 1ª fileira até o meio</span><span><i style="background:#3FC1E8"></i>Colunas de delay (≈ 25 ms): do meio até o fundo</span><span><i style="background:#B07CFF"></i>Subwoofers 18": graves para toda a plateia</span>';
+  document.body.appendChild(legSom);
+  btSom.addEventListener('click', () => {
+    somOn = !somOn; btSom.classList.toggle('ativo', somOn); btSom.setAttribute('aria-pressed', somOn); legSom.hidden = !somOn;
+    if (somOn && etapa < 7) mostrar(7);
+    if (somOn) vista('som');
+  });
+  window.__maquete = { mostrar, som: () => btSom.click(), vista, rebater: v => { alvoReb = v; rebatido = v; posAssentos(v); }, cortar: () => btCorte.click(), separar: () => btSep.click(), medidas: () => btMed.click(), luz: () => btLuz.click(), card: abrirCard, semIntro: () => document.body.classList.remove('intro') };
   (function loop() {
     if (Math.abs(rebatido - alvoReb) > 0.001) { rebatido += (alvoReb - rebatido) * 0.12; posAssentos(rebatido); }
     if (Math.abs(separar - alvoSep) > 0.001) { separar += (alvoSep - separar) * 0.08; SEP.forEach(([g, dy]) => { E[g].position.y = dy * separar; }); }
     if (vooP) { camera.position.lerp(vooP, 0.06); controls.target.lerp(vooT, 0.06); if (camera.position.distanceTo(vooP) < 0.02) vooP = null; }
     HS.forEach(h => { if (h.l !== etapa || document.body.classList.contains('limpo')) { h.el.hidden = true; return; } const dy = h.l >= 2 && h.l <= 5 ? (SEP.find(q => q[0] === h.l) || [0, 0])[1] * separar : 0; projetar(h.p, h.el, dy); });
     MED.forEach(m => { if (!medidas) { m.el.hidden = true; return; } projetar(m.p, m.el); });
+    somG.visible = somOn && etapa >= 7;
+    if (somG.visible) { const tt = performance.now() / 2600; ONDAS.forEach(o => { const f = (tt + o.f) % 1, d = 0.06 + f * 0.94; o.anel.position.z = d * o.L; o.anel.scale.set(o.rH * d, o.rV * d, 1); o.anel.material.opacity = 0.85 * (1 - f); }); }
     forro.visible = camera.position.y < PE - 0.05;   // vista de fora, por cima: tira o forro para mostrar o interior
     controls.update(); renderer.render(scene, camera); requestAnimationFrame(loop);
   })();
