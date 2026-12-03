@@ -157,7 +157,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     { n: 'Acústica', t: '<strong>Etapa 6:</strong> forro de madeira cinza claro fechando as janelas altas, com difusores retangulares cinza escuro (facetas em diamante) do topo da faixa azul até o forro, nas paredes laterais e no fundo. Cortinas azuis no palco.',
       s: '<ul><li>Placas difusoras retangulares ≈ 120 × 60 cm, facetas em diamante, espuma acústica revestida de tecido, cinza escuro, com classe de reação ao fogo exigida pelo CBMES</li><li>Forro de madeira revestido, cinza claro, fecha as janelas altas e recebe as placas</li><li>Paredes do dente de serra e parede do fundo, do topo da faixa azul (≈ 3,0 m) até o forro — ≈ 284 m²</li><li>Faixa azul-marinho existente mantida embaixo</li></ul>' },
     { n: 'Som, LED e luz', t: '<strong>Etapa 7:</strong> 2 colunas de voz na parede junto à boca de cena e 2 colunas no meio do auditório, 2 subwoofers 18" no chão, painel LED 4,00 × 3,00 m motorizado, varas de luz dentro do palco e 12 ribaltas RGBW lavando o teto.',
-      s: '<ul><li>Colunas de voz principais presas na parede, ao lado da boca de cena</li><li>Colunas do meio nas paredes laterais, com atraso ajustado no processador</li><li>Subwoofers 18" junto ao palco, desligáveis na palestra</li><li>Painel LED 4,00 × 3,00 m (P2,9) com 2 talhas elétricas</li><li>Varas de luz LED com DMX dentro do palco, atrás da boca de cena</li><li>12 ribaltas RGBW (6 por lado) na extremidade de baixo da parede das janelas, viradas para o teto</li></ul>' },
+      s: '<ul><li>Colunas de voz principais presas na parede, ao lado da boca de cena</li><li>Colunas do meio nas paredes laterais, com atraso ajustado no processador</li><li>2 subwoofers 18" lado a lado no chão da plateia, no centro, à frente do palco; desligáveis na palestra</li><li>Painel LED 4,00 × 3,00 m (P2,9) com 2 talhas elétricas</li><li>Varas de luz LED com DMX dentro do palco, atrás da boca de cena</li><li>12 ribaltas RGBW (6 por lado) na extremidade de baixo da parede das janelas, viradas para o teto</li></ul>' },
   ];
   let etapa = ETAPAS.length - 1;
 
@@ -540,7 +540,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     // meio do auditório: nas paredes laterais (acima da marquise), viradas para o fundo da plateia
     const xw = zzX(s < 0 ? ZZ_E : ZZ_D, 8.5) - s * 0.1;
     colunaVoz(xw, 3.9, 8.5, 0.9, s < 0 ? 90 - 55 : -90 + 55, 10, 0.11);
-    const sub = caixa(0.56, 0.70, 0.75, s * 3.6, 0.36, 0.42, mat(0x151719, { roughness: 0.7 }), g7);
+    const sub = caixa(0.56, 0.70, 0.75, s * 0.30, 0.36, 0.42, mat(0x151719, { roughness: 0.7 }), g7);
     const cone = new THREE.Mesh(new THREE.CircleGeometry(0.22, 32), mat(0x2b2f36)); cone.position.set(0, 0.02, 0.376); sub.add(cone);
   });
 
@@ -624,7 +624,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     { l: 6, p: [0, 3.2, -6.0], t: 'Cortinas do palco', d: 'Cortina de fundo, pernas e boca de cena em veludo, acompanhando o leque do palco.' },
     { l: 7, p: [-5.0, 3.3, -0.85], t: 'Colunas de voz principais', d: 'Duas colunas de voz presas na parede, ao lado da boca de cena, viradas para a plateia.' },
     { l: 7, p: [-7.5, 3.9, 8.5], t: 'Colunas de voz do meio', d: 'Duas colunas menores nas paredes laterais, no meio do auditório, reforçando a voz no fundo (com atraso ajustado no processador).' },
-    { l: 7, p: [3.6, 0.85, 0.42], t: 'Subwoofer 18"', d: 'Dois subwoofers no chão, junto ao palco: graves para música e formaturas, desligados na palestra.' },
+    { l: 7, p: [0.3, 0.85, 0.42], t: 'Subwoofer 18"', d: 'Dois subwoofers lado a lado no chão da plateia, no centro, à frente do palco: graves para música e formaturas, desligados na palestra.' },
     { l: 7, p: [0, 4.75, -5.95], t: 'Painel de LED 4,00 × 3,00 m', d: 'Na parede do fundo do palco, com duas talhas elétricas que sobem e descem o painel. Libera o palco para apresentações e teatro e facilita a manutenção.' },
     { l: 7, p: [0, 5.0, -3.0], t: 'Varas de luz dentro do palco', d: 'Refletores LED em varas atrás da boca de cena, com cenas prontas: palestra, cerimônia, apresentação e vídeo.' },
     { l: 7, p: [1.8, 1.6, 16.25], t: 'Operação', d: 'Mesa de som, luz e vídeo na fileira 15, ao lado do corredor central, no lugar de 3 poltronas: visão e escuta da plateia, sem ocupar corredores.' },
