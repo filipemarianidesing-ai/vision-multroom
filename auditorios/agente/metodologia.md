@@ -76,3 +76,4 @@ cota_piso(n) = h(n) + P − olho           (monotônica, ≥ 0)
 - Enquanto o projeto não estiver definido, **não publicar nem republicar maquete 3D**. Gerar só **imagens estáticas** (renders) para aprovação.
 - Cada ajuste pedido (aumentar, diminuir, mudar cor, material, posição) vira uma nova rodada de imagens, até o cliente aprovar forma, medidas e cores.
 - Só depois da aprovação final montar/atualizar o 3D interativo, de uma vez, para poupar tempo.
+- Também **não criar nem republicar artefatos** (páginas, slides, maquetes publicadas) até fechar os detalhes. As imagens vão direto no chat, numeradas, e o cliente responde no chat: "Imagem 1: …".
