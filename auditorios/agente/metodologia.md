@@ -71,3 +71,8 @@ cota_piso(n) = h(n) + P − olho           (monotônica, ≥ 0)
 4. Dois cenários (essencial e completo) e etapas que cabem no calendário escolar.
 5. Ser transparente: o que é estimativa, o que depende de vistoria e o que exige o CBMES.
 6. Identificar toda imagem como **"Simulação de pré-projeto"**.
+
+## Fluxo de aprovação visual (regra do cliente)
+- Enquanto o projeto não estiver definido, **não publicar nem republicar maquete 3D**. Gerar só **imagens estáticas** (renders) para aprovação.
+- Cada ajuste pedido (aumentar, diminuir, mudar cor, material, posição) vira uma nova rodada de imagens, até o cliente aprovar forma, medidas e cores.
+- Só depois da aprovação final montar/atualizar o 3D interativo, de uma vez, para poupar tempo.
