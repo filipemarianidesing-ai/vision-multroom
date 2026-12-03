@@ -432,6 +432,11 @@ for yy in (11.4, 14.4, 17.0):
 for H, lab in ((6.5, "forro ≈ 6,5 m (estimado pelas fotos — confirmar)"), (3.2, "marquise ≈ 3,2 m: ribaltas RGBW viradas para o teto"), (3.0, "topo da faixa azul ≈ 3,0 m: início das placas diamante")):
     s = pg.new_shape(); s.draw_line(Q(-7.0, H), Q(18.7, H)); s.finish(color=(0.6, 0.6, 0.6), width=0.5, dashes="[6 3] 0"); s.commit()
     p.texto(Q(10.0 if H < 4 else -6.9, H + 0.08), lab, size=6, cor="cinza")
+# cortina da boca de cena: do piso do palco até o forro
+s = pg.new_shape(); s.draw_line(Q(-1.38, 1.0), Q(-1.38, 6.5)); s.finish(color=G.hexrgb("acu"), width=1.6, dashes="[5 2] 0"); s.commit()
+p.texto(Q(-1.2, 6.15), "cortina da boca de cena até o forro", size=6.3, cor="acu")
+s = pg.new_shape(); s.draw_line(Q(-6.08, 1.0), Q(-6.08, 6.5)); s.finish(color=G.hexrgb("acu"), width=1.6, dashes="[5 2] 0"); s.commit()
+p.texto(Q(-6.9, 6.15), "cortina de fundo até o forro (porta atrás)", size=6.3, cor="acu")
 # vara de luz dentro do palco
 s = pg.new_shape(); s.draw_circle(Q(-1.6, 5.2), 4); s.finish(color=G.hexrgb("luz"), fill=G.hexrgb("luz")); s.commit()
 s = pg.new_shape(); s.draw_line(Q(-1.6, 5.2), Q(-0.4, 2.0)); s.finish(color=G.hexrgb("luz"), width=0.6, dashes="[3 2] 0"); s.commit()

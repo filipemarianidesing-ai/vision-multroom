@@ -364,7 +364,7 @@ body.apr #hsCamada { display: none; }
       s: '<ul><li>Carpete em placas, náilon, tráfego intenso, classe de reação ao fogo exigida pelo CBMES</li><li>Faixa antiderrapante contrastante na borda de cada patamar</li><li>Corrimão duplo em aço inox (0,70 e 0,92 m) nas rampas</li><li>Guarda-corpo de vidro laminado no fundo (NBR 14718)</li></ul>' },
     { n: 'Poltronas', t: '<strong>Etapa 5:</strong> poltronas estofadas com assento rebatível, fixadas no patamar, e 6 espaços para cadeira de rodas. Use “Rebater assentos” para ver a passagem livre.',
       s: '<ul><li>Poltrona estofada, encosto alto, assento rebatível por mola/contrapeso</li><li>Braço compartilhado, prancheta escamoteável opcional</li><li>Fixação no patamar com chumbador</li><li>6 espaços P.C.R. + 6 assentos reservados (Dec. 5.296/2004)</li></ul>' },
-    { n: 'Acústica', t: '<strong>Etapa 6:</strong> forro de madeira cinza claro fechando as janelas altas, com difusores retangulares cinza escuro (facetas em diamante) do topo da faixa azul até o forro, nas paredes laterais e no fundo. Cortinas azuis no palco.',
+    { n: 'Acústica', t: '<strong>Etapa 6:</strong> forro de madeira cinza claro fechando as janelas altas, com difusores retangulares cinza escuro (facetas em diamante) do topo da faixa azul até o forro, nas paredes laterais e no fundo. Cortinas azuis no palco: a da boca de cena vai até o teto.',
       s: '<ul><li>Placas difusoras retangulares ≈ 120 × 60 cm, facetas em diamante, espuma acústica revestida de tecido, cinza escuro, com classe de reação ao fogo exigida pelo CBMES</li><li>Forro de madeira revestido, cinza claro, fecha as janelas altas e recebe as placas</li><li>Paredes do dente de serra e parede do fundo, do topo da faixa azul (≈ 3,0 m) até o forro — ≈ 284 m²</li><li>Faixa azul-marinho existente mantida embaixo</li></ul>' },
     { n: 'Som, LED e luz', t: '<strong>Etapa 7:</strong> 2 colunas de voz na parede junto à boca de cena e 2 colunas de delay no meio do auditório, 2 subwoofers 18" no chão, painel LED 4,00 × 3,00 m motorizado, varas de luz dentro do palco e 12 ribaltas RGBW lavando o teto.',
       s: '<ul><li>Colunas de voz principais presas na parede, ao lado da boca de cena</li><li>2 colunas de delay nas paredes laterais, no meio do auditório, com atraso ajustado no processador (chegam junto com o som da frente)</li><li>2 subwoofers 18" lado a lado no chão da plateia, no centro, à frente do palco; desligáveis na palestra</li><li>Painel LED 4,00 × 3,00 m (P2,9) com 2 talhas elétricas</li><li>Varas de luz LED com DMX dentro do palco, atrás da boca de cena</li><li>12 ribaltas RGBW (6 por lado) na extremidade de baixo da parede das janelas, viradas para o teto</li></ul>' },
@@ -492,7 +492,8 @@ body.apr #hsCamada { display: none; }
     for (let z = 0.5; z < YF - 0.5; z += 3.0) caixa(0.12, 0.03, 1.2, s * (XW - 0.55), H_INF - 0.02, z + 0.6, new THREE.MeshBasicMaterial({ color: 0xFFFFFF }), g0);   // luminárias lineares da marquise
   });
   [-1, 1].forEach(s => painel([s * 4.5, -Z_REC], [s * XW, -Z_REC], 3.0, PE, mPar, g0, 0.15));
-  painel([-4.5, -Z_REC], [4.5, -Z_REC], 4.6, PE, mPar, g0, 0.15);
+  // boca de cena aberta até o forro (a cortina da boca vai até o teto, como na foto da vistoria); o forro continua sobre o palco
+  caixa(12.6, 0.06, 5.6, 0, PE + 0.03, -Z_REC - 2.8, mForro, forro);
   for (let i = 0; i < PALCO_SUP.length - 1; i++) painel(PALCO_SUP[i], PALCO_SUP[i + 1], 1.0, PE, mParS, g0, 0.1);
 
   // ===================== 1 — estrutura metálica
@@ -702,10 +703,12 @@ body.apr #hsCamada { display: none; }
     const m = new THREE.Mesh(geo, mat(cor, { side: THREE.DoubleSide, roughness: 1 }));
     m.position.set((x0 + x1) / 2, (y0 + y1) / 2, z); m.castShadow = true; g.add(m); return m;
   }
-  cortina(-3.0, 3.0, -6.18, 1.0, PE - 0.2, 0x15161A, g6);
-  [-1, 1].forEach(s => { [[-2.6, 4.05], [-4.0, 3.35]].forEach(([z, hw]) => { const c = cortina(s * (hw - 1.1), s * hw, z, 1.0, PE - 0.2, 0x15161A, g6); }); });
-  [-1, 1].forEach(s => cortina(s * 4.5, s * 3.3, -1.35, 1.0, 4.6, 0x22305A, g6));
-  cortina(-4.5, 4.5, -1.35, 4.0, 4.6, 0x22305A, g6);
+  cortina(-3.0, 3.0, -6.18, 1.0, PE - 0.02, 0x15161A, g6);   // cortina de fundo até o forro (a porta do fundo do palco fica atrás dela; o LED sobe nas talhas)
+  [-1, 1].forEach(s => { [[-2.6, 4.05], [-4.0, 3.35]].forEach(([z, hw]) => { const c = cortina(s * (hw - 1.1), s * hw, z, 1.0, PE - 0.02, 0x15161A, g6); }); });
+  // boca de cena: pernas e bambinela do piso do palco até o forro (≈ 6,5 m), veludo azul com galão dourado
+  [-1, 1].forEach(s => cortina(s * 4.5, s * 3.3, -1.35, 1.0, PE - 0.02, 0x22305A, g6));
+  cortina(-4.5, 4.5, -1.42, PE - 0.75, PE - 0.02, 0x22305A, g6);
+  caixa(9.0, 0.07, 0.03, 0, PE - 0.75, -1.50, mat(0xC9962E, { metalness: 0.5, roughness: 0.45 }), g6);   // galão dourado da bambinela
 
   // ===================== 7 — som, LED, luz, FOH
   const g7 = E[7];
@@ -909,7 +912,7 @@ body.apr #hsCamada { display: none; }
     { l: 6, p: [-7.9, 4.6, 4.6], t: 'Janelas fechadas e difusores', d: 'O forro de madeira cinza claro fecha as janelas altas do dente de serra e recebe as placas difusoras cinza escuro.' },
     { l: 6, p: [-8.6, 2.0, 10.0], t: 'Faixa azul e marquise', d: 'A faixa azul-marinho existente e a marquise branca com luminárias ficam como estão, sobre o corredor lateral.' },
     { l: 7, p: [-7.6, 4.3, 6.0], t: 'Ribaltas RGBW', d: 'Seis barras de LED RGBW de cada lado, na extremidade de baixo da parede das janelas, lavando parede e teto com a cor da cena.' },
-    { l: 6, p: [0, 3.2, -6.0], t: 'Cortinas do palco', d: 'Cortina de fundo, pernas e boca de cena em veludo, acompanhando o leque do palco.' },
+    { l: 6, p: [0, 3.2, -6.0], t: 'Cortinas do palco', d: 'Cortina da boca de cena do piso do palco até o teto, com bambinela e galão dourado. Cortina de fundo também até o teto, com a porta do fundo atrás; o painel de LED fica na frente dela e sobe nas talhas.' },
     { l: 7, p: [-5.0, 3.3, -1.33], t: 'Colunas de voz principais', d: 'Duas colunas de voz presas na parede, ao lado da boca de cena, viradas para a plateia.' },
     { l: 7, p: [-7.5, 3.9, 8.5], t: 'Colunas de delay', d: 'Duas colunas menores nas paredes laterais, no meio do auditório, viradas para o fundo. O processador atrasa o sinal (≈ 30 ms) para o som delas chegar junto com o das colunas da frente.' },
     { l: 7, p: [0.3, 0.85, 0.42], t: 'Subwoofer 18"', d: 'Dois subwoofers lado a lado no chão da plateia, no centro, à frente do palco: graves para música e formaturas, desligados na palestra.' },
