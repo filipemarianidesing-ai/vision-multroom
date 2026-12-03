@@ -49,9 +49,9 @@ button:disabled { opacity: .5; cursor: default; }
 
 <div class="wrap">
   <header>
-    <span class="tag">Rodada 1 · imagens de estudo</span>
+    <span class="tag">Rodada 2 · ajustada ao ambiente real</span>
     <h1>Auditório EEEM Emir de Macedo Gomes — aprovação por imagens</h1>
-    <p>Forro de madeira em cinza claro fechando as janelas e difusores retangulares (120 × 60 cm, facetas em diamante) em cinza escuro. Em cada imagem, escreva o que mudar: aumentar, diminuir, cor, posição, tirar ou acrescentar. As respostas ficam salvas aqui e eu leio para fazer a próxima rodada.</p>
+    <p>Ajustada pelas fotos e vídeos da vistoria: pé-direito ≈ 6,5 m, faixa azul-marinho existente até ≈ 3,0 m, janelas altas nas paredes de cima, forro branco com painéis de LED e ar-condicionado mantidos. Forro de madeira cinza claro fecha as janelas altas e recebe os difusores retangulares (120 × 60 cm, facetas em diamante) em cinza escuro, do topo da faixa azul até o forro. Em cada imagem, escreva o que mudar: aumentar, diminuir, cor, posição, tirar ou acrescentar. As respostas ficam salvas aqui e eu leio para fazer a próxima rodada.</p>
     <p class="aviso" id="aviso" hidden>Não foi possível conectar ao armazenamento. Você ainda pode escrever, mas copie o texto e me mande pelo chat.</p>
   </header>
   <div id="lista" style="display:grid;gap:28px"></div>
@@ -62,17 +62,17 @@ const IMAGENS = [
   { t: 'Vista geral de cima', d: 'Visão do auditório inteiro, pelo canto do fundo: arquibancada, palco, paredes laterais em dente de serra e parede do fundo.' },
   { t: 'Da última fileira para o palco', d: 'O que o público vê lá do fundo: palco, painel LED, caixas Line Bonsai e as paredes laterais com os difusores.' },
   { t: 'Do palco para a plateia', d: 'Quem está no palco vê a plateia, a parede do fundo coberta de difusores e as duas portas do fundo.' },
-  { t: 'Parede lateral e dente de serra', d: 'Detalhe da parede lateral: forro de madeira cinza claro fechando as janelas e as placas cinza escuro por cima.' },
+  { t: 'Parede lateral e dente de serra', d: 'Parede de cima em dente de serra: o forro de madeira cinza claro fecha as janelas altas e recebe as placas cinza escuro. Embaixo fica a faixa azul existente e o ar-condicionado.' },
   { t: 'Canto do fundo e porta', d: 'Encontro da parede lateral com a do fundo, a porta do fundo e a escada lateral.' },
   { t: 'Diagonal da frente para o fundo', d: 'Vista em diagonal, do canto do palco: mostra a arquibancada subindo e o tratamento de parede em toda a volta.' },
 ];
-const COL = 'rodada-1';
+const COL = 'rodada-2';
 const lista = document.getElementById('lista');
 const campos = [];
 IMAGENS.forEach((im, i) => {
   const n = i + 1;
   const art = document.createElement('article'); art.className = 'ficha'; art.id = 'imagem-' + n;
-  art.innerHTML = `<figure><img src="img/r1-imagem-${n}.jpg" alt="Imagem ${n}: ${im.t}" loading="${n > 2 ? 'lazy' : 'eager'}"><span class="num">${n}</span></figure>
+  art.innerHTML = `<figure><img src="img/r2-imagem-${n}.jpg" alt="Imagem ${n}: ${im.t}" loading="${n > 2 ? 'lazy' : 'eager'}"><span class="num">${n}</span></figure>
     <div class="corpo"><h2>Imagem ${n} · ${im.t}</h2><p class="desc">${im.d}</p>
     <label for="resp-${n}">Nesta imagem, mude:</label>
     <textarea id="resp-${n}" placeholder="Ex.: aumentar os difusores, madeira mais clara, descer as placas até 1,20 m…"></textarea>

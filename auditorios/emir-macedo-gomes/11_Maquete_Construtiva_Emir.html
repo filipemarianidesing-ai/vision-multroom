@@ -130,7 +130,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   if (!location.hash) document.body.classList.add('intro');
   let vooP = null, vooT = null;
   // ===================== geometria (da planta calibrada)
-  const PE = 5.5, H_INF = 3.2, XW = 9.30, YF = 18.70, XA = 0.75, BW = 6.26, XB = XA + BW, BC = (XA + XB) / 2, XE = XB + 0.84;   // XA = meio corredor central; XB = borda externa dos blocos; XE = eixo das escadas laterais
+  const PE = 6.5, H_INF = 3.2, H_FAIXA = 3.0, XW = 9.30, YF = 18.70, XA = 0.75, BW = 6.26, XB = XA + BW, BC = (XA + XB) / 2, XE = XB + 0.84;   // XA = meio corredor central; XB = borda externa dos blocos; XE = eixo das escadas laterais
   const PERFIL = [0,0,0,0.01,0.04,0.07,0.11,0.15,0.20,0.26,0.32,0.39,0.46,0.54,0.62];
   const FR = PERFIL.map((_, i) => 2.05 + i);
   const K = 22.677, XC = 242.1, YB = 441.5, M = (x, y) => [(x - XC) / K, (YB - y) / K];
@@ -226,6 +226,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   const rampaEm = z => { if (z > 16.72) return 0.62; for (let i = 3; i < 15; i++) { const z0 = FR[i] - 0.33; if (z >= z0 && z <= z0 + 1.0) return (PERFIL[i - 1] || 0) + (PERFIL[i] - (PERFIL[i - 1] || 0)) * (z - z0); } return z < FR[3] - 0.33 ? 0 : 0.62; };
   const alturaEm = z => { let h = 0; FR.forEach((f, i) => { if (z >= f - 0.33) h = PERFIL[i]; }); return z > 16.72 ? 0 : h; };
 
+  // PE, H_INF e H_FAIXA estimados pelas fotos e vídeos da vistoria (01/12/2026): pé-direito ≈ 6,5 m; faixa azul inferior ≈ 3,0 m
   // ===================== 0 — existente
   const g0 = E[0];
   caixa(2 * XW, 0.12, YF + 0.97, 0, -0.06, (YF - 0.97) / 2, mat(0x6B7080), g0);
@@ -237,8 +238,16 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   [-1, 1].forEach(s => { caixa(0.08, 2.1, 1.4, s * (XW - 0.04), 1.05, 17.8, mat(0x6B4A2B, { map: tMadeira }), g0); caixa(0.1, 0.18, 0.5, s * (XW - 0.07), 2.35, 17.8, new THREE.MeshBasicMaterial({ color: 0x22C55E }), g0); });
   const mPar = mat(0xCDD2DB, { transparent: true, opacity: 0.30, side: THREE.DoubleSide, depthWrite: false });
   const mParS = mat(0xDDE1E8, { transparent: true, opacity: 0.36, side: THREE.DoubleSide, depthWrite: false });
-  [-1, 1].forEach(s => painel([s * XW, -0.97], [s * XW, YF], 0, H_INF, mPar, g0, 0.15));
-  painel([-XW, YF], [XW, YF], 0, PE, mPar, g0, 0.15);
+  const mAzul = mat(0x1E2A42, { roughness: 1, side: THREE.DoubleSide });   // revestimento azul-marinho existente na faixa inferior
+  [-1, 1].forEach(s => painel([s * XW, -0.97], [s * XW, YF], 0, H_INF, mAzul, g0, 0.15));
+  painel([-XW, YF], [XW, YF], 0, H_FAIXA, mAzul, g0, 0.15);
+  painel([-XW, YF], [XW, YF], H_FAIXA, PE, mPar, g0, 0.15);
+  // forro existente: laje branca com painéis de LED embutidos (oculto nas vistas de cima)
+  const forro = new THREE.Group(); g0.add(forro); window.__forro = forro;
+  caixa(2 * XW, 0.06, YF + 0.97, 0, PE + 0.03, (YF - 0.97) / 2, new THREE.MeshLambertMaterial({ color: 0xDADDE2, emissive: 0x5A5F68, side: THREE.DoubleSide }), forro);
+  for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) caixa(0.62, 0.02, 0.62, -3.3 + i * 2.2, PE - 0.005, 3.0 + j * 3.6, new THREE.MeshBasicMaterial({ color: 0xFFFFFF }), forro);
+  // ar-condicionado piso-teto existente nas paredes superiores (mantido)
+  [-1, 1].forEach(s => [4.0, 9.5, 15.0].forEach(z => caixa(0.65, 0.24, 1.3, s * (XW - 1.55), H_INF + 0.45, z, mat(0xF4F5F7, { roughness: 0.5 }), g0)));
   [ZZ_E, ZZ_D].forEach((zz, k) => {
     for (let i = 0; i < zz.length - 1; i++) painel(zz[i], zz[i + 1], H_INF, PE, mParS, g0, 0.12);
     const s = k ? 1 : -1, sh = new THREE.Shape();
@@ -424,18 +433,15 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
         listas[(i + 2 * j) % 3].push(m);
       }
     }
-    [-1, 1].forEach(s => face([s * (XW - 0.02), -0.97], [s * (XW - 0.02), YF - 0.02], H_JAN, H_INF));
-    // forro de madeira abaixo dos difusores: fecha as janelas (0,90 m → topo das janelas); livra as portas do fundo (y > 17,0)
-    [-1, 1].forEach(s => face([s * (XW - 0.02), -0.97], [s * (XW - 0.02), 17.0], 0.90, H_JAN, true));
-    face([-XW + 0.02, YF - 0.02], [XW - 0.02, YF - 0.02], 0.90, H_JAN, true);
+    // janelas altas ficam nas paredes superiores (dente de serra): o forro de madeira fecha as janelas e recebe as placas, do topo da faixa até o forro
     [ZZ_E, ZZ_D].forEach(zz => { for (let i = 0; i < zz.length - 1; i++) face(zz[i], zz[i + 1], H_INF, PE_TOPO - 0.05); });
-    face([-XW + 0.02, YF - 0.02], [XW - 0.02, YF - 0.02], H_JAN, PE_TOPO - 0.05);
+    face([-XW + 0.02, YF - 0.02], [XW - 0.02, YF - 0.02], H_FAIXA + 0.05, PE_TOPO - 0.05);
     listas.forEach((l, k) => { if (!l.length) return; const im = new THREE.InstancedMesh(geo, tons[k], l.length); l.forEach((m, i) => im.setMatrixAt(i, m)); im.castShadow = true; im.receiveShadow = true; grp.add(im); });
   }
   difusoresDiamante(g6, PE);
   // nuvens acústicas
   const mNuvem = mat(0xDCE2EA, { roughness: 1, transparent: true, opacity: 0.55 });
-  for (let z = 6.5; z < 17; z += 2.2) for (let x = -5; x <= 5; x += 2.5) {
+  if (false) for (let z = 6.5; z < 17; z += 2.2) for (let x = -5; x <= 5; x += 2.5) {   // nuvens retiradas: conflitam com os painéis de LED do forro existente
     const n = caixa(2.1, 0.05, 1.8, x, PE - 0.6, z, mNuvem, g6);
     [-0.9, 0.9].forEach(dx => { const c = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(x + dx, PE - 0.58, z), new THREE.Vector3(x + dx, PE, z)]), new THREE.LineBasicMaterial({ color: 0x8a94a6 })); g6.add(c); });
   }
@@ -451,8 +457,8 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   }
   cortina(-3.0, 3.0, -6.18, 1.0, PE - 0.2, 0x15161A, g6);
   [-1, 1].forEach(s => { [[-2.6, 4.05], [-4.0, 3.35]].forEach(([z, hw]) => { const c = cortina(s * (hw - 1.1), s * hw, z, 1.0, PE - 0.2, 0x15161A, g6); }); });
-  [-1, 1].forEach(s => cortina(s * 4.5, s * 3.3, -0.85, 1.0, 4.6, 0x7A1E2B, g6));
-  cortina(-4.5, 4.5, -0.85, 4.0, 4.6, 0x7A1E2B, g6);
+  [-1, 1].forEach(s => cortina(s * 4.5, s * 3.3, -0.85, 1.0, 4.6, 0x22305A, g6));
+  cortina(-4.5, 4.5, -0.85, 4.0, 4.6, 0x22305A, g6);
 
   // ===================== 7 — som, LED, luz, FOH
   const g7 = E[7];

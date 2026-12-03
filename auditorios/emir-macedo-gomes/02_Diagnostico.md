@@ -110,3 +110,21 @@ Ver aba **Pendências** da planilha `05_Quadro_Tecnico_e_Orcamento_Emir.xlsx` e 
 
 ## 6. Normas consultadas
 Ver `../agente/normas_tecnicas.md`. Cada item está marcado como verificado na fonte oficial ou "conferir no texto vigente".
+
+## Ambiente real — fotos e vídeos da vistoria (01/12/2026)
+
+A planta arquitetônica disponível (recorte da prancha 02/08 do PSCIP) tem só medidas em planta; não há corte nem cotas de altura. As alturas abaixo foram **estimadas pelas fotos** (escala: portas ≈ 2,10 m, pessoa ≈ 1,75 m, palco +1,00 m) e devem ser confirmadas com trena ou trena a laser.
+
+| Item | Observado | Estimativa |
+|---|---|---|
+| Pé-direito (forro central) | laje/forro branco facetado, com painéis LED quadrados embutidos (4 × 4) | ≈ 6,3–6,5 m |
+| Faixa inferior das paredes | revestimento azul-marinho texturizado, sob marquise com luminárias lineares | ≈ 3,0 m |
+| Janelas | **altas**, nas faces do dente de serra (parede superior), basculantes ≈ 1,2 × 2,0 m | peitoril ≈ 4,2 m |
+| Parede do fundo | azul até ≈ 3,0 m; acima, branca em empena, sem janelas | — |
+| Ar-condicionado | piso-teto nas paredes superiores, logo acima da marquise; splits sob a marquise | manter |
+| Pilares | pilares redondos brancos na borda da marquise | conferem com a planta |
+| Palco | ≈ 1,0 m, frente em granito, escadas de granito nas duas laterais, cortinas azuis com galão dourado, tela de projeção | — |
+| Portas | duas portas de saída no fundo (madeira, visor) e uma junto ao palco, à direita | manter |
+| Piso | plano, carpete azul sobre o piso; cadeiras soltas | — |
+
+Consequências para o projeto: as janelas a fechar com o forro de madeira são as **altas**; os difusores vão da faixa azul (≈ 3,0–3,2 m) até o forro; o ar-condicionado existente garante a ventilação com as janelas fechadas (conferir capacidade e retorno de ar); as nuvens acústicas foram retiradas porque conflitam com os painéis de LED do forro.
