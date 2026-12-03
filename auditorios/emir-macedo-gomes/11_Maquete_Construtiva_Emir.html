@@ -118,14 +118,161 @@ body.girando #hsCamada { opacity: 0; pointer-events: none; }
     padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); padding-left: max(16px, env(safe-area-inset-left, 0px)); }
 }
 @media (prefers-reduced-motion: reduce) { #hsCamada { transition: none; } }
+/* ===== Apresentação (padrão estudo de caso: capa com ficha técnica, capítulos desafio → solução, números-chave, hoje × proposta, galeria) ===== */
+#app { grid-template-rows: auto minmax(0, 1fr) auto; }
+#topo { grid-column: 1; grid-row: 1; display: flex; align-items: center; gap: 18px; min-width: 0; background: #0B1019; border-bottom: 1px solid var(--line);
+  padding: calc(8px + env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) 8px max(16px, env(safe-area-inset-left, 0px)); }
+#palco3d { grid-row: 2; }
+#barra, #bandApr { grid-row: 3; }
+#app #detalhes { grid-row: 1 / -1; }
+.marcaTopo { display: flex; align-items: baseline; gap: 8px; flex: none; }
+.marcaTopo b { font-family: var(--f-head); font-weight: 400; font-size: 24px; letter-spacing: .06em; color: var(--fg); line-height: 1; }
+.marcaTopo span { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--ouro); }
+.projTopo { font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 0 1 auto; border-left: 1px solid var(--line); padding-left: 14px; }
+#aTabs { display: flex; gap: 2px; flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+#aTabs > :first-child { margin-left: auto; } #aTabs > :last-child { margin-right: auto; }
+@media (max-width: 1500px) { .projTopo { display: none; } }
+#aTabs button { background: none; border: 0; border-bottom: 2px solid transparent; border-radius: 0; padding: 6px 8px; font-size: 13.5px; color: var(--muted); white-space: nowrap; }
+#aTabs button:hover { color: var(--fg); }
+#aTabs button.ativo { color: var(--fg); border-bottom-color: var(--ouro); font-weight: 600; }
+#aTabs button b { color: var(--ouro); font-weight: 600; margin-right: 4px; }
+.topoAcoes { display: flex; gap: 6px; flex: none; margin-left: auto; }
+.topoAcoes button { font-size: 13.5px; padding: 6px 11px; }
+body:not(.apr) #aTabs { visibility: hidden; }
+#bandApr { grid-column: 1; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 28px; align-items: center; background: #0B1019; border-top: 1px solid var(--line);
+  padding: 12px max(16px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); min-width: 0; }
+body:not(.apr) #bandApr { display: none; }
+body.naCapa #bandApr .aTxt, body.naCapa #aChips { display: none; }
+body.naCapa .aCtl { margin-top: 0; }
+body.apr #barra { display: none; }
+body.apr #hsCamada { display: none; }
+#aKicker { font: 600 12px var(--f-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--ouro); }
+#aTitulo { font-family: var(--f-head); font-weight: 400; font-size: 34px; line-height: 1; letter-spacing: .02em; margin: 3px 0 4px; color: var(--fg); }
+#aTexto { font-size: 16px; line-height: 1.38; margin: 0; color: #CBD3E1; max-width: 92ch; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+#aChips { display: flex; gap: 22px; align-items: flex-end; }
+.chip { display: grid; gap: 1px; min-width: 0; }
+.chip b { font-family: var(--f-head); font-weight: 400; font-size: 32px; line-height: 1; color: var(--ouro); white-space: nowrap; }
+.chip span { font-size: 12.5px; color: var(--muted); line-height: 1.2; max-width: 16ch; }
+.aCtl { grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; margin-top: 4px; }
+.aCtl button { font-size: 14px; padding: 5px 12px; }
+#aPlay { min-width: 104px; }
+#aProg { flex: 1; display: flex; gap: 3px; min-width: 0; height: 4px; }
+#aProg i { flex: 1; background: #263247; border-radius: 2px; position: relative; overflow: hidden; cursor: pointer; }
+#aProg i::after { content: ''; position: absolute; inset: 0; width: var(--p, 0%); background: var(--ouro); }
+#aConta { font-size: 13px; color: var(--muted); white-space: nowrap; }
+/* camadas que SÃO a imagem do capítulo (capa, hoje × proposta, galeria, próximos passos) */
+.ov { position: absolute; inset: 0; z-index: 4; background: #070A10; overflow: hidden; }
+.ov > img.fundo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#ovCapa::after, #ovFim::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(5,8,14,.92) 0%, rgba(5,8,14,.72) 42%, rgba(5,8,14,.08) 78%); }
+.capaTxt { position: absolute; z-index: 1; left: max(5vw, 24px); top: 50%; transform: translateY(-50%); max-width: min(560px, 86vw); display: grid; gap: 14px; }
+.capaTxt .marca { font: 600 14px var(--f-ui); letter-spacing: .28em; text-transform: uppercase; color: var(--ouro); }
+.capaTxt h2 { font-family: var(--f-head); font-weight: 400; font-size: clamp(40px, min(7vw, 9.5vh), 92px); line-height: .92; margin: 0; letter-spacing: .01em; color: #fff; }
+.capaTxt .local { margin: 0; font-size: 17px; color: #C9D1DE; }
+.ficha { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 26px; margin: 6px 0 4px; padding: 14px 0; border-top: 1px solid rgba(226,176,74,.45); border-bottom: 1px solid rgba(226,176,74,.45); }
+.ficha div { display: grid; gap: 2px; min-width: 0; }
+.ficha dt { font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ouro); }
+.ficha dd { margin: 0; font-size: 16px; color: #F2F4F8; line-height: 1.3; }
+.capaTxt .bts { display: flex; gap: 10px; flex-wrap: wrap; }
+.capaTxt .bts button { font-size: 17px; padding: 10px 20px; }
+.capaTxt .bts .pri, .fimTxt .pri { background: var(--ouro); color: #1A1406; border-color: var(--ouro); font-weight: 600; }
+.capaTxt .sim { font-size: 13px; color: #9AA4B5; margin: 0; }
+/* hoje × proposta */
+#ovAD img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#adTopo { clip-path: inset(0 0 0 var(--x, 50%)); }
+#adLinha { position: absolute; top: 0; bottom: 0; left: var(--x, 50%); width: 3px; margin-left: -1.5px; background: #fff; box-shadow: 0 0 12px rgba(0,0,0,.6); pointer-events: none; }
+#adLinha::after { content: '⟷'; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 46px; height: 46px; border-radius: 50%; background: #fff; color: #1A1406; display: grid; place-items: center; font-size: 22px; font-weight: 700; }
+#adRange { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0; }
+.adRot { position: absolute; top: 16px; padding: 6px 12px; border-radius: 6px; background: rgba(6,10,18,.78); font: 600 14px var(--f-ui); letter-spacing: .12em; text-transform: uppercase; pointer-events: none; }
+.adRot.e { left: 16px; color: #fff; } .adRot.d { right: 16px; color: var(--ouro); }
+/* galeria */
+#galTrilho { position: absolute; inset: 0; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+#galTrilho figure { flex: 0 0 100%; min-width: 0; margin: 0; position: relative; scroll-snap-align: center; }
+#galTrilho img, #galTrilho video { width: 100%; height: 100%; object-fit: cover; display: block; background: #000; }
+#galTrilho figcaption { position: absolute; left: 16px; bottom: 16px; padding: 6px 12px; border-radius: 6px; background: rgba(6,10,18,.78); font-size: 15px; color: #fff; }
+.galBt { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; width: 44px; height: 44px; border-radius: 50%; padding: 0; font-size: 20px; background: rgba(10,14,22,.7); }
+#galAnt { left: 14px; } #galProx { right: 14px; }
+#galConta { position: absolute; right: 16px; bottom: 16px; z-index: 2; padding: 4px 10px; border-radius: 6px; background: rgba(6,10,18,.78); font-size: 13px; color: #C9D1DE; }
+/* próximos passos */
+.fimTxt { position: absolute; z-index: 1; left: max(5vw, 24px); top: 50%; transform: translateY(-50%); max-width: min(600px, 88vw); display: grid; gap: 14px; }
+.fimTxt h2 { font-family: var(--f-head); font-weight: 400; font-size: clamp(40px, 5.6vw, 70px); line-height: .95; margin: 0; color: #fff; }
+.fimTxt ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; counter-reset: p; }
+.fimTxt li { counter-increment: p; display: grid; grid-template-columns: 38px 1fr; gap: 10px; align-items: start; font-size: 17px; line-height: 1.35; color: #E8ECF2; }
+.fimTxt li::before { content: counter(p, decimal-leading-zero); font-family: var(--f-head); font-size: 28px; line-height: 1; color: var(--ouro); }
+.fimTxt li b { color: #fff; }
+.fimTxt .assina { font-size: 14px; color: #9AA4B5; margin: 4px 0 0; }
+@media (max-width: 760px) {
+  .projTopo, #aTabs { display: none; }
+  .marcaTopo b { font-size: 20px; }
+  #bandApr { grid-template-columns: 1fr; gap: 8px; }
+  #aTitulo { font-size: 26px; }
+  #aTexto { font-size: 14px; }
+  #aChips { gap: 16px; flex-wrap: wrap; }
+  .chip b { font-size: 24px; }
+  .ficha { grid-template-columns: 1fr 1fr; gap: 8px 16px; padding: 10px 0; }
+  .ficha dd { font-size: 14px; }
+  .capaTxt { top: auto; bottom: 18px; transform: none; gap: 10px; }
+  .capaTxt .local { font-size: 14px; }
+  #ovCapa::after, #ovFim::after { background: linear-gradient(0deg, rgba(5,8,14,.94) 0%, rgba(5,8,14,.75) 55%, rgba(5,8,14,.15) 100%); }
+  .fimTxt { top: auto; bottom: 18px; transform: none; }
+  .fimTxt li { font-size: 14px; grid-template-columns: 30px 1fr; }
+  .fimTxt li::before { font-size: 22px; }
+}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;500;600&display=swap">
 
 <div id="app">
+  <header id="topo">
+    <div class="marcaTopo"><b>MARIANI</b><span>Áudio e Vídeo</span></div>
+    <div class="projTopo">Auditório EEEM Emir de Macedo Gomes · Linhares/ES</div>
+    <nav id="aTabs" aria-label="Capítulos da apresentação"></nav>
+    <div class="topoAcoes"><button id="btModo">Explorar livre</button><button id="btTela" aria-label="Tela cheia" title="Tela cheia">⛶</button></div>
+  </header>
   <div id="palco3d">
     <div id="cena" aria-label="Maquete construtiva 3D do auditório"></div>
     <div id="hsCamada" aria-label="Pontos de detalhe"></div>
     <button id="btAbrir" aria-label="Mostrar a barra de legenda e controles">☰ Legenda</button>
+    <section class="ov" id="ovCapa" hidden aria-label="Capa">
+      <img class="fundo" src="img/show_fundo.jpg" alt="Auditório com a luz de cena: ribaltas coloridas, palco e painel de LED">
+      <div class="capaTxt">
+        <span class="marca">Mariani Áudio e Vídeo · pré-projeto</span>
+        <h2>Auditório<br>Emir de Macedo Gomes</h2>
+        <p class="local">EEEM Emir de Macedo Gomes · Linhares/ES · SEDU</p>
+        <dl class="ficha">
+          <div><dt>Capacidade</dt><dd>257 poltronas + 8 P.C.R.</dd></div>
+          <div><dt>Plateia</dt><dd>18,60 × 19,45 m</dd></div>
+          <div><dt>Arquibancada</dt><dd>15 fileiras, até +0,82 m</dd></div>
+          <div><dt>Sistemas</dt><dd>Som · acústica · luz · LED 4 × 3 m</dd></div>
+        </dl>
+        <div class="bts"><button class="pri" id="capIniciar">▶ Iniciar apresentação</button><button id="capExplorar">Explorar o 3D</button></div>
+        <p class="sim">Simulação de pré-projeto · medidas finais após vistoria e projeto executivo</p>
+      </div>
+    </section>
+    <section class="ov" id="ovAD" hidden aria-label="Hoje e proposta">
+      <img src="img/hoje.jpg" alt="Hoje: plateia plana com cadeiras plásticas soltas">
+      <img id="adTopo" src="img/dia_fundo.jpg" alt="Proposta: arquibancada com poltronas, difusores e painel de LED">
+      <div id="adLinha"></div>
+      <span class="adRot e">Hoje · vistoria</span><span class="adRot d">Proposta</span>
+      <input type="range" id="adRange" min="0" max="100" value="50" step="0.1" aria-label="Comparar hoje e proposta">
+    </section>
+    <section class="ov" id="ovGal" hidden aria-label="Galeria de imagens realistas">
+      <div id="galTrilho"></div>
+      <button class="galBt" id="galAnt" aria-label="Imagem anterior">‹</button><button class="galBt" id="galProx" aria-label="Próxima imagem">›</button>
+      <span id="galConta"></span>
+    </section>
+    <section class="ov" id="ovFim" hidden aria-label="Próximos passos">
+      <img class="fundo" src="img/dia_geral.jpg" alt="">
+      <div class="fimTxt">
+        <h2>Próximos passos</h2>
+        <ol>
+          <li><span><b>Vistoria técnica</b> com medição a laser do pé-direito, níveis e paredes.</span></li>
+          <li><span><b>Projeto executivo</b> com simulação acústica e de cobertura do som.</span></li>
+          <li><span><b>Revisão do PSCIP</b> no Corpo de Bombeiros pela mudança de layout.</span></li>
+          <li><span><b>Execução por etapas</b> nas férias escolares, sem parar as aulas.</span></li>
+        </ol>
+        <div class="bts" style="display:flex;gap:10px;flex-wrap:wrap"><button class="pri" id="fimRever">↺ Rever apresentação</button></div>
+        <p class="assina">Mariani Áudio e Vídeo · som, imagem, iluminação e acústica para escolas</p>
+      </div>
+    </section>
   </div>
   <aside id="detalhes" hidden aria-label="Especificação da etapa">
     <div class="topo"><span class="selo">Simulação de pré-projeto</span><button id="btDetFechar" aria-label="Fechar detalhes">×</button></div>
@@ -134,6 +281,11 @@ body.girando #hsCamada { opacity: 0; pointer-events: none; }
     <div class="spec" id="spec"></div>
     <p class="nota">Pré-dimensionamento para apresentação. Perfis, cargas e fixações são validados pelo engenheiro estrutural com ART (NBR 6120, NBR 8800, NBR 14762). Alturas estimadas pelas fotos da vistoria (pé-direito ≈ 6,5 m), a confirmar com trena a laser.</p>
   </aside>
+  <div id="bandApr" aria-live="polite">
+    <div class="aTxt"><span id="aKicker"></span><h2 id="aTitulo"></h2><p id="aTexto"></p></div>
+    <div id="aChips"></div>
+    <div class="aCtl"><button id="aPrev" aria-label="Capítulo anterior">◀</button><button id="aPlay">▶ Reproduzir</button><button id="aNext" aria-label="Próximo capítulo">▶▶</button><div id="aProg"></div><span id="aConta"></span></div>
+  </div>
   <footer id="barra" aria-label="Legenda e controles">
     <div class="leg">
       <div class="legTxt"><span class="kicker" id="kicker"></span><p id="legEtapa"></p></div>
@@ -162,7 +314,7 @@ body.girando #hsCamada { opacity: 0; pointer-events: none; }
   </div></div></div>
         <button id="btPlay">▶ Apresentar</button>
         <button id="btDet" aria-expanded="false" aria-controls="detalhes">Detalhes</button>
-        <button id="btFechar" title="Só a imagem" aria-label="Esconder a barra e mostrar só a maquete">⛶</button>
+        <button id="btFechar" title="Só a imagem" aria-label="Esconder a barra e mostrar só a maquete">Só a imagem</button>
       </div>
     </div>
   </footer>
@@ -184,7 +336,7 @@ body.girando #hsCamada { opacity: 0; pointer-events: none; }
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
 <script>
 (function () {
-  if (!location.hash) document.body.classList.add('intro');
+  if (!location.hash) document.body.classList.add('apr');
   let vooP = null, vooT = null;
   // ===================== geometria (da planta calibrada)
   const Z_REC = 1.45;   // recuo ao lado do palco, medido na planta vetorial
@@ -826,17 +978,172 @@ body.girando #hsCamada { opacity: 0; pointer-events: none; }
     if (somOn && etapa < 7) mostrar(7);
     if (somOn) vista('som');
   });
+  // ===================== APRESENTAÇÃO (capítulos)
+  const CAP = [
+    { id: 'capa', aba: 'Capa', k: 'Apresentação do pré-projeto', t: 'Auditório Emir de Macedo Gomes', x: 'Modernização completa: arquibancada, acústica, som, luz cênica, painel de LED e acessibilidade. Toque em ▶ ou deixe rodar.', ov: 'ovCapa', dur: 0,
+      chips: [['11', 'capítulos'], ['≈ 2 min', 'de apresentação']] },
+    { id: 'desafio', aba: 'O desafio', k: 'O desafio', t: 'Hoje × proposta', x: 'Hoje: plateia plana com cadeiras soltas, eco forte (reverberação de 1,4 a 2,2 s) e som e luz improvisados. Arraste a linha para comparar com a proposta.', ov: 'ovAD', dur: 10000,
+      chips: [['1,4–2,2 s', 'reverberação hoje'], ['0', 'fileiras elevadas']] },
+    { id: 'geral', aba: 'Visão geral', k: 'A solução', t: 'Um auditório multiuso de verdade', x: 'Arquibancada em degraus suaves, poltronas estofadas, tratamento acústico nas paredes altas, som distribuído, luz cênica e painel de LED. Formaturas, palestras, teatro e música no mesmo espaço.', cam: [[-13.5, 10.5, 23], [0, 1.0, 6.5]], amp: true, dur: 9000,
+      chips: [['265', 'lugares (257 + 8 P.C.R.)'], ['361,7 m²', 'de plateia'], ['15', 'fileiras']] },
+    { id: 'arq', aba: 'Arquibancada', k: 'Arquibancada e acessibilidade', t: 'Todos veem o palco. Ninguém encontra degrau.', x: 'O piso sobe até +0,82 m na última fileira. O aluno cadeirante entra pela porta do fundo, segue pela rampa do corredor do fundo e desce pelo corredor central até a frente: sem nenhum degrau (rota em verde).', cam: [[-2.5, 14.5, 24.5], [0.0, 0.0, 8.5]], amp: true, rota: true, dur: 11000,
+      chips: [['+0,82 m', 'última fileira'], ['8,3 %', 'rampa máxima'], ['0', 'degraus na rota'], ['6', 'espaços P.C.R.']] },
+    { id: 'acu', aba: 'Acústica', k: 'Tratamento acústico', t: 'Fala clara da primeira à última fileira', x: 'Forro de madeira cinza claro fecha as janelas altas e recebe placas difusoras de 120 × 60 cm com facetas em diamante, do topo da faixa azul até o forro, nas laterais e no fundo.', cam: [[2.5, 2.4, 9.5], [-1.0, 3.6, 18.6]], dur: 9000,
+      chips: [['284 m²', 'de difusores'], ['0,8–1,0 s', 'reverberação prevista'], ['120 × 60', 'cm por placa']] },
+    { id: 'som', aba: 'Som', k: 'Sonorização', t: 'O som chega igual em todos os lugares', x: 'Colunas de voz ao lado da boca de cena cobrem até o meio; colunas de delay nas laterais, atrasadas cerca de 30 ms, cobrem o fundo. Dois subwoofers de 18" no centro, à frente do palco.', cam: [[-9.5, 13.5, 21.5], [0, 0.8, 7.0]], amp: true, som: true, dur: 11000,
+      chips: [['2 + 2', 'colunas de voz e de delay'], ['≈ 30 ms', 'atraso do delay'], ['2 × 18"', 'subwoofers']] },
+    { id: 'luz', aba: 'Luz cênica', k: 'Iluminação cênica', t: 'Uma cena de cor em um toque', x: 'Doze ribaltas RGBW sobre a marquise lavam paredes e teto de cor; três varas dentro do palco iluminam quem se apresenta. Azul, verde, vermelho, rosa: cenas prontas no controle.', cam: [[-1.2, 2.3, 0.6], [0.4, 4.4, 15.5]], show: true, cores: true, dur: 14000,
+      chips: [['12', 'ribaltas RGBW'], ['3', 'varas no palco'], ['DMX', 'cenas por botão']] },
+    { id: 'img', aba: 'Painel LED', k: 'Imagem', t: 'Painel de LED 4,00 × 3,00 m', x: 'Imagem nítida com a luz acesa: abertura de formatura, mostra cultural, vídeos e fotos. Duas talhas elétricas sobem o painel para liberar o palco no teatro.', cam: [[0.0, 1.95, 7.5], [0.0, 3.4, -5.9]], show: true, telao: true, dur: 12000,
+      chips: [['4 × 3 m', 'painel de LED'], ['P2,9', 'pixel pitch'], ['motorizado', 'sobe e desce']] },
+    { id: 'obra', aba: 'Obra', k: 'Execução', t: 'A obra, camada por camada', x: 'Estrutura metálica, lã mineral e dutos, deck de madeira, carpete e corrimãos, poltronas, acústica e, por fim, som, LED e luz. Em "Explorar livre" você vê cada etapa em detalhe.', cam: [[-12.5, 7.5, 20.5], [0, 0.6, 8.0]], amp: true, obra: true, dur: 15000,
+      chips: [['7', 'etapas'], ['férias', 'execução sem parar as aulas']] },
+    { id: 'gal', aba: 'Galeria', k: 'Imagens realistas', t: 'Como vai ficar', x: 'Renderizações realistas do projeto, de dia e com a luz de cena. Use as setas ou deixe passar.', ov: 'ovGal', dur: 26000,
+      chips: [] },
+    { id: 'fim', aba: 'Próximos passos', k: 'Próximos passos', t: 'Do pré-projeto à inauguração', x: 'Simulação de pré-projeto: medidas, modelos e quantidades finais saem da vistoria técnica, da simulação acústica e do projeto executivo.', ov: 'ovFim', dur: 0,
+      chips: [] },
+  ];
+  let capI = 0, capT0 = performance.now(), tocando = false, pausaEm = 0;
+  const $ = id => document.getElementById(id);
+  const aTabs = $('aTabs'), aProg = $('aProg');
+  aTabs.innerHTML = CAP.map((c, i) => `<button data-c="${i}"><b>${String(i).padStart(2, '0')}</b>${c.aba}</button>`).join('');
+  aProg.innerHTML = CAP.map((c, i) => `<i data-c="${i}" title="${c.aba}"></i>`).join('');
+  aTabs.addEventListener('click', e => { const b = e.target.closest('button'); if (b) irCap(+b.dataset.c); });
+  aProg.addEventListener('click', e => { const b = e.target.closest('i'); if (b) irCap(+b.dataset.c); });
+  // --- luz de dia × luz de cena
+  const ribM = [], ribL = [];
+  ribaltas.traverse(o => { if (o.isSpotLight) ribL.push({ o, c0: o.color.getHex() }); else if (o.isMesh && o.material && o.material.isMeshBasicMaterial && CORES_RIB.includes(o.material.color.getHex())) ribM.push({ o, c0: o.material.color.getHex() }); });
+  function luzCena(on) {
+    if (on) { hemi.intensity = 0.3; amb.intensity = 0.04; sol.intensity = 0.1; mForro.emissive.setHex(0x15171B); mPainelLed.color.setHex(0x3A3D44); }
+    else { hemi.intensity = 0.95; amb.intensity = 0.18; sol.intensity = 0.7; mForro.emissive.setHex(0x5A5F68); mPainelLed.color.setHex(0xFFFFFF); }
+  }
+  const PALETA = [0x2A5BFF, 0x22DD55, 0xFF2A2A, 0xFF4FB8, 0xFFB020].map(h => new THREE.Color(h));
+  const cTmp = new THREE.Color();
+  function coresRib(t) {   // t em segundos; null = cores originais
+    if (t === null) { ribM.forEach(r => r.o.material.color.setHex(r.c0)); ribL.forEach(r => r.o.color.setHex(r.c0)); return; }
+    const per = 2.6, k = Math.floor(t / per) % PALETA.length, f = Math.min(1, (t % per) / 0.9);
+    cTmp.copy(PALETA[(k + PALETA.length - 1) % PALETA.length]).lerp(PALETA[k], f * f * (3 - 2 * f));
+    ribM.forEach(r => r.o.material.color.copy(cTmp)); ribL.forEach(r => r.o.color.copy(cTmp));
+  }
+  // --- telão: imagens que passam
+  const telaPadrao = cx.getImageData(0, 0, 1024, 576);
+  function centro(t, y, f, c) { cx.font = f; cx.fillStyle = c; cx.textAlign = 'center'; cx.fillText(t, 512, y); }
+  function tela(k) {
+    if (k < 0) { cx.putImageData(telaPadrao, 0, 0); texLed.needsUpdate = true; return; }
+    if (k === 0) {
+      const g = cx.createLinearGradient(0, 0, 0, 576); g.addColorStop(0, '#0A1634'); g.addColorStop(1, '#040A1A'); cx.fillStyle = g; cx.fillRect(0, 0, 1024, 576);
+      cx.fillStyle = '#D7AF5A'; for (let i = 0; i < 70; i++) { const x = (i * 337) % 1024, y = (i * 191) % 576; cx.fillRect(x, y, 2 + (i % 3), 2 + (i % 3)); }
+      cx.fillRect(312, 248, 400, 3); cx.fillRect(312, 400, 400, 3);
+      centro('EEEM EMIR DE MACEDO GOMES', 160, 'bold 40px Arial', '#EBEEF5'); centro('Formatura 2026', 360, 'bold 100px Arial', '#E2BA62'); centro('Bem-vindos, formandos e famílias', 460, '34px Arial', '#EBEEF5');
+    } else if (k === 1) {
+      const g = cx.createLinearGradient(0, 0, 1024, 0); g.addColorStop(0, '#781478'); g.addColorStop(1, '#F04678'); cx.fillStyle = g; cx.fillRect(0, 0, 1024, 576);
+      for (let i = 0; i < 36; i++) { cx.fillStyle = `rgba(255,230,240,${0.12 + (i % 5) * 0.04})`; cx.beginPath(); cx.arc((i * 263) % 1024, (i * 149) % 576, 20 + (i * 37) % 70, 0, 7); cx.fill(); }
+      centro('MOSTRA CULTURAL', 270, 'bold 92px Arial', '#FFFFFF'); centro('música · dança · teatro', 350, '44px Arial', '#FFF0F8'); centro('Auditório Emir de Macedo Gomes', 440, 'bold 32px Arial', '#FFFFFF');
+    } else {
+      const g = cx.createLinearGradient(0, 0, 0, 576); g.addColorStop(0, '#3C286E'); g.addColorStop(1, '#FF8C3C'); cx.fillStyle = g; cx.fillRect(0, 0, 1024, 576);
+      cx.fillStyle = '#FFD678'; cx.beginPath(); cx.arc(512, 332, 82, 0, 7); cx.fill();
+      [[380, 40, '#462850'], [420, 30, '#281937'], [470, 20, '#140E1E']].forEach(([b, a, c], n) => { cx.fillStyle = c; cx.beginPath(); cx.moveTo(0, 576); for (let x = 0; x <= 1024; x += 8) cx.lineTo(x, b + a * Math.sin(x / 90 + n * 2) + 12 * Math.sin(x / 23)); cx.lineTo(1024, 576); cx.fill(); });
+      centro('Linhares · Espírito Santo', 110, 'bold 54px Arial', '#FFFAF0');
+    }
+    texLed.needsUpdate = true;
+  }
+  // --- rota acessível animada (porta do fundo → rampa do fundo → corredor central → frente do palco)
+  const rotaG = new THREE.Group(); rotaG.visible = false; scene.add(rotaG);
+  const rPts = [];
+  for (let x = -8.7; x <= -0.4; x += 0.5) rPts.push(new THREE.Vector3(x, hFundo(x) + 0.08, 17.75));
+  rPts.push(new THREE.Vector3(0, 0.62 + 0.08, 17.3));
+  for (let z = 16.7; z >= 1.9; z -= 0.5) rPts.push(new THREE.Vector3(0, rampaEm(z) + 0.08, z));
+  rPts.push(new THREE.Vector3(-1.2, 0.08, 1.1), new THREE.Vector3(-3.6, 0.08, 0.45));
+  const rCurva = new THREE.CatmullRomCurve3(rPts, false, 'catmullrom', 0.2);
+  rotaG.add(new THREE.Mesh(new THREE.TubeGeometry(rCurva, 300, 0.13, 10), new THREE.MeshBasicMaterial({ color: 0x35D07F, transparent: true, opacity: 0.85, depthWrite: false })));
+  const rMarc = new THREE.Mesh(new THREE.SphereGeometry(0.3, 20, 14), new THREE.MeshBasicMaterial({ color: 0xE9FFF2 })); rotaG.add(rMarc);
+  const rHalo = new THREE.Mesh(new THREE.SphereGeometry(0.62, 20, 14), new THREE.MeshBasicMaterial({ color: 0x35D07F, transparent: true, opacity: 0.3, depthWrite: false })); rotaG.add(rHalo);
+  // --- hoje × proposta
+  const ovAD = $('ovAD'), adRange = $('adRange'); let adTocado = false;
+  const adX = v => ovAD.style.setProperty('--x', v + '%');
+  adRange.addEventListener('input', () => { adTocado = true; adX(adRange.value); });
+  // --- galeria
+  const GAL = [['dia_fundo', 'Da última fileira'], ['show_fundo', 'Luz de cena, da última fileira'], ['dia_geral', 'Vista geral'], ['dia_palco', 'Do palco para a plateia'], ['show_diag', 'Luz de cena, vista diagonal'],
+    ['dia_diag', 'Diagonal, da frente para o fundo'], ['dia_frente', 'Portas da frente e escada de granito'], ['dia_subs', 'Subwoofers à frente do palco'], ['dia_lateral', 'Corredor lateral até os pilares'], ['dia_rampa', 'Corredor do fundo em rampa, sem degraus'], ['show_palco', 'Luz de cena, do palco']];
+  const galTr = $('galTrilho');
+  galTr.innerHTML = GAL.map(([f, c]) => `<figure><img src="img/${f}.jpg" alt="${c}" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>${c}</figcaption></figure>`).join('')
+    + '<figure data-video><video src="img/video_apresentacao.mp4" controls muted playsinline preload="none" onerror="this.closest(\'figure\').remove()"></video><figcaption>Vídeo da apresentação</figcaption></figure>';
+  const galN = () => galTr.children.length;
+  const galAt = () => Math.round(galTr.scrollLeft / Math.max(1, galTr.clientWidth));
+  function galIr(i) { const n = galN(); if (!n) return; i = (i + n) % n; galTr.children[i].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' }); }
+  $('galAnt').addEventListener('click', () => { galIr(galAt() - 1); tocando && pausar(); });
+  $('galProx').addEventListener('click', () => { galIr(galAt() + 1); tocando && pausar(); });
+  galTr.addEventListener('scroll', () => { $('galConta').textContent = `${galAt() + 1} / ${galN()}`; }, { passive: true });
+  // --- aplicar capítulo
+  function voarAmp(p, t, amp) {
+    const asp = el.clientWidth / Math.max(1, el.clientHeight), f = amp && asp < 1 ? Math.min(2.0, 1.2 / asp) : 1;
+    voar(p.map((c, i) => t[i] + (c - t[i]) * f), t);
+  }
+  function setSom(v) { somOn = v; btSom.classList.toggle('ativo', v); btSom.setAttribute('aria-pressed', v); legSom.hidden = !v; }
+  function irCap(i, manter) {
+    i = Math.max(0, Math.min(CAP.length - 1, i)); const c = CAP[i]; capI = i; capT0 = performance.now(); pausaEm = 0; document.body.classList.toggle('naCapa', i === 0);
+    document.querySelectorAll('.ov').forEach(o => { o.hidden = o.id !== c.ov; });
+    setSom(!!c.som); rotaG.visible = !!c.rota; luzCena(!!c.show); coresRib(null); tela(-1);
+    if (!c.obra) mostrar(ETAPAS.length - 1);
+    if (c.cam) voarAmp(c.cam[0], c.cam[1], c.amp);
+    if (c.id === 'desafio') { adTocado = false; adRange.value = 50; adX(50); }
+    if (c.id === 'gal') { galTr.scrollLeft = 0; $('galConta').textContent = `1 / ${galN()}`; }
+    $('aKicker').textContent = `${String(i).padStart(2, '0')} · ${c.k}`; $('aTitulo').textContent = c.t; $('aTexto').textContent = c.x;
+    $('aChips').innerHTML = c.chips.map(([n, l]) => `<div class="chip"><b>${n}</b><span>${l}</span></div>`).join('');
+    aTabs.querySelectorAll('button').forEach((b, k) => b.classList.toggle('ativo', k === i));
+    const ab = aTabs.children[i]; if (ab && ab.scrollIntoView) ab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    $('aConta').textContent = `${i + 1} / ${CAP.length}`;
+    aProg.querySelectorAll('i').forEach((b, k) => b.style.setProperty('--p', k < i ? '100%' : '0%'));
+    if (!c.dur && i > 0) pausar(true);
+  }
+  function tocar() { tocando = true; $('aPlay').textContent = '❚❚ Pausar'; if (pausaEm) { capT0 += performance.now() - pausaEm; pausaEm = 0; } if (!CAP[capI].dur) irCap(capI + 1); }
+  function pausar(fim) { tocando = false; pausaEm = fim ? 0 : performance.now(); $('aPlay').textContent = '▶ Reproduzir'; }
+  $('aPlay').addEventListener('click', () => (tocando ? pausar() : tocar()));
+  $('aPrev').addEventListener('click', () => irCap(capI - 1));
+  $('aNext').addEventListener('click', () => irCap(capI + 1));
+  $('capIniciar').addEventListener('click', () => { irCap(1); tocar(); });
+  $('capExplorar').addEventListener('click', () => modoApr(false));
+  $('fimRever').addEventListener('click', () => { irCap(1); tocar(); });
+  function modoApr(on) {
+    document.body.classList.toggle('apr', on); $('btModo').textContent = on ? 'Explorar livre' : 'Apresentação';
+    if (on) irCap(capI); else { pausar(true); document.querySelectorAll('.ov').forEach(o => { o.hidden = true; }); rotaG.visible = false; luzCena(false); coresRib(null); tela(-1); mostrar(ETAPAS.length - 1); vista('geral'); }
+    requestAnimationFrame(ajustar);
+  }
+  $('btModo').addEventListener('click', () => modoApr(!document.body.classList.contains('apr')));
+  $('btTela').addEventListener('click', () => { try { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(() => {}); } catch (e) {} });
+  document.addEventListener('keydown', e => {
+    if (!document.body.classList.contains('apr') || e.target.closest('input, textarea')) return;
+    if (e.key === 'ArrowRight') { if (CAP[capI].id === 'gal') galIr(galAt() + 1); else irCap(capI + 1); }
+    if (e.key === 'ArrowLeft') { if (CAP[capI].id === 'gal') galIr(galAt() - 1); else irCap(capI - 1); }
+    if (e.key === ' ') { e.preventDefault(); tocando ? pausar() : tocar(); }
+  });
+  controls.addEventListener('start', () => { if (document.body.classList.contains('apr') && tocando) pausar(); });
+  let telaK = -2, obraK = -1, galK = -1;
+  function aprTick() {
+    if (!document.body.classList.contains('apr')) return;
+    const c = CAP[capI], agora = tocando ? performance.now() : (pausaEm || performance.now()), t = (agora - capT0) / 1000;
+    if (c.dur) { const p = Math.min(1, t * 1000 / c.dur); const seg = aProg.children[capI]; if (seg) seg.style.setProperty('--p', (p * 100).toFixed(1) + '%'); if (tocando && p >= 1) irCap(capI + 1); }
+    if (c.cores) coresRib(t);
+    if (c.telao) { const k = Math.floor(t / 3.6) % 3; if (k !== telaK) { telaK = k; tela(k); } } else telaK = -2;
+    if (c.obra) { const k = Math.min(ETAPAS.length - 1, Math.floor(t / 1.8)); if (k !== obraK) { obraK = k; mostrar(k); } } else obraK = -1;
+    if (c.rota) { const f = (performance.now() / 7000) % 1, p = rCurva.getPointAt(f); rMarc.position.copy(p); rHalo.position.copy(p); rHalo.scale.setScalar(1 + 0.25 * Math.sin(performance.now() / 220)); }
+    if (c.id === 'desafio' && !adTocado) { const v = 50 + 34 * Math.sin(t * 0.9); adRange.value = v; adX(v.toFixed(1)); }
+    if (c.id === 'gal' && tocando) { const k = Math.floor(t / 3.4); if (k !== galK && k > 0) { galK = k; if (galAt() < galN() - 1) galIr(galAt() + 1); } } else if (c.id !== 'gal') galK = -1;
+  }
+  window.__apr = { irCap, modoApr, tocar, pausar };
   window.__maquete = { mostrar, som: () => btSom.click(), vista, rebater: v => { alvoReb = v; rebatido = v; posAssentos(v); }, cortar: () => btCorte.click(), separar: () => btSep.click(), medidas: () => btMed.click(), luz: () => btLuz.click(), card: abrirCard, semIntro: () => document.body.classList.remove('intro') };
+  if (document.body.classList.contains('apr')) irCap(0);
   (function loop() {
     if (Math.abs(rebatido - alvoReb) > 0.001) { rebatido += (alvoReb - rebatido) * 0.12; posAssentos(rebatido); }
     if (Math.abs(separar - alvoSep) > 0.001) { separar += (alvoSep - separar) * 0.08; SEP.forEach(([g, dy]) => { E[g].position.y = dy * separar; }); }
-    if (vooP) { camera.position.lerp(vooP, 0.06); controls.target.lerp(vooT, 0.06); if (camera.position.distanceTo(vooP) < 0.02) vooP = null; }
+    const tNow = performance.now(), dtV = Math.min(0.1, (tNow - (window.__tPrev || tNow)) / 1000); window.__tPrev = tNow; const kV = 1 - Math.exp(-dtV * 3.2);
+    if (vooP) { camera.position.lerp(vooP, kV); controls.target.lerp(vooT, kV); if (camera.position.distanceTo(vooP) < 0.02) vooP = null; }
     HS.forEach(h => { if (h.l !== etapa || document.body.classList.contains('limpo')) { h.el.hidden = true; return; } const dy = h.l >= 2 && h.l <= 5 ? (SEP.find(q => q[0] === h.l) || [0, 0])[1] * separar : 0; projetar(h.p, h.el, dy); });
     MED.forEach(m => { if (!medidas) { m.el.hidden = true; return; } projetar(m.p, m.el); });
     somG.visible = somOn && etapa >= 7;
     if (somG.visible) { const tt = performance.now() / 2600; ONDAS.forEach(o => { const f = (tt + o.f) % 1, d = 0.06 + f * 0.94; o.anel.position.z = d * o.L; o.anel.scale.set(o.rH * d, o.rV * d, 1); o.anel.material.opacity = 0.85 * (1 - f); }); }
     forro.visible = camera.position.y < PE - 0.05;   // vista de fora, por cima: tira o forro para mostrar o interior
-    controls.update(); renderer.render(scene, camera); requestAnimationFrame(loop);
+    aprTick(); controls.update(); renderer.render(scene, camera); requestAnimationFrame(loop);
   })();
 })();
 </script>
