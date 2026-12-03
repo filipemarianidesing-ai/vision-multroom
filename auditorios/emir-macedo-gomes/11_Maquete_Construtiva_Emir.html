@@ -71,20 +71,102 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
 #legSom span { display: flex; gap: 8px; align-items: flex-start; }
 #legSom i { flex: none; width: 12px; height: 12px; border-radius: 3px; margin-top: 3px; }
 @media (max-width: 700px) { #legSom { top: calc(228px + env(safe-area-inset-top, 0px)); right: max(12px, env(safe-area-inset-right, 0px)); max-width: 240px; font-size: 12px; padding: 8px 10px; gap: 4px; } }
-/* imagem limpa: ao girar, tudo sai; descrições aparecem por alguns segundos a cada troca e somem */
-.painel, .etapas, #hsCamada, #card, #legSom, #btAbrir { transition: opacity .35s ease; }
-body.girando .painel, body.girando .etapas, body.girando #hsCamada, body.girando #card, body.girando #legSom, body.girando #btAbrir { opacity: 0; pointer-events: none; }
-#legEtapa, #detalhes { transition: opacity .5s ease, max-height .5s ease, margin .5s ease; max-height: 60vh; }
-body.calado #legEtapa { opacity: 0; max-height: 0; min-height: 0; overflow: hidden; margin: -4px 0; }
-body.calado .painel.aberto #detalhes { opacity: 0; max-height: 0; overflow: hidden; }
-body.calado #card, body.calado #legSom { opacity: 0; pointer-events: none; }
-@media (prefers-reduced-motion: reduce) { .painel, .etapas, #hsCamada, #card, #legSom, #legEtapa, #detalhes { transition: none; } }
+/* Layout de apresentação: a imagem 3D ocupa a área de cima inteira; legenda e controles ficam numa faixa própria embaixo,
+   fora da imagem (nada flutua sobre a maquete). A especificação abre numa coluna à direita, que empurra a imagem. */
+#app { position: fixed; inset: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: minmax(0, 1fr) auto; }
+#palco3d { position: relative; grid-column: 1; grid-row: 1; min-height: 0; overflow: hidden; }
+#cena { position: absolute; inset: 0; }
+#app #detalhes { grid-column: 2; grid-row: 1 / span 2; width: 340px; box-sizing: border-box; overflow-y: auto; display: flex; flex-direction: column; gap: 10px;
+  background: #121A28; border-left: 1px solid var(--line); padding: calc(14px + env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) 16px 16px; }
+#app #detalhes h1 { font-size: 24px; }
+#detalhes .topo button { padding: 2px 9px; }
+#barra { grid-column: 1; grid-row: 2; display: grid; gap: 8px; background: #0B1019; border-top: 1px solid var(--line); min-width: 0;
+  padding: 10px max(16px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+.leg { display: flex; gap: 20px; align-items: flex-start; min-height: 44px; }
+.legTxt { flex: 1; min-width: 0; }
+.kicker { display: block; font: 600 12px var(--f-ui); letter-spacing: .1em; text-transform: uppercase; color: var(--ouro); }
+#barra #legEtapa { font-size: 16px; line-height: 1.35; margin: 2px 0 0; min-height: 0; color: var(--fg); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; max-width: 110ch; }
+#legSomBox { flex: none; max-width: 46%; }
+#legSomBox #legSom { position: static; display: flex; flex-wrap: wrap; gap: 4px 14px; max-width: none; padding: 0; background: none; border: 0; box-shadow: none; font-size: 13px; color: var(--muted); }
+#legSomBox #legSom b { width: 100%; color: var(--fg); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+.ctl { display: flex; gap: 12px; align-items: center; min-width: 0; }
+.ctl .trilho { flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: thin; }
+.ctl .trilho button { font-size: 14px; padding: 6px 10px; }
+.menus { display: flex; gap: 6px; flex: none; align-items: center; }
+.menus > button, .mwrap > button { font-size: 14px; padding: 6px 11px; }
+.mwrap { position: relative; }
+.menu { position: absolute; bottom: calc(100% + 10px); right: 0; z-index: 20; width: max-content; max-width: min(440px, calc(100vw - 32px)); box-sizing: border-box;
+  background: #172133; border: 1px solid var(--line); border-radius: 10px; padding: 10px; box-shadow: 0 10px 30px rgba(0,0,0,.45); }
+.menu .grupo { display: flex; flex-wrap: wrap; gap: 6px; }
+#app #btAbrir { position: absolute; top: auto; left: auto; right: max(12px, env(safe-area-inset-right, 0px)); bottom: calc(12px + env(safe-area-inset-bottom, 0px)); }
+body.limpo #barra, body.limpo #detalhes { display: none !important; }
+body.intro #barra { display: none; }
+#hsCamada { transition: opacity .3s ease; }
+body.girando #hsCamada { opacity: 0; pointer-events: none; }
+.hs { width: 24px; height: 24px; margin: -12px 0 0 -12px; font-size: 12px; }
+@media (max-width: 760px) {
+  .leg { flex-direction: column; gap: 6px; min-height: 0; }
+  #legSomBox { max-width: none; }
+  #barra #legEtapa { font-size: 14px; }
+  .ctl { flex-wrap: wrap; gap: 8px; }
+  .ctl .trilho { flex: 1 0 100%; }
+  .menus { flex-wrap: wrap; }
+  #barra { position: relative; }
+  .mwrap { position: static; }
+  .menu { left: max(12px, env(safe-area-inset-left, 0px)); right: max(12px, env(safe-area-inset-right, 0px)); bottom: calc(100% + 8px); width: auto; max-width: none; }
+  #app #detalhes { position: fixed; left: 0; right: 0; bottom: 0; top: auto; width: auto; max-height: 62%; z-index: 30; border-left: 0; border-top: 1px solid var(--line); border-radius: 14px 14px 0 0;
+    padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); padding-left: max(16px, env(safe-area-inset-left, 0px)); }
+}
+@media (prefers-reduced-motion: reduce) { #hsCamada { transition: none; } }
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;500;600&display=swap">
 
-<div id="cena" aria-label="Maquete construtiva 3D do auditório"></div>
-<button id="btAbrir" aria-label="Mostrar painéis">☰ Painel</button>
-<div id="hsCamada" aria-label="Pontos de detalhe"></div>
+<div id="app">
+  <div id="palco3d">
+    <div id="cena" aria-label="Maquete construtiva 3D do auditório"></div>
+    <div id="hsCamada" aria-label="Pontos de detalhe"></div>
+    <button id="btAbrir" aria-label="Mostrar a barra de legenda e controles">☰ Legenda</button>
+  </div>
+  <aside id="detalhes" hidden aria-label="Especificação da etapa">
+    <div class="topo"><span class="selo">Simulação de pré-projeto</span><button id="btDetFechar" aria-label="Fechar detalhes">×</button></div>
+    <h1>Auditório Emir de Macedo Gomes · maquete construtiva</h1>
+    <div class="rotulo">Especificação desta etapa</div>
+    <div class="spec" id="spec"></div>
+    <p class="nota">Pré-dimensionamento para apresentação. Perfis, cargas e fixações são validados pelo engenheiro estrutural com ART (NBR 6120, NBR 8800, NBR 14762). Alturas estimadas pelas fotos da vistoria (pé-direito ≈ 6,5 m), a confirmar com trena a laser.</p>
+  </aside>
+  <footer id="barra" aria-label="Legenda e controles">
+    <div class="leg">
+      <div class="legTxt"><span class="kicker" id="kicker"></span><p id="legEtapa"></p></div>
+      <div id="legSomBox"></div>
+    </div>
+    <div class="ctl">
+      <div class="trilho" id="trilho" aria-label="Etapas da obra"></div>
+      <div class="menus">
+        <div class="mwrap"><button id="btVistas" aria-expanded="false" aria-controls="mVistas">Vistas ▴</button><div class="menu" id="mVistas" hidden><div class="grupo" id="vistas">
+    <button data-v="geral" class="ativo">Geral</button>
+    <button data-v="estrutura">Estrutura</button>
+    <button data-v="poltronas">Poltronas</button>
+    <button data-v="difusor">Difusores</button>
+    <button data-v="fundo">Da última fileira</button>
+    <button data-v="portas">Portas do fundo</button>
+    <button data-v="frente">Portas da frente</button>
+    <button data-v="formatura">Entrada da formatura</button>
+  </div></div></div>
+        <div class="mwrap"><button id="btFerr" aria-expanded="false" aria-controls="mFerr">Recursos ▴</button><div class="menu" id="mFerr" hidden><div class="grupo">
+    <button id="btRebater" aria-pressed="false">Rebater assentos</button>
+    <button id="btCorte" aria-pressed="false">Corte na arquibancada</button>
+    <button id="btSeparar" aria-pressed="false">Separar camadas</button>
+    <button id="btMedidas" aria-pressed="false">Medidas</button>
+    <button id="btLuz" aria-pressed="false">Luz: degraus</button>
+    <button id="btSom" aria-pressed="false">Caminho do som</button>
+  </div></div></div>
+        <button id="btPlay">▶ Apresentar</button>
+        <button id="btDet" aria-expanded="false" aria-controls="detalhes">Detalhes</button>
+        <button id="btFechar" title="Só a imagem" aria-label="Esconder a barra e mostrar só a maquete">⛶</button>
+      </div>
+    </div>
+  </footer>
+</div>
 <div id="card" hidden><button id="cardFechar" aria-label="Fechar">×</button><h3 id="cardT"></h3><p id="cardD"></p></div>
 <div id="intro">
   <div class="caixa">
@@ -97,45 +179,6 @@ body.calado #card, body.calado #legSom { opacity: 0; pointer-events: none; }
   </div>
 </div>
 
-<div class="painel" id="painel">
-  <div class="topo">
-    <span class="selo">Simulação de pré-projeto</span>
-    <div class="acoes">
-      <button id="btDet" aria-expanded="false" aria-controls="detalhes">Detalhes ▴</button>
-      <button id="btFechar" title="Esconder painéis" aria-label="Esconder painéis e mostrar só a maquete">✕</button>
-    </div>
-  </div>
-  <h1>Auditório Emir de Macedo Gomes · maquete construtiva</h1>
-  <div class="grupo" id="vistas">
-    <button data-v="geral" class="ativo">Geral</button>
-    <button data-v="estrutura">Estrutura</button>
-    <button data-v="poltronas">Poltronas</button>
-    <button data-v="difusor">Difusores</button>
-    <button data-v="fundo">Da última fileira</button>
-    <button data-v="portas">Portas do fundo</button>
-    <button data-v="frente">Portas da frente</button>
-    <button data-v="formatura">Entrada da formatura</button>
-  </div>
-  <div id="detalhes">
-    <div class="rotulo">Especificação desta etapa</div>
-    <div class="spec" id="spec"></div>
-    <p class="nota">Pré-dimensionamento para apresentação. Perfis, cargas e fixações são validados pelo engenheiro estrutural com ART (NBR 6120, NBR 8800, NBR 14762). Alturas estimadas pelas fotos da vistoria (pé-direito ≈ 6,5 m), a confirmar com trena a laser.</p>
-  </div>
-</div>
-
-<div class="etapas" aria-label="Etapas da obra">
-  <div class="trilho" id="trilho"></div>
-  <p id="legEtapa"></p>
-  <div class="controles">
-    <button id="btRebater" aria-pressed="false">Rebater assentos</button>
-    <button id="btCorte" aria-pressed="false">Corte na arquibancada</button>
-    <button id="btPlay">▶ Apresentar</button>
-    <button id="btSeparar" aria-pressed="false">Separar camadas</button>
-    <button id="btMedidas" aria-pressed="false">Medidas</button>
-    <button id="btLuz" aria-pressed="false">Luz: degraus</button>
-    <button id="btSom" aria-pressed="false">Caminho do som</button>
-  </div>
-</div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
@@ -628,7 +671,8 @@ body.calado #card, body.calado #legSom { opacity: 0; pointer-events: none; }
     E.forEach((g, k) => { g.visible = k <= i; });
     existentePiso.visible = i < 4;
     trilho.querySelectorAll('button').forEach(b => b.classList.toggle('ativo', +b.dataset.e === i));
-    document.getElementById('legEtapa').innerHTML = ETAPAS[i].t;
+    document.getElementById('kicker').textContent = i === 0 ? 'Hoje · como está' : `Etapa ${i} · ${ETAPAS[i].n}`;
+    document.getElementById('legEtapa').innerHTML = ETAPAS[i].t.replace(/^<strong>[^<]*<\/strong>\s*/, '');
     document.getElementById('spec').innerHTML = `<b>${ETAPAS[i].n}</b>${ETAPAS[i].s}`;
     avisar();
   }
@@ -665,10 +709,20 @@ body.calado #card, body.calado #legSom { opacity: 0; pointer-events: none; }
     avisar();
   }
   document.getElementById('vistas').addEventListener('click', e => { if (e.target.dataset.v) vista(e.target.dataset.v); });
-  const painelEl = document.getElementById('painel'), btDet = document.getElementById('btDet');
-  function abrir(on) { painelEl.classList.toggle('aberto', on); btDet.setAttribute('aria-expanded', on); btDet.textContent = on ? 'Ocultar ▾' : 'Detalhes ▴'; }
-  abrir(window.innerWidth > 1100);
-  btDet.addEventListener('click', () => abrir(!painelEl.classList.contains('aberto')));
+  const detEl = document.getElementById('detalhes'), btDet = document.getElementById('btDet');
+  function abrir(on) { detEl.hidden = !on; btDet.setAttribute('aria-expanded', on); btDet.classList.toggle('ativo', on); }
+  abrir(false);
+  btDet.addEventListener('click', () => abrir(detEl.hidden));
+  document.getElementById('btDetFechar').addEventListener('click', () => abrir(false));
+  // menus que abrem para cima (Vistas, Recursos): fecham ao escolher ou ao clicar fora
+  function menu(bt, m) {
+    bt.addEventListener('click', e => { e.stopPropagation(); const on = m.hidden; document.querySelectorAll('.menu').forEach(x => { x.hidden = true; }); document.querySelectorAll('.mwrap > button').forEach(b => b.setAttribute('aria-expanded', 'false')); m.hidden = !on; bt.setAttribute('aria-expanded', on); });
+    m.addEventListener('click', e => { if (e.target.closest('button')) setTimeout(() => { m.hidden = true; bt.setAttribute('aria-expanded', 'false'); }, 120); });
+  }
+  menu(document.getElementById('btVistas'), document.getElementById('mVistas'));
+  menu(document.getElementById('btFerr'), document.getElementById('mFerr'));
+  document.addEventListener('click', e => { if (!e.target.closest('.mwrap')) document.querySelectorAll('.menu').forEach(x => { x.hidden = true; }); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelectorAll('.menu').forEach(x => { x.hidden = true; }); });
   document.getElementById('btFechar').addEventListener('click', () => document.body.classList.add('limpo'));
   document.getElementById('btAbrir').addEventListener('click', () => document.body.classList.remove('limpo'));
   // estado inicial pela âncora: #etapa-N ou #vista
@@ -677,7 +731,8 @@ body.calado #card, body.calado #legSom { opacity: 0; pointer-events: none; }
   mostrar(mE ? Math.min(+mE[1], ETAPAS.length - 1) : ETAPAS.length - 1);
   vista(VISTAS[h] ? h : 'geral');
   window.addEventListener('hashchange', () => { const k = location.hash.replace('#', ''); const m2 = k.match(/^etapa-(\d)$/); if (m2) mostrar(+m2[1]); if (VISTAS[k]) vista(k); });
-  window.addEventListener('resize', () => { camera.aspect = el.clientWidth / el.clientHeight; camera.updateProjectionMatrix(); renderer.setSize(el.clientWidth, el.clientHeight); });
+  const ajustar = () => { if (!el.clientWidth || !el.clientHeight) return; camera.aspect = el.clientWidth / el.clientHeight; camera.updateProjectionMatrix(); renderer.setSize(el.clientWidth, el.clientHeight); };
+  window.addEventListener('resize', ajustar); if (window.ResizeObserver) new ResizeObserver(ajustar).observe(el);
   // ---------- pontos dourados
   const HS = [
     { l: 1, p: [-2.5, 0.40, 13.75], t: 'Cantoneira de aço L 40 mm', d: 'Perfis de aço em L formam as vigas e os pés de cada nível. É a parte que sustenta o peso da plateia.' },
@@ -713,7 +768,7 @@ body.calado #card, body.calado #legSom { opacity: 0; pointer-events: none; }
   const camHS = document.getElementById('hsCamada');
   HS.forEach((h, i) => { const b = document.createElement('button'); b.className = 'hs'; b.hidden = true; b.setAttribute('aria-label', h.t); b.addEventListener('click', () => abrirCard(i)); camHS.appendChild(b); h.el = b; });
   const card = document.getElementById('card');
-  function abrirCard(i) { document.getElementById('cardT').textContent = HS[i].t; document.getElementById('cardD').textContent = HS[i].d; card.hidden = false; avisar(7000); }
+  function abrirCard(i) { document.getElementById('cardT').textContent = HS[i].t; document.getElementById('cardD').textContent = HS[i].d; document.getElementById('kicker').textContent = HS[i].t; document.getElementById('legEtapa').textContent = HS[i].d; }
   document.getElementById('cardFechar').addEventListener('click', () => { card.hidden = true; });
   // ---------- medidas
   const MED = [
@@ -765,7 +820,7 @@ body.calado #card, body.calado #legSom { opacity: 0; pointer-events: none; }
   const btSom = document.getElementById('btSom');
   const legSom = document.createElement('div'); legSom.id = 'legSom'; legSom.hidden = true;
   legSom.innerHTML = '<b>Caminho do som</b><span><i style="background:#F2A541"></i>Colunas de voz principais: da 1ª fileira até o meio</span><span><i style="background:#3FC1E8"></i>Colunas de delay (≈ 30 ms): do meio até o fundo</span><span><i style="background:#B07CFF"></i>Subwoofers 18": graves para toda a plateia</span>';
-  document.body.appendChild(legSom);
+  document.getElementById('legSomBox').appendChild(legSom);
   btSom.addEventListener('click', () => {
     somOn = !somOn; btSom.classList.toggle('ativo', somOn); btSom.setAttribute('aria-pressed', somOn); legSom.hidden = !somOn; avisar(8000);
     if (somOn && etapa < 7) mostrar(7);
