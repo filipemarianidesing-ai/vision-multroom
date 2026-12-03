@@ -486,20 +486,23 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     const nf = Math.round(L / 1.6); for (let i = 0; i < nf; i++) caixa(0.22, 0.3, 0.3, -L / 2 + L * (i + 0.5) / nf, y - 0.2, z, mRefl, g7);
   });
   caixa(2.0, 0.85, 0.7, XA + passo * 1.5, 0.62 + 0.425, 16.25, mat(0x1E2633), g7);
-  const ANG = [10, 11, 13, 15, 18, 21, 26, 32];
-  const mCx = mat(0x1B1E24, { roughness: 0.5, metalness: 0.2 }), mGr = mat(0x4FB3FF, { emissive: 0x0d3a66 });
+  // sonorização: colunas de voz presas nas paredes (substituem o Line Bonsai suspenso)
+  const mCx = mat(0x1B1E24, { roughness: 0.5, metalness: 0.2 }), mGr = mat(0x2A2F38, { roughness: 0.9 });
+  function colunaVoz(x, y, z, h, yawDeg, tiltDeg, w) {
+    const grp = new THREE.Group(); grp.position.set(x, y, z); grp.rotation.order = 'YXZ';
+    grp.rotation.y = THREE.MathUtils.degToRad(yawDeg); grp.rotation.x = THREE.MathUtils.degToRad(tiltDeg); g7.add(grp);
+    const cx = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.13), mCx); grp.add(cx);
+    const gr = new THREE.Mesh(new THREE.PlaneGeometry(w - 0.02, h - 0.04), mGr); gr.position.z = 0.066; grp.add(gr);
+    caixa(0.06, 0.06, 0.16, x, y + h / 2 - 0.1, z, mat(0x6B7280, { metalness: 0.7 }), g7);   // suporte de parede
+    return grp;
+  }
+  function zzX(zz, z) { for (let i = 0; i < zz.length - 1; i++) { const [x0, y0] = zz[i], [x1, y1] = zz[i + 1]; if ((z - y0) * (z - y1) <= 0 && Math.abs(y1 - y0) > 0.05) return x0 + (x1 - x0) * (z - y0) / (y1 - y0); } return zz[0][0]; }
   [-1, 1].forEach(s => {
-    const grp = new THREE.Group(); grp.position.set(s * 5.2, 5.0, -0.4); grp.rotation.y = -s * THREE.MathUtils.degToRad(18); g7.add(grp);
-    caixa(0.6, 0.05, 0.42, 0, 0.04, 0.05, mat(0x6B7280, { metalness: 0.7 }), grp);
-    let topo = new THREE.Vector3();
-    ANG.forEach(a => {
-      const r = THREE.MathUtils.degToRad(a), up = new THREE.Vector3(0, Math.cos(r), Math.sin(r));
-      const c = topo.clone().addScaledVector(up, -0.085);
-      const b = new THREE.Mesh(new THREE.BoxGeometry(0.45, 0.163, 0.32), mCx); b.position.copy(c); b.rotation.x = r; grp.add(b);
-      const gg = new THREE.Mesh(new THREE.PlaneGeometry(0.41, 0.13), mGr); gg.position.z = 0.162; b.add(gg);
-      topo.addScaledVector(up, -0.17);
-    });
-    [-0.25, 0.25].forEach(dx => { const p = new THREE.Vector3(s * 5.2 + dx, 5.06, -0.35); g7.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([p, new THREE.Vector3(p.x, PE, p.z)]), new THREE.LineBasicMaterial({ color: 0x9aa7bd }))); });
+    // principais: parede da frente, ao lado da boca de cena, viradas para a plateia
+    colunaVoz(s * 5.0, 3.3, -0.85, 1.4, -s * 15, 6, 0.14);
+    // meio do auditório: nas paredes laterais (acima da marquise), viradas para o fundo da plateia
+    const xw = zzX(s < 0 ? ZZ_E : ZZ_D, 8.5) - s * 0.1;
+    colunaVoz(xw, 3.9, 8.5, 0.9, s < 0 ? 90 - 55 : -90 + 55, 10, 0.11);
     const sub = caixa(0.56, 0.70, 0.75, s * 3.6, 0.36, 0.42, mat(0x151719, { roughness: 0.7 }), g7);
     const cone = new THREE.Mesh(new THREE.CircleGeometry(0.22, 32), mat(0x2b2f36)); cone.position.set(0, 0.02, 0.376); sub.add(cone);
   });
@@ -582,7 +585,8 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     { l: 6, p: [-9.05, 2.7, 10.0], t: 'Acima das janelas', d: 'Faixa de placas diamante logo acima das janelas, nas paredes laterais. As janelas continuam livres para ventilação e luz.' },
     { l: 6, p: [0, 4.85, 10.0], t: 'Nuvens acústicas', d: 'Módulos suspensos no teto absorvem o som que bate no forro.' },
     { l: 6, p: [0, 3.2, -6.0], t: 'Cortinas do palco', d: 'Cortina de fundo, pernas e boca de cena em veludo, acompanhando o leque do palco.' },
-    { l: 7, p: [-5.2, 4.4, -0.3], t: 'Line Bonsai suspenso', d: 'Duas colunas de 8 caixas penduradas no teto. Cada caixa aponta para uma faixa da plateia, da 1ª à 15ª fileira.' },
+    { l: 7, p: [-5.0, 3.3, -0.85], t: 'Colunas de voz principais', d: 'Duas colunas de voz presas na parede, ao lado da boca de cena, viradas para a plateia.' },
+    { l: 7, p: [-7.5, 3.9, 8.5], t: 'Colunas de voz do meio', d: 'Duas colunas menores nas paredes laterais, no meio do auditório, reforçando a voz no fundo (com atraso ajustado no processador).' },
     { l: 7, p: [3.6, 0.85, 0.42], t: 'Subwoofer 18"', d: 'Dois subwoofers no chão, junto ao palco: graves para música e formaturas, desligados na palestra.' },
     { l: 7, p: [0, 4.75, -5.95], t: 'Painel de LED 4,00 × 3,00 m', d: 'Na parede do fundo do palco, com duas talhas elétricas que sobem e descem o painel. Libera o palco para apresentações e teatro e facilita a manutenção.' },
     { l: 7, p: [0, 4.75, -1.9], t: 'Varas de luz com DMX', d: 'Refletores LED em varas, com cenas prontas: palestra, cerimônia, apresentação e vídeo.' },
