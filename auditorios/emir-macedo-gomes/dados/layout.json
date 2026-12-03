@@ -1414,39 +1414,40 @@
       0.3
      ],
      "opacidade": 0.16,
-     "espessura": 0.6,
-     "tag": "CORREDOR DO FUNDO +0,20 (rota de fuga mantida)",
-     "tag_desloc": [
-      -250,
-      14
-     ]
+     "espessura": 0.6
     },
     {
-     "tipo": "ret",
+     "tipo": "linha",
      "pts": [
       [
-       -8.94,
+       -6.6,
+       17.02
+      ],
+      [
+       -6.6,
+       17.02
+      ]
+     ],
+     "texto": "CORREDOR DO FUNDO EM RAMPA — SEM DEGRAUS (rota acessível e de fuga)",
+     "espessura": 0.01,
+     "cor": [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "tam": 5.6,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.100000000000001,
        16.72
       ],
       [
-       -7.34,
-       17.62
-      ]
-     ],
-     "cor": "arq",
-     "opacidade": 0.35,
-     "espessura": 0.8
-    },
-    {
-     "tipo": "linha",
-     "pts": [
-      [
-       -7.34,
-       17.02
-      ],
-      [
-       -8.94,
-       17.02
+       -8.100000000000001,
+       18.7
       ]
      ],
      "cor": "arq",
@@ -1456,27 +1457,12 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.34,
-       17.32
+       -0.75,
+       16.72
       ],
       [
-       -8.94,
-       17.32
-      ]
-     ],
-     "cor": "arq",
-     "espessura": 0.6
-    },
-    {
-     "tipo": "linha",
-     "pts": [
-      [
-       -7.34,
-       17.619999999999997
-      ],
-      [
-       -8.94,
-       17.619999999999997
+       -0.75,
+       18.7
       ]
      ],
      "cor": "arq",
@@ -1486,30 +1472,30 @@
      "tipo": "seta",
      "pts": [
       [
-       -8.14,
-       16.8
+       -7.700000000000001,
+       17.95
       ],
       [
-       -8.14,
-       17.55
+       -1.15,
+       17.95
       ]
      ],
      "cor": "arq",
-     "espessura": 1.0
+     "espessura": 1.2
     },
     {
      "tipo": "linha",
      "pts": [
       [
-       -8.89,
-       17.95
+       -5.7250000000000005,
+       18.22
       ],
       [
-       -8.89,
-       17.95
+       -5.7250000000000005,
+       18.22
       ]
      ],
-     "texto": "ESCADA 4 deg. ↓",
+     "texto": "RAMPA 8,3 % — 7,35 m — sobe 0,62",
      "espessura": 0.01,
      "cor": "arq",
      "tam": 5.6,
@@ -1519,7 +1505,25 @@
      "tipo": "linha",
      "pts": [
       [
-       -8.94,
+       -9.05,
+       17.45
+      ],
+      [
+       -9.05,
+       17.45
+      ]
+     ],
+     "texto": "+0,20",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.0,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.3,
        16.72
       ],
       [
@@ -1531,31 +1535,47 @@
      "espessura": 1.6
     },
     {
-     "tipo": "ret",
+     "tipo": "linha",
      "pts": [
       [
-       7.34,
+       -8.100000000000001,
+       16.8
+      ],
+      [
+       -0.75,
+       16.8
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 0.5,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.100000000000001,
+       18.64
+      ],
+      [
+       -0.75,
+       18.64
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 0.5,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       8.100000000000001,
        16.72
       ],
       [
-       8.94,
-       17.62
-      ]
-     ],
-     "cor": "arq",
-     "opacidade": 0.35,
-     "espessura": 0.8
-    },
-    {
-     "tipo": "linha",
-     "pts": [
-      [
-       7.34,
-       17.02
-      ],
-      [
-       8.94,
-       17.02
+       8.100000000000001,
+       18.7
       ]
      ],
      "cor": "arq",
@@ -1565,27 +1585,12 @@
      "tipo": "linha",
      "pts": [
       [
-       7.34,
-       17.32
+       0.75,
+       16.72
       ],
       [
-       8.94,
-       17.32
-      ]
-     ],
-     "cor": "arq",
-     "espessura": 0.6
-    },
-    {
-     "tipo": "linha",
-     "pts": [
-      [
-       7.34,
-       17.619999999999997
-      ],
-      [
-       8.94,
-       17.619999999999997
+       0.75,
+       18.7
       ]
      ],
      "cor": "arq",
@@ -1595,30 +1600,30 @@
      "tipo": "seta",
      "pts": [
       [
-       8.14,
-       16.8
+       7.700000000000001,
+       17.95
       ],
       [
-       8.14,
-       17.55
+       1.15,
+       17.95
       ]
      ],
      "cor": "arq",
-     "espessura": 1.0
+     "espessura": 1.2
     },
     {
      "tipo": "linha",
      "pts": [
       [
-       7.94,
-       17.95
+       3.125000000000001,
+       18.22
       ],
       [
-       7.94,
-       17.95
+       3.125000000000001,
+       18.22
       ]
      ],
-     "texto": "ESCADA 4 deg. ↓",
+     "texto": "RAMPA 8,3 % — 7,35 m — sobe 0,62",
      "espessura": 0.01,
      "cor": "arq",
      "tam": 5.6,
@@ -1628,7 +1633,25 @@
      "tipo": "linha",
      "pts": [
       [
-       8.94,
+       8.45,
+       17.45
+      ],
+      [
+       8.45,
+       17.45
+      ]
+     ],
+     "texto": "+0,20",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.0,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.3,
        16.72
       ],
       [
@@ -1638,6 +1661,56 @@
      ],
      "cor": "arq",
      "espessura": 1.6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       8.100000000000001,
+       16.8
+      ],
+      [
+       0.75,
+       16.8
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 0.5,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       8.100000000000001,
+       18.64
+      ],
+      [
+       0.75,
+       18.64
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 0.5,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -0.3,
+       18.3
+      ],
+      [
+       -0.3,
+       18.3
+      ]
+     ],
+     "texto": "+0,82",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.0,
+     "negrito": true
     },
     {
      "tipo": "ret",
@@ -1845,105 +1918,6 @@
       -80,
       80
      ]
-    },
-    {
-     "tipo": "ret",
-     "pts": [
-      [
-       -0.75,
-       16.72
-      ],
-      [
-       0.75,
-       17.62
-      ]
-     ],
-     "cor": [
-      0.56,
-      0.13,
-      0.21
-     ],
-     "opacidade": 0.45,
-     "espessura": 0.8
-    },
-    {
-     "tipo": "linha",
-     "pts": [
-      [
-       -0.75,
-       17.02
-      ],
-      [
-       0.75,
-       17.02
-      ]
-     ],
-     "cor": [
-      0.56,
-      0.13,
-      0.21
-     ],
-     "espessura": 0.6
-    },
-    {
-     "tipo": "linha",
-     "pts": [
-      [
-       -0.75,
-       17.32
-      ],
-      [
-       0.75,
-       17.32
-      ]
-     ],
-     "cor": [
-      0.56,
-      0.13,
-      0.21
-     ],
-     "espessura": 0.6
-    },
-    {
-     "tipo": "linha",
-     "pts": [
-      [
-       -0.75,
-       17.619999999999997
-      ],
-      [
-       0.75,
-       17.619999999999997
-      ]
-     ],
-     "cor": [
-      0.56,
-      0.13,
-      0.21
-     ],
-     "espessura": 0.6
-    },
-    {
-     "tipo": "linha",
-     "pts": [
-      [
-       -1.1,
-       17.95
-      ],
-      [
-       -1.1,
-       17.95
-      ]
-     ],
-     "texto": "ESCADA CENTRAL 4 deg.",
-     "espessura": 0.01,
-     "cor": [
-      0.56,
-      0.13,
-      0.21
-     ],
-     "tam": 5.6,
-     "negrito": true
     },
     {
      "tipo": "linha",
@@ -2509,7 +2483,7 @@
     [
      "arq",
      "ret",
-     "Patamares das fileiras — tom mais escuro = mais alto. Cotas absolutas F1…F15 (plateia existente +0,20). Escadas de 4 degraus (15,5 × 30 cm) descem da F15 ao corredor do fundo."
+     "Patamares das fileiras — tom mais escuro = mais alto. Cotas absolutas F1…F15 (plateia existente +0,20). Sem escadas no fundo: o corredor do fundo é rampa."
     ],
     [
      [
@@ -2565,14 +2539,14 @@
       0.21
      ],
      "ret",
-     "Corredor central de 1,50 m em rampa (≤ 8 %) e escada central de 4 degraus: entrada dos formandos pela porta do fundo (percurso tracejado em verde)."
+     "Corredor central de 1,50 m em rampa (≤ 8 %), emendado sem degraus no corredor do fundo: entrada dos formandos, inclusive cadeirantes, pela porta do fundo (percurso tracejado em verde)."
     ]
    ],
    "notas": [
     "Perfil B calculado para ver o apresentador a partir de 0,40 m acima do piso do palco com poltronas alternadas (C ≈ 0,06 m). Perfil A (C = 0,08) leva o fundo a +1,28 e exige degraus. Ver corte ARQ-02.",
     "Hoje, com piso plano, da 4ª fileira em diante a cabeça da frente encobre o apresentador da cintura para baixo (C < 0,06 m).",
     "Corredor central (pedido da direção, 24/11/2026): 1,50 m no eixo, em rampa que acompanha as fileiras, com passadeira e LED nas bordas. Mantém 18 poltronas por fileira (2 blocos de 9); as poltronas vão até a linha dos pilares e os corredores laterais ficam com 2,00 m (parede → pilar). Cada poltrona fica a no máximo 4 lugares de um corredor.",
-    "Portas do fundo: o corredor do fundo (1,98 m) continua em +0,20 ligando as duas portas, como no projeto de incêndio. A arquibancada termina na F15 (+0,82) com guarda-corpo de vidro e duas escadas de 4 degraus descem ao corredor junto às portas (solução semelhante à do ABL). Cadeirantes saem pela rampa até a porta da frente. Revisão do PSCIP continua necessária pela mudança de layout.",
+    "Rota sem degraus (aluno cadeirante na formatura): o corredor do fundo (1,98 m) vira rampa. Diante de cada porta do fundo fica um patamar em nível (+0,20, 1,20 m); dali a rampa sobe 0,62 m em 7,35 m (8,3 %) até o patamar central em +0,82, que emenda no topo do corredor central. Corrimão duplo dos dois lados (parede e guarda-corpo). Sem as escadas laterais, o topo dos corredores laterais termina na F15 com guarda-corpo: a saída deles é pelas portas da frente — validar com o CBMES na revisão do PSCIP.",
     "Estrutura da arquibancada: estrutura metálica leve + painéis cimentícios/OSB com lã mineral no vazio (evita efeito tambor) ou alvenaria + laje. Carga de uso conforme NBR 6120 — validar com engenheiro estrutural.",
     "Pé-direito livre sobre a F15 e, principalmente, NAS RAMPAS LATERAIS: elas ficam sob a faixa da parede superior em dente de serra (1,00–1,85 m da parede). Se ali houver forro/viga rebaixado, a elevação de até 0,62 m pode reduzir a altura livre — medir na vistoria (meta ≥ 2,50 m livres).",
     "Contagem gráfica do desenho: 14 fileiras × 18 + 14 poltronas na 1ª fileira = 266 poltronas + 2 espaços P.C.R. Legenda indica 270 lug. — validar lotação aprovada."

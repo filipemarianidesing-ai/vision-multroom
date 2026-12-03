@@ -81,17 +81,21 @@ for i, yf in enumerate(ROW_FRONT):
     arq.append(R(XA, y0, XB, y1, cor="arq", opacidade=op, espessura=0.4))
     arq.append(T(-XB - 0.15, yf + 0.45, f"F{i+1}  +{0.20 + h:.2f}".replace(".", ","), cor="arq", tam=5.6, txt_desloc=[-38, 0]))
 # patamar do fundo
-# corredor do fundo mantido no nível atual (+0,20): liga as 2 portas existentes
-arq.append(R(-XW, 16.72, XW, Y_FUNDO, cor=(0.10, 0.55, 0.30), opacidade=0.16, espessura=0.6, tag="CORREDOR DO FUNDO +0,20 (rota de fuga mantida)", tag_desloc=[-250, 14]))
-# escadas de 4 degraus (espelho 15,5 cm, piso 30 cm) no fim dos corredores laterais
+# corredor do fundo em rampa (sem degraus): patamar em nível +0,20 diante de cada porta do fundo (1,20 m),
+# rampa de 8,3 % subindo até o centro e patamar central em +0,82, no nível do topo do corredor central
+X_PAT = 9.30 - 1.20
+arq.append(R(-XW, 16.72, XW, Y_FUNDO, cor=(0.10, 0.55, 0.30), opacidade=0.16, espessura=0.6))
+arq.append(T(-6.6, 17.02, "CORREDOR DO FUNDO EM RAMPA — SEM DEGRAUS (rota acessível e de fuga)", cor=(0.10, 0.55, 0.30), tam=5.6, negrito=True))
 for s_ in (-1, 1):
-    xa, xb = s_ * (XB + 0.04), s_ * (XB + 1.64)
-    arq.append(R(min(xa, xb), 16.72, max(xa, xb), 17.62, cor="arq", opacidade=0.35, espessura=0.8))
-    for k in range(1, 4):
-        arq.append(L([[xa, 16.72 + 0.30 * k], [xb, 16.72 + 0.30 * k]], cor="arq", espessura=0.6))
-    arq.append(S([s_ * XE, 16.80], [s_ * XE, 17.55], cor="arq", espessura=1.0))
-    arq.append(T(s_ * XE - (0.75 if s_ < 0 else 0.2), 17.95, "ESCADA 4 deg. ↓", cor="arq", tam=5.6, negrito=True))
-    arq.append(L([[s_ * (XB + 1.64), 16.72], [s_ * 9.30, 16.72]], cor="arq", espessura=1.6))  # guarda-corpo no topo da rampa
+    arq.append(L([[s_ * X_PAT, 16.72], [s_ * X_PAT, Y_FUNDO]], cor="arq", espessura=0.6))
+    arq.append(L([[s_ * XA, 16.72], [s_ * XA, Y_FUNDO]], cor="arq", espessura=0.6))
+    arq.append(S([s_ * (X_PAT - 0.4), 17.95], [s_ * (XA + 0.4), 17.95], cor="arq", espessura=1.2))
+    arq.append(T(s_ * (X_PAT + XA) / 2 - 1.3, 18.22, "RAMPA 8,3 % — 7,35 m — sobe 0,62", cor="arq", tam=5.6, negrito=True))
+    arq.append(T(s_ * 8.75 - 0.3, 17.45, "+0,20", cor="arq", tam=5.0, negrito=True))
+    arq.append(L([[s_ * XB, 16.72], [s_ * 9.30, 16.72]], cor="arq", espessura=1.6))  # guarda-corpo no topo da rampa lateral
+    for yy in (16.80, Y_FUNDO - 0.06):
+        arq.append(L([[s_ * X_PAT, yy], [s_ * XA, yy]], cor="arq", espessura=0.5, tracejado=True))  # corrimão duplo dos dois lados
+arq.append(T(-0.3, 18.3, "+0,82", cor="arq", tam=5.0, negrito=True))
 # rampas laterais
 for s in (-1, 1):
     x0, x1 = s * XB, s * XW
@@ -103,14 +107,10 @@ for s in (-1, 1):
 # guarda-corpo na borda do patamar voltada à última fileira (onde houver desnível livre)
 arq.append(L([[-XB, 16.72], [-XA, 16.72]], cor="arq", espessura=1.6))  # guarda-corpo de vidro na borda da F15 (desnível 0,62 m)
 arq.append(L([[XA, 16.72], [XB, 16.72]], cor="arq", espessura=1.6))
-# corredor central de 1,50 m (entrada da formatura) + escada central
+# corredor central de 1,50 m (entrada da formatura), emendado em nível no patamar central do corredor do fundo
 arq.append(R(-XA, 1.72, XA, 16.72, cor=(1, 1, 1), opacidade=0.85, espessura=0.01))
 arq.append(R(-XA, 1.72, XA, 16.72, cor=(0.56, 0.13, 0.21), opacidade=0.30, espessura=0.8, tag="CORREDOR CENTRAL 1,50 m (rampa ≤ 8 %)", tag_desloc=[-80, 80]))
-arq.append(R(-XA, 16.72, XA, 17.62, cor=(0.56, 0.13, 0.21), opacidade=0.45, espessura=0.8))
-for k in range(1, 4):
-    arq.append(L([[-XA, 16.72 + 0.30 * k], [XA, 16.72 + 0.30 * k]], cor=(0.56, 0.13, 0.21), espessura=0.6))
-arq.append(T(-1.1, 17.95, "ESCADA CENTRAL 4 deg.", cor=(0.56, 0.13, 0.21), tam=5.6, negrito=True))
-# percurso da entrada dos formandos: porta do fundo → corredor do fundo → escada central → corredor central
+# percurso da entrada dos formandos (inclusive cadeirante): porta do fundo → rampa do corredor do fundo → corredor central
 arq.append(L([[-8.9, 18.25], [-0.25, 18.25]], cor=(0.10, 0.55, 0.30), espessura=1.6, tracejado=True))
 arq.append(L([[-0.25, 18.25], [-0.25, 17.0]], cor=(0.10, 0.55, 0.30), espessura=1.6, tracejado=True))
 arq.append(S([-0.25, 16.6], [-0.25, 5.0], cor=(0.10, 0.55, 0.30), espessura=1.6, tracejado=True))
@@ -264,7 +264,7 @@ layout = {"pranchas": [
     {"codigo": "ARQ-01", "titulo": "Arquibancada — elevação do piso", "descricao": "Arquitetura: perfil B (rampa acessível), lugares reservados, operação e pontos de compatibilização",
      "itens": arq,
      "legenda": LEG_BASE + [
-        ("arq", "ret", "Patamares das fileiras — tom mais escuro = mais alto. Cotas absolutas F1…F15 (plateia existente +0,20). Escadas de 4 degraus (15,5 × 30 cm) descem da F15 ao corredor do fundo."),
+        ("arq", "ret", "Patamares das fileiras — tom mais escuro = mais alto. Cotas absolutas F1…F15 (plateia existente +0,20). Sem escadas no fundo: o corredor do fundo é rampa."),
         ((0.10, 0.55, 0.30), "ret", "Corredor do fundo mantido em +0,20 e as 2 portas existentes (cantos do fundo): rota de fuga e acesso preservados."),
         ("arq", "trac", "Corredores laterais em rampa (2,00 m, da parede até a linha dos pilares) com corrimão duplo junto à parede (lado das poltronas livre para o acesso às fileiras); inclinação ≤ 8 %; desnível 0,62 m; carpete azul claro e fita LED nas duas bordas."),
         ((0.10, 0.55, 0.30), "ret", "Portas existentes mantidas: 2 na frente (junto ao palco) e 2 no fundo, duplas de 1,60 m, com barra antipânico e placa SAÍDA. Escadas de granito nos dois lados do palco mantidas. Plataforma elevatória da planta (esquerda) não foi vista na vistoria: confirmar."),
@@ -272,14 +272,13 @@ layout = {"pranchas": [
         ((0.0, 0.35, 0.9), "ret", "Espaços P.C.R. propostos (6) + assento de acompanhante ao lado — distribuídos na frente, meio e fundo."),
         ("alerta", "trac", "Espaços P.C.R. do desenho original (2) — insuficientes para 270 lugares (Dec. 5.296/2004 art. 23)."),
                 ("som", "ret", "Posição de operação (FOH) — fileira 15, ao lado do corredor central, no lugar de 3 poltronas."),
-        ((0.56, 0.13, 0.21), "ret", "Corredor central de 1,50 m em rampa (≤ 8 %) e escada central de 4 degraus: entrada dos formandos pela porta do fundo (percurso tracejado em verde)."),
+        ((0.56, 0.13, 0.21), "ret", "Corredor central de 1,50 m em rampa (≤ 8 %), emendado sem degraus no corredor do fundo: entrada dos formandos, inclusive cadeirantes, pela porta do fundo (percurso tracejado em verde)."),
      ],
      "notas": [
         "Perfil B calculado para ver o apresentador a partir de 0,40 m acima do piso do palco com poltronas alternadas (C ≈ 0,06 m). Perfil A (C = 0,08) leva o fundo a +1,28 e exige degraus. Ver corte ARQ-02.",
         "Hoje, com piso plano, da 4ª fileira em diante a cabeça da frente encobre o apresentador da cintura para baixo (C < 0,06 m).",
         "Corredor central (pedido da direção, 24/11/2026): 1,50 m no eixo, em rampa que acompanha as fileiras, com passadeira e LED nas bordas. Mantém 18 poltronas por fileira (2 blocos de 9); as poltronas vão até a linha dos pilares e os corredores laterais ficam com 2,00 m (parede → pilar). Cada poltrona fica a no máximo 4 lugares de um corredor.",
-        "Portas do fundo: o corredor do fundo (1,98 m) continua em +0,20 ligando as duas portas, como no projeto de incêndio. A arquibancada termina na F15 (+0,82) com guarda-corpo de vidro e duas escadas de 4 degraus descem ao corredor junto às portas (solução semelhante à do ABL). Cadeirantes saem pela rampa até a porta da frente. Revisão do PSCIP continua necessária pela mudança de layout.",
-        "Estrutura da arquibancada: estrutura metálica leve + painéis cimentícios/OSB com lã mineral no vazio (evita efeito tambor) ou alvenaria + laje. Carga de uso conforme NBR 6120 — validar com engenheiro estrutural.",
+        "Rota sem degraus (aluno cadeirante na formatura): o corredor do fundo (1,98 m) vira rampa. Diante de cada porta do fundo fica um patamar em nível (+0,20, 1,20 m); dali a rampa sobe 0,62 m em 7,35 m (8,3 %) até o patamar central em +0,82, que emenda no topo do corredor central. Corrimão duplo dos dois lados (parede e guarda-corpo). Sem as escadas laterais, o topo dos corredores laterais termina na F15 com guarda-corpo: a saída deles é pelas portas da frente — validar com o CBMES na revisão do PSCIP.",        "Estrutura da arquibancada: estrutura metálica leve + painéis cimentícios/OSB com lã mineral no vazio (evita efeito tambor) ou alvenaria + laje. Carga de uso conforme NBR 6120 — validar com engenheiro estrutural.",
         "Pé-direito livre sobre a F15 e, principalmente, NAS RAMPAS LATERAIS: elas ficam sob a faixa da parede superior em dente de serra (1,00–1,85 m da parede). Se ali houver forro/viga rebaixado, a elevação de até 0,62 m pode reduzir a altura livre — medir na vistoria (meta ≥ 2,50 m livres).",
         "Contagem gráfica do desenho: 14 fileiras × 18 + 14 poltronas na 1ª fileira = 266 poltronas + 2 espaços P.C.R. Legenda indica 270 lug. — validar lotação aprovada.",
      ]},
@@ -440,10 +439,10 @@ p.texto(Q(-4.8, 5.45), "vara PALCO-1 (atrás da boca de cena)", size=6.5, cor="l
 # porta fundo
 s = pg.new_shape(); s.draw_rect(pymupdf.Rect(Q(17.1, 2.3), Q(18.5, 0))); s.finish(color=(0.10, 0.55, 0.30), width=1.2, dashes="[3 2] 0"); s.commit()
 s = pg.new_shape(); s.draw_line(Q(16.72, 0.62 + 1.10), Q(16.72, 0.62)); s.finish(color=G.hexrgb("arq"), width=2.0); s.commit()
-s = pg.new_shape(); s.draw_polyline([Q(16.72, 0.62), Q(16.72, 0.465), Q(17.02, 0.465), Q(17.02, 0.31), Q(17.32, 0.31), Q(17.32, 0.155), Q(17.62, 0.155), Q(17.62, 0)]); s.finish(color=(0.4, 0.4, 0.4), width=0.8, dashes="[2 2] 0"); s.commit()
+s = pg.new_shape(); s.draw_line(Q(16.72, 0.62), Q(18.70, 0.62)); s.finish(color=(0.4, 0.4, 0.4), width=0.8, dashes="[2 2] 0"); s.commit()   # patamar central do corredor do fundo (+0,82) em projeção
 p.texto(Q(12.6, 2.95), "portas laterais existentes +0,20 (projeção)", size=6.3, cor=(0.10, 0.55, 0.30))
-p.texto(Q(12.6, 2.45), "corredor do fundo mantido +0,20", size=6.3, cor=(0.10, 0.55, 0.30))
-p.texto(Q(11.4, 1.95), "guarda-corpo de vidro 1,10 m + escada 4 deg. (tracejada)", size=6.3, cor="arq")
+p.texto(Q(12.6, 2.45), "corredor do fundo em rampa: +0,20 nas portas → +0,82 no centro", size=6.3, cor=(0.10, 0.55, 0.30))
+p.texto(Q(11.4, 1.95), "guarda-corpo de vidro 1,10 m; sem escadas (rampa no corredor do fundo)", size=6.3, cor="arq")
 # cotas e rótulos
 for i in (0, 3, 7, 11, 14):
     yf = ROW_FRONT[i]
@@ -459,7 +458,7 @@ for i in range(5):
     s = pg.new_shape(); s.draw_rect(pymupdf.Rect(60 + i * SC, 790, 60 + (i + 1) * SC, 793)); s.finish(color=(0, 0, 0), fill=(0, 0, 0) if i % 2 == 0 else (1, 1, 1), width=0.4); s.commit()
 p.texto(pymupdf.Point(60 + 5 * SC + 6, 793), "0–5 m (escala gráfica do corte)", size=6)
 p.texto(pymupdf.Point(50, 80), "CORTE ESQUEMÁTICO — eixo longitudinal do auditório (mesma escala na horizontal e na vertical)", size=10, bold=True)
-p.legenda([("arq", "ret", "Perfil B (recomendado): fileiras 1–3 em +0,20; elevação progressiva até +0,82 na 15ª fileira; rampas laterais ≤ 8 %; corredor do fundo mantido em +0,20 com escadas de 4 degraus."),
+p.legenda([("arq", "ret", "Perfil B (recomendado): fileiras 1–3 em +0,20; elevação progressiva até +0,82 na 15ª fileira; rampas laterais ≤ 8 %; corredor do fundo em rampa (+0,20 nas portas → +0,82 no centro), sem degraus."),
            ((0.5, 0.5, 0.5), "trac", "Perfil A (visibilidade plena, C = 0,08 m): fundo em +1,28; corredores com degraus — não recomendado sem reprojeto de saídas."),
            ("arq", "trac", "Linhas de visão das fileiras 4, 8, 12 e 15 ao ponto focal."),
            ("som", "trac", "Som direto das colunas de voz (frente) e de delay (meio) à plateia elevada — incidência menos rasante sobre as cabeças."),

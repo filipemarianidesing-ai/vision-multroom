@@ -157,7 +157,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
       s: '<ul><li>Lã de rocha 50 mm, 32 kg/m³, sobre o piso existente</li><li>2 eletrodutos Ø 2" (áudio/rede) e 1 Ø 1" (energia) até a FOH</li><li>Caixas de passagem com tampa a cada 6–8 m</li></ul>' },
     { n: 'Deck e madeira', t: '<strong>Etapa 3:</strong> piso fechado em compensado naval 20 mm e espelhos dos degraus em madeira, com LED de balizamento.',
       s: '<ul><li>Compensado naval 20 mm, placas de 1,22 × 2,44 m (base para fixar as poltronas)</li><li>Espelhos dos degraus em madeira: degraus baixos, de até 8 cm</li><li>Perfil de alumínio na borda e fita LED em cada degrau</li></ul>' },
-    { n: 'Carpete e corrimãos', t: '<strong>Etapa 4:</strong> carpete, faixa antiderrapante, corrimãos, guarda-corpo de vidro, escadas para o corredor do fundo e o corredor central de 1,50 m com passadeira e LED para a entrada da formatura.',
+    { n: 'Carpete e corrimãos', t: '<strong>Etapa 4:</strong> carpete, faixa antiderrapante, corrimãos, guarda-corpo de vidro, corredor do fundo em rampa (sem degraus) e o corredor central de 1,50 m com passadeira e LED para a entrada da formatura.',
       s: '<ul><li>Carpete em placas, náilon, tráfego intenso, classe de reação ao fogo exigida pelo CBMES</li><li>Faixa antiderrapante contrastante na borda de cada patamar</li><li>Corrimão duplo em aço inox (0,70 e 0,92 m) nas rampas</li><li>Guarda-corpo de vidro laminado no fundo (NBR 14718)</li></ul>' },
     { n: 'Poltronas', t: '<strong>Etapa 5:</strong> poltronas estofadas com assento rebatível, fixadas no patamar, e 6 espaços para cadeira de rodas. Use “Rebater assentos” para ver a passagem livre.',
       s: '<ul><li>Poltrona estofada, encosto alto, assento rebatível por mola/contrapeso</li><li>Braço compartilhado, prancheta escamoteável opcional</li><li>Fixação no patamar com chumbador</li><li>6 espaços P.C.R. + 6 assentos reservados (Dec. 5.296/2004)</li></ul>' },
@@ -316,9 +316,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   instancias(Lgeo, mAco, pilaretes.map(([x, y, z, a, b, c, sx, sy]) => [x, y, z, Math.PI / 2, 0, 0, 1, 1, sy]), g1);
   instancias(new THREE.BoxGeometry(0.15, 0.012, 0.15), mAcoEsc, bases, g1);
   // patamar do fundo
-  const escV = [];
-  [-1, 1].forEach(s => [0.465, 0.31, 0.155].forEach((hh, k) => { const z = 16.72 + 0.15 + 0.30 * k; escV.push([s * (XB + 0.09), hh - DECK - 0.03, z, 0, 0, 0, 1, 1, 0.3]); escV.push([s * (XB + 1.59), hh - DECK - 0.03, z, 0, 0, 0, 1, 1, 0.3]); escV.push([s * (XA - 0.05), hh - DECK - 0.03, z, 0, 0, 0, 1, 1, 0.3]); }));
-  instancias(Lgeo, mAco, escV, g1);
+  // sem escadas no fundo: o corredor do fundo é rampa (rota acessível porta do fundo → corredor central)
   // rampas laterais (vigas inclinadas + pilaretes)
   const rampV = [], rampP = [];
   [-1, 1].forEach(s => {
@@ -358,9 +356,15 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   });
   [-1, 1].forEach(s => caixa(BW, 0.62, 0.02, s * BC, 0.31, 16.73, mEsp, g3));
   [-1, 1].forEach(s => {
-    caixa(XW - XB - 1.64, 0.62, 0.02, s * (XB + 1.64 + XW) / 2, 0.31, 16.73, mEsp, g3);
-    [[XE, 1.6], [0, 2 * XA]].forEach(([xc, w]) => [0.465, 0.31, 0.155].forEach((hh, k) => { const z = 16.72 + 0.15 + 0.30 * k, x = xc ? s * xc : 0; if (!xc && s > 0) return; caixa(w, DECK, 0.30, x, hh - DECK / 2, z, mDeck, g3); caixa(w, 0.155, 0.02, x, hh - 0.0775, z + 0.15, mEsp, g3); caixa(w, 0.012, 0.006, x, hh - 0.012, z + 0.155, mLed, g3); }));
+    caixa(XW - XB, 0.62, 0.02, s * (XB + XW) / 2, 0.31, 16.73, mEsp, g3);
+    // (escadas do fundo retiradas: aluno cadeirante entra pelo fundo na formatura)
   });
+  // corredor do fundo em rampa: patamar de 1,20 m em nível (+0,20) diante de cada porta do fundo, rampa de 8,3 % subindo até o centro
+  // e patamar central em +0,82, no nível do topo do corredor central. Sem nenhum degrau entre as portas do fundo e o corredor central.
+  const X_PAT = XW - 1.20, H_TOPO = 0.62;
+  const hFundo = x => { const a = Math.abs(x); return a >= X_PAT ? 0 : a <= XA ? H_TOPO : H_TOPO * (X_PAT - a) / (X_PAT - XA); };
+  const perfilFundo = (dy) => { const sh = new THREE.Shape(); sh.moveTo(-XW + 0.02, 0); sh.lineTo(XW - 0.02, 0); sh.lineTo(XW - 0.02, dy); sh.lineTo(X_PAT, dy); sh.lineTo(XA, H_TOPO + dy); sh.lineTo(-XA, H_TOPO + dy); sh.lineTo(-X_PAT, dy); sh.lineTo(-XW + 0.02, dy); sh.lineTo(-XW + 0.02, 0); return sh; };
+  { const g = new THREE.ExtrudeGeometry(perfilFundo(0.004), { depth: YF - 16.74 - 0.02, bevelEnabled: false }); const m = new THREE.Mesh(g, mDeck); m.position.set(0, 0, 16.74); m.receiveShadow = true; g3.add(m); }
   const rampas = [];
   [-1, 1].forEach(s => { for (let i = 3; i < 15; i++) { const z0 = FR[i] - 0.33, h0 = PERFIL[i - 1] || 0, h1 = PERFIL[i]; rampas.push([s, z0, h0, h1]); } });
   const rampasC = []; for (let i = 3; i < 15; i++) rampasC.push([FR[i] - 0.33, PERFIL[i - 1] || 0, PERFIL[i]]);
@@ -382,10 +386,10 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   const mCarpC = mCarpL;   // corredor central da formatura: mesmo carpete azul claro
   plano(0, (1.72 + FR[3] - 0.33) / 2, 2 * XA, FR[3] - 0.33 - 1.72, 0.014, mCarpC, g4);
   rampasC.forEach(([z0, h0, h1]) => { const L = Math.hypot(1.0, h1 - h0), p = plano(0, z0 + 0.5, 2 * XA, L, Math.max(DECK + 0.004, (h0 + h1) / 2 + 0.006), mCarpC, g4); p.rotation.x = -Math.PI / 2 - Math.atan2(h1 - h0, 1.0); });
-  [0.465, 0.31, 0.155].forEach((hh, k) => plano(0, 16.72 + 0.15 + 0.30 * k, 2 * XA, 0.30, hh + 0.004, mCarpC, g4));
   [-1, 1].forEach(s => { const pts = []; for (let z = 1.75; z <= 16.7; z += 0.2) pts.push(new THREE.Vector3(s * (XA - 0.06), rampaEm(z) + 0.014, z)); g4.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 90, 0.02, 6), mLed)); });
-  plano(0, (16.72 + YF) / 2, 2 * XW, YF - 16.72, 0.016, mCarpL, g4);
-  [-1, 1].forEach(s => [0.465, 0.31, 0.155].forEach((hh, k) => plano(s * XE, 16.72 + 0.15 + 0.30 * k, 1.6, 0.30, hh + 0.004, mCarpL, g4)));
+  { const sh = new THREE.Shape(), d = 0.012, pts = [[-XW + 0.02, 0], [-X_PAT, 0], [-XA, H_TOPO], [XA, H_TOPO], [X_PAT, 0], [XW - 0.02, 0]];
+    pts.forEach(([x, y], k) => k ? sh.lineTo(x, y + 0.004 + d) : sh.moveTo(x, y + 0.004 + d)); pts.slice().reverse().forEach(([x, y]) => sh.lineTo(x, y + 0.004));
+    const m = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: YF - 16.74 - 0.02, bevelEnabled: false }), mCarpL); m.position.set(0, 0, 16.74); m.receiveShadow = true; g4.add(m); }
   [-1, 1].forEach(s => { plano(s * (XB + XW) / 2, (1.72 + 4.72) / 2, XW - XB, 3.0, 0.016, mCarpL, g4); });
   rampas.forEach(([s, z0, h0, h1]) => {
     const L = Math.hypot(1.0, h1 - h0), p = plano(s * (XB + XW) / 2, z0 + 0.5, XW - XB, L, (h0 + h1) / 2 + 0.004, mCarpL, g4);
@@ -404,8 +408,13 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   }));
   const mVidro = new THREE.MeshPhysicalMaterial({ color: 0xBFE3F2, transparent: true, opacity: 0.25, roughness: 0.05, metalness: 0, side: THREE.DoubleSide });
   [-1, 1].forEach(s => { caixa(BW, 1.05, 0.02, s * BC, 0.62 + 0.525, 16.70, mVidro, g4); caixa(BW, 0.04, 0.06, s * BC, 0.62 + 1.07, 16.70, mInox, g4); });
-  [-1, 1].forEach(s => { const wr = XW - XB - 1.64, xr = (XB + 1.64 + XW) / 2; caixa(wr, 1.05, 0.02, s * xr, 0.62 + 0.525, 16.70, mVidro, g4); caixa(wr, 0.04, 0.06, s * xr, 0.62 + 1.07, 16.70, mInox, g4);
-    [XB + 0.06, XB + 1.62, XA - 0.04].forEach(x => { const c = new THREE.CatmullRomCurve3([new THREE.Vector3(s * x, 0.62 + 0.92, 16.6), new THREE.Vector3(s * x, 0.155 + 0.92, 17.6), new THREE.Vector3(s * x, 0.92, 17.9)]); g4.add(new THREE.Mesh(new THREE.TubeGeometry(c, 20, 0.02, 8), mInox)); }); });
+  [-1, 1].forEach(s => { const wr = XW - XB, xr = (XB + XW) / 2; caixa(wr, 1.05, 0.02, s * xr, 0.62 + 0.525, 16.70, mVidro, g4); caixa(wr, 0.04, 0.06, s * xr, 0.62 + 1.07, 16.70, mInox, g4); });
+  // corrimão duplo (0,70 e 0,92 m) dos dois lados da rampa do fundo: na parede do fundo e junto ao guarda-corpo da fileira 15
+  [-1, 1].forEach(s => [YF - 0.06, 16.80].forEach(z => [0.70, 0.92].forEach(hc => {
+    const pts = []; for (let x = XW - 0.25; x >= XA - 0.05; x -= 0.25) pts.push(new THREE.Vector3(s * x, hFundo(x) + hc, z));
+    g4.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 60, 0.02, 8), mInox));
+    for (let x = XW - 0.3; x > XA; x -= 1.5) caixa(0.03, hc, 0.03, s * x, hFundo(x) + hc / 2, z, mInox, g4);
+  })));
 
   // ===================== 5 — poltronas com assento rebatível
   const g5 = E[5];
@@ -666,12 +675,11 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     { l: 4, p: [2.0, 0.34, 12.2], t: 'Carpete', d: 'Carpete em placas, de tráfego intenso, com faixa antiderrapante na borda de cada degrau. Ajuda a acústica.' },
     { l: 4, p: [7.73, 1.20, 10.0], t: 'Corrimão em inox', d: 'Corrimão duplo, a 70 e 92 cm, nos dois lados das rampas.' },
     { l: 4, p: [3.0, 1.30, 16.70], t: 'Guarda-corpo de vidro', d: 'A fileira 15 termina com guarda-corpo de vidro de 1,10 m sobre o corredor do fundo: protege sem tapar a visão.' },
-    { l: 4, p: [0, 0.45, 9.0], t: 'Corredor central da formatura', d: 'Corredor de 1,50 m no meio da plateia, em rampa suave, com passadeira e LED nas bordas. Os formandos entram pela porta do fundo, sobem a escada central e descem por ele até os lugares, chamados um por um.' },
-    { l: 4, p: [0, 0.55, 17.2], t: 'Escada central', d: 'Quatro degraus ligam o corredor do fundo ao topo do corredor central. É o caminho de entrada dos formandos.' },
-    { l: 4, p: [-XE, 0.55, 17.2], t: 'Escada para as portas do fundo', d: 'Duas escadas de 4 degraus (15,5 cm) descem do topo ao corredor do fundo, junto às duas portas existentes. O corredor continua no nível atual e a rota de fuga fica igual.' },
+    { l: 4, p: [0, 0.45, 9.0], t: 'Corredor central da formatura', d: 'Corredor de 1,50 m no meio da plateia, em rampa suave, com passadeira e LED nas bordas. Os formandos entram pela porta do fundo, sobem a rampa do corredor do fundo e descem por ele até os lugares, chamados um por um. Caminho todo sem degraus: o aluno cadeirante faz o mesmo percurso.' },
+    { l: 4, p: [-4.0, 0.75, 17.7], t: 'Corredor do fundo em rampa', d: 'Sem nenhuma escada. Diante de cada porta do fundo fica um patamar em nível; dali o corredor sobe em rampa de 8,3 % até o centro, no nível do topo do corredor central (+0,82). Corrimão duplo dos dois lados. É a entrada da formatura, inclusive para cadeirantes.' },
     { l: 0, p: [-9.0, 1.3, -0.55], t: 'Portas da frente', d: 'Duas portas duplas de saída (2 folhas de 0,80 m = 1,60 m), uma em cada parede lateral, junto ao palco, no nível da plateia. Mantidas, com barra antipânico e placa SAÍDA.' },
     { l: 0, p: [5.25, 0.95, -0.72], t: 'Escadas de granito do palco', d: 'Duas escadas existentes, uma de cada lado do palco: 5 degraus de 30 cm, espelho de ≈ 16,7 cm, largura 1,45 m. Mantidas.' },
-    { l: 0, p: [-9.0, 1.2, 17.8], t: 'Portas do fundo mantidas', d: 'As duas portas nos cantos do fundo continuam no nível atual (+0,20), acessadas pelo corredor do fundo de 1,98 m.' },
+    { l: 0, p: [-9.0, 1.2, 17.8], t: 'Portas do fundo mantidas', d: 'As duas portas nos cantos do fundo continuam no nível atual (+0,20), com patamar em nível de 1,20 m na frente de cada uma; dali o corredor do fundo (1,98 m) sobe em rampa até o centro.' },
     { l: 5, p: [-3.5, 0.95, 9.5], t: 'Poltrona com assento rebatível', d: 'Poltronas estofadas, assento que levanta sozinho e libera a passagem. A escola escolhe a cor e o tecido.' },
     { l: 5, p: [-5.9, 0.35, 11.35], t: 'Espaço para cadeira de rodas', d: 'São 6 espaços com lugar para acompanhante, na frente, no meio e no fundo, com boa visão do palco.' },
     { l: 6, p: [0, 4.5, 18.5], t: 'Difusores na parede do fundo', d: 'Placas retangulares cinza escuro, com facetas em diamante, sobre o forro de madeira cinza claro, do topo da faixa azul até o forro.' },
@@ -694,7 +702,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   // ---------- medidas
   const MED = [
     { p: [0, 0.1, -0.6], t: 'boca 9,00 m' }, { p: [0, 0.1, 19.0], t: 'largura 18,60 m' }, { p: [-9.9, 0.1, 9.0], t: '19,45 m' },
-    { p: [4.5, 1.0, 16.2], t: 'topo +0,82' }, { p: [3.0, 0.3, 17.7], t: 'corredor do fundo +0,20' }, { p: [0, 0.7, 6.0], t: 'corredor central 1,50 m' }, { p: [-8.15, 0.8, 6.0], t: 'lateral 2,00 m (até os pilares)' }, { p: [6.6, 0.25, 3.0], t: 'frente +0,20' }, { p: [-7.8, 1.0, 9.5], t: 'rampa ≤ 8 %' },
+    { p: [4.5, 1.0, 16.2], t: 'topo +0,82' }, { p: [3.0, 0.3, 17.7], t: 'corredor do fundo em rampa +0,20 → +0,82' }, { p: [0, 0.7, 6.0], t: 'corredor central 1,50 m' }, { p: [-8.15, 0.8, 6.0], t: 'lateral 2,00 m (até os pilares)' }, { p: [6.6, 0.25, 3.0], t: 'frente +0,20' }, { p: [-7.8, 1.0, 9.5], t: 'rampa ≤ 8 %' },
     { p: [3.5, 0.55, 10.1], t: 'fileiras a cada 1,00 m' }, { p: [-7.0, 4.0, 1.0], t: 'pé-direito ≈ 6,5 m (estimado)' }, { p: [0, 1.4, -1.2], t: 'palco 1,00 m' },
   ];
   MED.forEach(m => { const d = document.createElement('div'); d.className = 'med'; d.textContent = m.t; d.hidden = true; camHS.appendChild(d); m.el = d; });

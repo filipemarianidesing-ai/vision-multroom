@@ -31,14 +31,14 @@ Apresentação online: https://claude.ai/artifact/9HhEhzUAs88HXJcxnyjDr8 (privad
 - **Luz:** 3 varas só dentro do palco, atrás da boca de cena, e 12 ribaltas RGBW (6 por lado) sobre a marquise, lavando o teto.
 - **Circulação:** todos os corredores (laterais, central, fundo e frente) em carpete azul claro, com fita LED nas duas bordas das rampas; corrimão duplo só junto à parede.
 - **Portas:** 4 portas duplas de 1,60 m mantidas, 2 na frente (junto ao palco) e 2 no fundo; escadas de granito nos dois lados do palco.
-- **Portas do fundo:** corredor do fundo mantido em +0,20 ligando as 2 portas; 2 escadas laterais de 4 degraus descem da fileira 15.
+- **Fundo sem escadas (aluno cadeirante):** o corredor do fundo vira rampa: patamar em nível (+0,20) diante de cada porta, rampa de 8,3 % até o centro em +0,82, emendando no corredor central. Da porta do fundo até a frente não há nenhum degrau. Para subir ao palco, plataforma elevatória (ARQ-09, necessária).
 - **Capacidade (layout atual):** 257 poltronas + 8 espaços para cadeira de rodas = 265 lugares (15 fileiras × 18 posições, menos 3 da operação e 10 posições ocupadas pelos espaços P.C.R.). Opção: as 2 vagas P.C.R. da 1ª fileira voltam a ser 4 poltronas → 261 poltronas + 6 P.C.R. = 267 lugares. Lotação final depende do PSCIP.
-- **Corredor central (formatura):** 1,50 m em rampa com passadeira e LED, escada central de 4 degraus a partir do corredor do fundo; 2 blocos de 9 poltronas por fileira, poltronas até a linha dos pilares, corredores laterais de 2,00 m (parede → pilar).
+- **Corredor central (formatura):** 1,50 m em rampa com passadeira e LED, emendado sem degraus na rampa do corredor do fundo; 2 blocos de 9 poltronas por fileira, poltronas até a linha dos pilares, corredores laterais de 2,00 m (parede → pilar).
 - **LED:** 4,00 × 3,00 m, P2,9, motorizado no fundo do palco; projeção laser ≈ 9.000 lm como alternativa.
 
 ## Decisões em aberto
 1. Essencial ou completo, ou essencial agora e completo por etapas.
-2. Arquibancada: corredor do fundo mantido em +0,20 com as duas portas e 2 escadas de 4 degraus (definido em 20/11/2026); falta a revisão do PSCIP pela mudança de layout.
+2. Arquibancada: corredor do fundo em rampa, sem escadas (definido em 03/12/2026, aluno cadeirante); falta a revisão do PSCIP pela mudança de layout, incluindo os corredores laterais que passam a sair só pela frente.
 3. Painel LED ou projeção.
 4. Reaproveitar ou trocar as poltronas.
 5. Lotação oficial: 266 + 2 P.C.R. no desenho × 270 no rótulo.
