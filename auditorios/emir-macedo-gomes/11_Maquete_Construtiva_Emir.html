@@ -106,7 +106,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   <div id="detalhes">
     <div class="rotulo">Especificação desta etapa</div>
     <div class="spec" id="spec"></div>
-    <p class="nota">Pré-dimensionamento para apresentação. Perfis, cargas e fixações são validados pelo engenheiro estrutural com ART (NBR 6120, NBR 8800, NBR 14762). Pé-direito de 5,5 m é hipótese até a vistoria. Caixas Line Bonsai com medidas ilustrativas.</p>
+    <p class="nota">Pré-dimensionamento para apresentação. Perfis, cargas e fixações são validados pelo engenheiro estrutural com ART (NBR 6120, NBR 8800, NBR 14762). Alturas estimadas pelas fotos da vistoria (pé-direito ≈ 6,5 m), a confirmar com trena a laser.</p>
   </div>
 </div>
 
@@ -154,10 +154,10 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
       s: '<ul><li>Carpete em placas, náilon, tráfego intenso, classe de reação ao fogo exigida pelo CBMES</li><li>Faixa antiderrapante contrastante na borda de cada patamar</li><li>Corrimão duplo em aço inox (0,70 e 0,92 m) nas rampas</li><li>Guarda-corpo de vidro laminado no fundo (NBR 14718)</li></ul>' },
     { n: 'Poltronas', t: '<strong>Etapa 5:</strong> poltronas estofadas com assento rebatível, fixadas no patamar, e 6 espaços para cadeira de rodas. Use “Rebater assentos” para ver a passagem livre.',
       s: '<ul><li>Poltrona estofada, encosto alto, assento rebatível por mola/contrapeso</li><li>Braço compartilhado, prancheta escamoteável opcional</li><li>Fixação no patamar com chumbador</li><li>6 espaços P.C.R. + 6 assentos reservados (Dec. 5.296/2004)</li></ul>' },
-    { n: 'Acústica', t: '<strong>Etapa 6:</strong> difusores em placas retangulares com facetas em diamante de espuma revestida de tecido acústico em todo o perímetro acima das janelas (laterais e fundo), nuvens no teto e cortinas no palco.',
-      s: '<ul><li>Placas difusoras retangulares ≈ 120 × 60 cm, com facetas em diamante, espuma acústica com classe de reação ao fogo exigida pelo CBMES, revestida de tecido acústico</li><li>Em todo o perímetro acima das janelas: paredes laterais (inferior e dente de serra) e parede do fundo, até o forro — ≈ 215 m²</li><li>Nuvens acústicas no teto · cortinas em veludo no palco</li></ul>' },
-    { n: 'Som, LED e luz', t: '<strong>Etapa 7:</strong> Line Bonsai suspenso (2 × 8 caixas), 2 subwoofers 18" no chão, painel LED 4,00 × 3,00 m motorizado no fundo do palco, varas de luz e posição de operação.',
-      s: '<ul><li>Line Bonsai: inclinações 10° a 32° por caixa (pré-ajuste)</li><li>Subwoofers 18" junto ao palco, desligáveis na palestra</li><li>Painel LED 4,00 × 3,00 m (P2,9) na parede do fundo do palco, com 2 talhas elétricas para subir e descer</li><li>Varas de luz LED com controle DMX</li></ul>' },
+    { n: 'Acústica', t: '<strong>Etapa 6:</strong> forro de madeira cinza claro fechando as janelas altas, com difusores retangulares cinza escuro (facetas em diamante) do topo da faixa azul até o forro, nas paredes laterais e no fundo. Cortinas azuis no palco.',
+      s: '<ul><li>Placas difusoras retangulares ≈ 120 × 60 cm, facetas em diamante, espuma acústica revestida de tecido, cinza escuro, com classe de reação ao fogo exigida pelo CBMES</li><li>Forro de madeira revestido, cinza claro, fecha as janelas altas e recebe as placas</li><li>Paredes do dente de serra e parede do fundo, do topo da faixa azul (≈ 3,0 m) até o forro — ≈ 284 m²</li><li>Faixa azul-marinho existente mantida embaixo</li></ul>' },
+    { n: 'Som, LED e luz', t: '<strong>Etapa 7:</strong> 2 colunas de voz na parede junto à boca de cena e 2 colunas no meio do auditório, 2 subwoofers 18" no chão, painel LED 4,00 × 3,00 m motorizado, varas de luz dentro do palco e 12 ribaltas RGBW lavando o teto.',
+      s: '<ul><li>Colunas de voz principais presas na parede, ao lado da boca de cena</li><li>Colunas do meio nas paredes laterais, com atraso ajustado no processador</li><li>Subwoofers 18" junto ao palco, desligáveis na palestra</li><li>Painel LED 4,00 × 3,00 m (P2,9) com 2 talhas elétricas</li><li>Varas de luz LED com DMX dentro do palco, atrás da boca de cena</li><li>12 ribaltas RGBW (6 por lado) na base das janelas, viradas para o teto</li></ul>' },
   ];
   let etapa = ETAPAS.length - 1;
 
@@ -617,16 +617,16 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     { l: 0, p: [-9.0, 1.2, 17.8], t: 'Portas do fundo mantidas', d: 'As duas portas nos cantos do fundo continuam no nível atual (+0,20), acessadas pelo corredor do fundo de 1,98 m.' },
     { l: 5, p: [-3.5, 0.95, 9.5], t: 'Poltrona com assento rebatível', d: 'Poltronas estofadas, assento que levanta sozinho e libera a passagem. A escola escolhe a cor e o tecido.' },
     { l: 5, p: [-5.9, 0.35, 11.35], t: 'Espaço para cadeira de rodas', d: 'São 6 espaços com lugar para acompanhante, na frente, no meio e no fundo, com boa visão do palco.' },
-    { l: 6, p: [0, 3.6, 18.5], t: 'Difusores diamante na parede do fundo', d: 'Placas com facetas em diamante, de espuma revestida de tecido acústico, do topo das janelas até o forro. Espalham e absorvem o som: acabam com o eco que volta ao palco.' },
-    { l: 6, p: [-7.9, 4.2, 4.6], t: 'Difusores no dente de serra', d: 'As paredes superiores em dente de serra recebem as mesmas placas diamante em todas as faces, fechando o ambiente acima das janelas.' },
-    { l: 6, p: [-9.05, 2.7, 10.0], t: 'Acima das janelas', d: 'Faixa de placas diamante logo acima das janelas, nas paredes laterais. As janelas continuam livres para ventilação e luz.' },
-    { l: 6, p: [0, 4.85, 10.0], t: 'Nuvens acústicas', d: 'Módulos suspensos no teto absorvem o som que bate no forro.' },
+    { l: 6, p: [0, 4.5, 18.5], t: 'Difusores na parede do fundo', d: 'Placas retangulares cinza escuro, com facetas em diamante, sobre o forro de madeira cinza claro, do topo da faixa azul até o forro.' },
+    { l: 6, p: [-7.9, 4.6, 4.6], t: 'Janelas fechadas e difusores', d: 'O forro de madeira cinza claro fecha as janelas altas do dente de serra e recebe as placas difusoras cinza escuro.' },
+    { l: 6, p: [-8.6, 2.0, 10.0], t: 'Faixa azul e marquise', d: 'A faixa azul-marinho existente e a marquise branca com luminárias ficam como estão, sobre o corredor lateral.' },
+    { l: 7, p: [-7.6, 4.3, 6.0], t: 'Ribaltas RGBW', d: 'Seis barras de LED RGBW de cada lado, na base das janelas fechadas, lavando parede e teto com a cor da cena.' },
     { l: 6, p: [0, 3.2, -6.0], t: 'Cortinas do palco', d: 'Cortina de fundo, pernas e boca de cena em veludo, acompanhando o leque do palco.' },
     { l: 7, p: [-5.0, 3.3, -0.85], t: 'Colunas de voz principais', d: 'Duas colunas de voz presas na parede, ao lado da boca de cena, viradas para a plateia.' },
     { l: 7, p: [-7.5, 3.9, 8.5], t: 'Colunas de voz do meio', d: 'Duas colunas menores nas paredes laterais, no meio do auditório, reforçando a voz no fundo (com atraso ajustado no processador).' },
     { l: 7, p: [3.6, 0.85, 0.42], t: 'Subwoofer 18"', d: 'Dois subwoofers no chão, junto ao palco: graves para música e formaturas, desligados na palestra.' },
     { l: 7, p: [0, 4.75, -5.95], t: 'Painel de LED 4,00 × 3,00 m', d: 'Na parede do fundo do palco, com duas talhas elétricas que sobem e descem o painel. Libera o palco para apresentações e teatro e facilita a manutenção.' },
-    { l: 7, p: [0, 4.75, -1.9], t: 'Varas de luz com DMX', d: 'Refletores LED em varas, com cenas prontas: palestra, cerimônia, apresentação e vídeo.' },
+    { l: 7, p: [0, 5.0, -3.0], t: 'Varas de luz dentro do palco', d: 'Refletores LED em varas atrás da boca de cena, com cenas prontas: palestra, cerimônia, apresentação e vídeo.' },
     { l: 7, p: [1.8, 1.6, 16.25], t: 'Operação', d: 'Mesa de som, luz e vídeo na fileira 15, ao lado do corredor central, no lugar de 3 poltronas: visão e escuta da plateia, sem ocupar corredores.' },
   ];
   const camHS = document.getElementById('hsCamada');
@@ -638,7 +638,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   const MED = [
     { p: [0, 0.1, -0.6], t: 'boca 9,00 m' }, { p: [0, 0.1, 19.0], t: 'largura 18,60 m' }, { p: [-9.9, 0.1, 9.0], t: '19,45 m' },
     { p: [4.5, 1.0, 16.2], t: 'topo +0,82' }, { p: [3.0, 0.3, 17.7], t: 'corredor do fundo +0,20' }, { p: [0, 0.7, 6.0], t: 'corredor central 1,50 m' }, { p: [-8.15, 0.8, 6.0], t: 'lateral 2,29 m' }, { p: [6.6, 0.25, 3.0], t: 'frente +0,20' }, { p: [-7.8, 1.0, 9.5], t: 'rampa ≤ 8 %' },
-    { p: [3.5, 0.55, 10.1], t: 'fileiras a cada 1,00 m' }, { p: [-7.0, 4.0, 1.0], t: 'pé-direito 5,5 m (hipótese)' }, { p: [0, 1.4, -1.2], t: 'palco 1,00 m' },
+    { p: [3.5, 0.55, 10.1], t: 'fileiras a cada 1,00 m' }, { p: [-7.0, 4.0, 1.0], t: 'pé-direito ≈ 6,5 m (estimado)' }, { p: [0, 1.4, -1.2], t: 'palco 1,00 m' },
   ];
   MED.forEach(m => { const d = document.createElement('div'); d.className = 'med'; d.textContent = m.t; d.hidden = true; camHS.appendChild(d); m.el = d; });
   let medidas = false;
