@@ -1,0 +1,115 @@
+<title>Aprovação Auditório Emir</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: prancha de aprovação — cabeçalho curto, depois uma ficha por imagem (imagem grande + campo de resposta), em sequência numerada. */
+:root {
+  --bg: #F3F4F6; --card: #FFFFFF; --fg: #1B2230; --muted: #5B6578; --line: #D8DCE3;
+  --accent: #C77A1E; --accent-fg: #FFFFFF; --ok: #2F7D4F; --field: #FAFAFB;
+  --f-display: 'Barlow Condensed', 'Arial Narrow', Arial, sans-serif;
+  --f-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11151C; --card: #1A202A; --fg: #E8EBF0; --muted: #9AA4B5; --line: #2C3442;
+  --accent: #E39B42; --accent-fg: #1A1205; --ok: #5DBB83; --field: #141922; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #11151C; --card: #1A202A; --fg: #E8EBF0; --muted: #9AA4B5; --line: #2C3442;
+  --accent: #E39B42; --accent-fg: #1A1205; --ok: #5DBB83; --field: #141922; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--f-body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 1100px; margin: 0 auto; padding-block: 28px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 28px; }
+header { display: grid; gap: 8px; }
+.tag { justify-self: start; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; font-weight: 600;
+  color: var(--accent); border: 1px solid var(--accent); padding: 2px 8px; border-radius: 4px; }
+h1 { font-family: var(--f-display); font-size: clamp(30px, 5vw, 44px); line-height: 1.05; margin: 0; text-wrap: balance; }
+header p { margin: 0; color: var(--muted); max-width: 68ch; }
+.ficha { background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: grid; }
+.ficha figure { margin: 0; position: relative; background: #0E1219; }
+.ficha img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.num { position: absolute; top: 12px; left: 12px; background: var(--accent); color: var(--accent-fg);
+  font-family: var(--f-display); font-weight: 700; font-size: 26px; line-height: 1; padding: 8px 14px; border-radius: 6px; }
+.corpo { padding: 18px 20px 20px; display: grid; gap: 10px; min-width: 0; }
+.corpo h2 { font-family: var(--f-display); font-size: 24px; margin: 0; }
+.corpo .desc { margin: 0; color: var(--muted); }
+label { font-weight: 600; font-size: 14px; }
+textarea { width: 100%; box-sizing: border-box; min-height: 110px; resize: vertical; font: inherit; color: var(--fg);
+  background: var(--field); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+textarea:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+button { font: inherit; font-weight: 600; border: 0; border-radius: 8px; padding: 9px 16px; cursor: pointer;
+  background: var(--accent); color: var(--accent-fg); }
+button:disabled { opacity: .5; cursor: default; }
+.status { font-size: 13px; color: var(--muted); }
+.status.ok { color: var(--ok); }
+.aviso { font-size: 13px; color: var(--muted); }
+@media (min-width: 900px) { .ficha { grid-template-columns: 1.55fr 1fr; } .ficha img { height: 100%; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="tag">Rodada 1 · imagens de estudo</span>
+    <h1>Auditório EEEM Emir de Macedo Gomes — aprovação por imagens</h1>
+    <p>Forro de madeira em cinza claro fechando as janelas e difusores retangulares (120 × 60 cm, facetas em diamante) em cinza escuro. Em cada imagem, escreva o que mudar: aumentar, diminuir, cor, posição, tirar ou acrescentar. As respostas ficam salvas aqui e eu leio para fazer a próxima rodada.</p>
+    <p class="aviso" id="aviso" hidden>Não foi possível conectar ao armazenamento. Você ainda pode escrever, mas copie o texto e me mande pelo chat.</p>
+  </header>
+  <div id="lista" style="display:grid;gap:28px"></div>
+</div>
+
+<script>
+const IMAGENS = [
+  { t: 'Vista geral de cima', d: 'Visão do auditório inteiro, pelo canto do fundo: arquibancada, palco, paredes laterais em dente de serra e parede do fundo.' },
+  { t: 'Da última fileira para o palco', d: 'O que o público vê lá do fundo: palco, painel LED, caixas Line Bonsai e as paredes laterais com os difusores.' },
+  { t: 'Do palco para a plateia', d: 'Quem está no palco vê a plateia, a parede do fundo coberta de difusores e as duas portas do fundo.' },
+  { t: 'Parede lateral e dente de serra', d: 'Detalhe da parede lateral: forro de madeira cinza claro fechando as janelas e as placas cinza escuro por cima.' },
+  { t: 'Canto do fundo e porta', d: 'Encontro da parede lateral com a do fundo, a porta do fundo e a escada lateral.' },
+  { t: 'Diagonal da frente para o fundo', d: 'Vista em diagonal, do canto do palco: mostra a arquibancada subindo e o tratamento de parede em toda a volta.' },
+];
+const COL = 'rodada-1';
+const lista = document.getElementById('lista');
+const campos = [];
+IMAGENS.forEach((im, i) => {
+  const n = i + 1;
+  const art = document.createElement('article'); art.className = 'ficha'; art.id = 'imagem-' + n;
+  art.innerHTML = `<figure><img src="img/r1-imagem-${n}.jpg" alt="Imagem ${n}: ${im.t}" loading="${n > 2 ? 'lazy' : 'eager'}"><span class="num">${n}</span></figure>
+    <div class="corpo"><h2>Imagem ${n} · ${im.t}</h2><p class="desc">${im.d}</p>
+    <label for="resp-${n}">Nesta imagem, mude:</label>
+    <textarea id="resp-${n}" placeholder="Ex.: aumentar os difusores, madeira mais clara, descer as placas até 1,20 m…"></textarea>
+    <div class="acoes"><button type="button" id="salvar-${n}" disabled>Salvar resposta</button><span class="status" id="st-${n}">Conectando…</span></div></div>`;
+  lista.appendChild(art);
+  campos.push({ n, ta: art.querySelector('textarea'), bt: art.querySelector('button'), st: art.querySelector('.status') });
+});
+const geral = document.createElement('article'); geral.className = 'ficha'; geral.style.gridTemplateColumns = '1fr';
+geral.innerHTML = `<div class="corpo"><h2>Observações gerais</h2><p class="desc">O que vale para todas as imagens: cores, materiais, medidas ou qualquer outra ideia.</p>
+  <label for="resp-geral">Observações:</label><textarea id="resp-geral"></textarea>
+  <div class="acoes"><button type="button" id="salvar-geral" disabled>Salvar observações</button><span class="status" id="st-geral">Conectando…</span></div></div>`;
+lista.appendChild(geral);
+campos.push({ n: 'geral', ta: geral.querySelector('textarea'), bt: geral.querySelector('button'), st: geral.querySelector('.status') });
+
+function hora(ms) { try { return new Date(ms).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }); } catch (e) { return ''; } }
+
+(async () => {
+  const db = window.claude ? await window.claude.use('db') : null;
+  if (!db) { document.getElementById('aviso').hidden = false; campos.forEach(c => { c.st.textContent = 'Sem conexão'; }); return; }
+  campos.forEach(c => {
+    const id = c.n === 'geral' ? 'geral' : 'imagem-' + c.n;
+    const ref = db.doc(COL + '/' + id);
+    let sujo = false;
+    c.ta.addEventListener('input', () => { sujo = true; c.bt.disabled = false; c.st.className = 'status'; c.st.textContent = 'Não salvo'; });
+    async function salvar() {
+      c.bt.disabled = true; c.st.textContent = 'Salvando…';
+      try { await ref.set({ imagem: c.n, texto: c.ta.value, atualizadoEm: Date.now() }); sujo = false; c.st.className = 'status ok'; c.st.textContent = 'Salvo ' + hora(Date.now()); }
+      catch (e) { c.bt.disabled = false; c.st.className = 'status'; c.st.textContent = 'Não salvou. Tente de novo.'; }
+    }
+    c.bt.addEventListener('click', salvar);
+    c.ta.addEventListener('blur', () => { if (sujo) salvar(); });
+    ref.onSnapshot(s => {
+      if (!s.exists) { c.st.textContent = 'Sem resposta ainda'; return; }
+      const d = s.data() || {};
+      if (!sujo && document.activeElement !== c.ta) c.ta.value = typeof d.texto === 'string' ? d.texto : '';
+      if (!sujo) { c.st.className = 'status ok'; c.st.textContent = 'Salvo ' + (d.atualizadoEm ? hora(d.atualizadoEm) : ''); }
+    }, () => { c.st.textContent = 'Sem conexão'; });
+  });
+})();
+</script>
