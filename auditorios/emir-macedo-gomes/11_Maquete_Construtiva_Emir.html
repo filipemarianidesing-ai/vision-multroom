@@ -157,7 +157,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     { n: 'Acústica', t: '<strong>Etapa 6:</strong> forro de madeira cinza claro fechando as janelas altas, com difusores retangulares cinza escuro (facetas em diamante) do topo da faixa azul até o forro, nas paredes laterais e no fundo. Cortinas azuis no palco.',
       s: '<ul><li>Placas difusoras retangulares ≈ 120 × 60 cm, facetas em diamante, espuma acústica revestida de tecido, cinza escuro, com classe de reação ao fogo exigida pelo CBMES</li><li>Forro de madeira revestido, cinza claro, fecha as janelas altas e recebe as placas</li><li>Paredes do dente de serra e parede do fundo, do topo da faixa azul (≈ 3,0 m) até o forro — ≈ 284 m²</li><li>Faixa azul-marinho existente mantida embaixo</li></ul>' },
     { n: 'Som, LED e luz', t: '<strong>Etapa 7:</strong> 2 colunas de voz na parede junto à boca de cena e 2 colunas no meio do auditório, 2 subwoofers 18" no chão, painel LED 4,00 × 3,00 m motorizado, varas de luz dentro do palco e 12 ribaltas RGBW lavando o teto.',
-      s: '<ul><li>Colunas de voz principais presas na parede, ao lado da boca de cena</li><li>Colunas do meio nas paredes laterais, com atraso ajustado no processador</li><li>Subwoofers 18" junto ao palco, desligáveis na palestra</li><li>Painel LED 4,00 × 3,00 m (P2,9) com 2 talhas elétricas</li><li>Varas de luz LED com DMX dentro do palco, atrás da boca de cena</li><li>12 ribaltas RGBW (6 por lado) na base das janelas, viradas para o teto</li></ul>' },
+      s: '<ul><li>Colunas de voz principais presas na parede, ao lado da boca de cena</li><li>Colunas do meio nas paredes laterais, com atraso ajustado no processador</li><li>Subwoofers 18" junto ao palco, desligáveis na palestra</li><li>Painel LED 4,00 × 3,00 m (P2,9) com 2 talhas elétricas</li><li>Varas de luz LED com DMX dentro do palco, atrás da boca de cena</li><li>12 ribaltas RGBW (6 por lado) na extremidade de baixo da parede das janelas, viradas para o teto</li></ul>' },
   ];
   let etapa = ETAPAS.length - 1;
 
@@ -492,8 +492,8 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     const nf = Math.round(L / 1.6); for (let i = 0; i < nf; i++) caixa(0.22, 0.3, 0.3, -L / 2 + L * (i + 0.5) / nf, y - 0.2, z, mRefl, g7);
   });
   caixa(2.0, 0.85, 0.7, XA + passo * 1.5, 0.62 + 0.425, 16.25, mat(0x1E2633), g7);
-  // ribaltas RGBW: 6 de cada lado, na base das janelas altas (fechadas pelo forro de madeira), lavando o teto de cor
-  const H_RIB = 4.2, CORES_RIB = [0xFF2A2A, 0x2A5BFF, 0x22DD55];
+  // ribaltas RGBW: 6 de cada lado, na extremidade de baixo da parede das janelas (topo da marquise), lavando parede e teto de cor
+  const H_RIB = H_INF + 0.06, CORES_RIB = [0xFF2A2A, 0x2A5BFF, 0x22DD55];
   const texRib = (() => { const c = document.createElement('canvas'); c.width = 4; c.height = 128; const x = c.getContext('2d'); const g = x.createLinearGradient(0, 128, 0, 0);
     g.addColorStop(0, 'rgba(255,255,255,0.95)'); g.addColorStop(0.35, 'rgba(255,255,255,0.45)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(0, 0, 4, 128); return new THREE.CanvasTexture(c); })();
   const texRibT = (() => { const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d'); const g = x.createRadialGradient(64, 64, 0, 64, 64, 64);
@@ -620,7 +620,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     { l: 6, p: [0, 4.5, 18.5], t: 'Difusores na parede do fundo', d: 'Placas retangulares cinza escuro, com facetas em diamante, sobre o forro de madeira cinza claro, do topo da faixa azul até o forro.' },
     { l: 6, p: [-7.9, 4.6, 4.6], t: 'Janelas fechadas e difusores', d: 'O forro de madeira cinza claro fecha as janelas altas do dente de serra e recebe as placas difusoras cinza escuro.' },
     { l: 6, p: [-8.6, 2.0, 10.0], t: 'Faixa azul e marquise', d: 'A faixa azul-marinho existente e a marquise branca com luminárias ficam como estão, sobre o corredor lateral.' },
-    { l: 7, p: [-7.6, 4.3, 6.0], t: 'Ribaltas RGBW', d: 'Seis barras de LED RGBW de cada lado, na base das janelas fechadas, lavando parede e teto com a cor da cena.' },
+    { l: 7, p: [-7.6, 4.3, 6.0], t: 'Ribaltas RGBW', d: 'Seis barras de LED RGBW de cada lado, na extremidade de baixo da parede das janelas, lavando parede e teto com a cor da cena.' },
     { l: 6, p: [0, 3.2, -6.0], t: 'Cortinas do palco', d: 'Cortina de fundo, pernas e boca de cena em veludo, acompanhando o leque do palco.' },
     { l: 7, p: [-5.0, 3.3, -0.85], t: 'Colunas de voz principais', d: 'Duas colunas de voz presas na parede, ao lado da boca de cena, viradas para a plateia.' },
     { l: 7, p: [-7.5, 3.9, 8.5], t: 'Colunas de voz do meio', d: 'Duas colunas menores nas paredes laterais, no meio do auditório, reforçando a voz no fundo (com atraso ajustado no processador).' },
