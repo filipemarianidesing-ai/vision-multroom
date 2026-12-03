@@ -605,7 +605,7 @@
      "tipo": "ret",
      "pts": [
       [
-       -7.01,
+       -7.3,
        1.7199999999999998
       ],
       [
@@ -625,7 +625,7 @@
        1.7199999999999998
       ],
       [
-       7.01,
+       7.3,
        2.7199999999999998
       ]
      ],
@@ -637,11 +637,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.16,
+       -7.45,
        2.5
       ],
       [
-       -7.16,
+       -7.45,
        2.5
       ]
      ],
@@ -658,7 +658,7 @@
      "tipo": "ret",
      "pts": [
       [
-       -7.01,
+       -7.3,
        2.7199999999999998
       ],
       [
@@ -678,7 +678,7 @@
        2.7199999999999998
       ],
       [
-       7.01,
+       7.3,
        3.7199999999999998
       ]
      ],
@@ -690,11 +690,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.16,
+       -7.45,
        3.5
       ],
       [
-       -7.16,
+       -7.45,
        3.5
       ]
      ],
@@ -711,7 +711,7 @@
      "tipo": "ret",
      "pts": [
       [
-       -7.01,
+       -7.3,
        3.7199999999999998
       ],
       [
@@ -731,7 +731,7 @@
        3.7199999999999998
       ],
       [
-       7.01,
+       7.3,
        4.72
       ]
      ],
@@ -743,11 +743,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.16,
+       -7.45,
        4.5
       ],
       [
-       -7.16,
+       -7.45,
        4.5
       ]
      ],
@@ -764,7 +764,7 @@
      "tipo": "ret",
      "pts": [
       [
-       -7.01,
+       -7.3,
        4.72
       ],
       [
@@ -784,7 +784,7 @@
        4.72
       ],
       [
-       7.01,
+       7.3,
        5.72
       ]
      ],
@@ -796,11 +796,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.16,
+       -7.45,
        5.5
       ],
       [
-       -7.16,
+       -7.45,
        5.5
       ]
      ],
@@ -817,7 +817,7 @@
      "tipo": "ret",
      "pts": [
       [
-       -7.01,
+       -7.3,
        5.72
       ],
       [
@@ -837,7 +837,7 @@
        5.72
       ],
       [
-       7.01,
+       7.3,
        6.72
       ]
      ],
@@ -849,11 +849,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.16,
+       -7.45,
        6.5
       ],
       [
-       -7.16,
+       -7.45,
        6.5
       ]
      ],
@@ -870,7 +870,7 @@
      "tipo": "ret",
      "pts": [
       [
-       -7.01,
+       -7.3,
        6.72
       ],
       [
@@ -890,7 +890,7 @@
        6.72
       ],
       [
-       7.01,
+       7.3,
        7.72
       ]
      ],
@@ -902,11 +902,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.16,
+       -7.45,
        7.5
       ],
       [
-       -7.16,
+       -7.45,
        7.5
       ]
      ],
@@ -923,7 +923,7 @@
      "tipo": "ret",
      "pts": [
       [
-       -7.01,
+       -7.3,
        7.720000000000001
       ],
       [
@@ -943,7 +943,7 @@
        7.720000000000001
       ],
       [
-       7.01,
+       7.3,
        8.72
       ]
      ],
@@ -955,11 +955,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.16,
+       -7.45,
        8.5
       ],
       [
-       -7.16,
+       -7.45,
        8.5
       ]
      ],
@@ -976,7 +976,7 @@
      "tipo": "ret",
      "pts": [
       [
-       -7.01,
+       -7.3,
        8.72
       ],
       [
@@ -996,7 +996,7 @@
        8.72
       ],
       [
-       7.01,
+       7.3,
        9.72
       ]
      ],
@@ -1008,11 +1008,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.16,
+       -7.45,
        9.5
       ],
       [
-       -7.16,
+       -7.45,
        9.5
       ]
      ],
@@ -1029,7 +1029,7 @@
      "tipo": "ret",
      "pts": [
       [
-       -7.01,
+       -7.3,
        9.72
       ],
       [
@@ -1049,7 +1049,7 @@
        9.72
       ],
       [
-       7.01,
+       7.3,
        10.72
       ]
      ],
@@ -1061,11 +1061,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.16,
+       -7.45,
        10.5
       ],
       [
-       -7.16,
+       -7.45,
        10.5
       ]
      ],
@@ -1082,7 +1082,7 @@
      "tipo": "ret",
      "pts": [
       [
-       -7.01,
+       -7.3,
        10.72
       ],
       [
@@ -1102,7 +1102,7 @@
        10.72
       ],
       [
-       7.01,
+       7.3,
        11.72
       ]
      ],
@@ -1114,11 +1114,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.16,
+       -7.45,
        11.5
       ],
       [
-       -7.16,
+       -7.45,
        11.5
       ]
      ],
@@ -1135,7 +1135,7 @@
      "tipo": "ret",
      "pts": [
       [
-       -7.01,
+       -7.3,
        11.72
       ],
       [
@@ -1155,7 +1155,7 @@
        11.72
       ],
       [
-       7.01,
+       7.3,
        12.72
       ]
      ],
@@ -1167,11 +1167,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.16,
+       -7.45,
        12.5
       ],
       [
-       -7.16,
+       -7.45,
        12.5
       ]
      ],
@@ -1188,7 +1188,7 @@
      "tipo": "ret",
      "pts": [
       [
-       -7.01,
+       -7.3,
        12.72
       ],
       [
@@ -1208,7 +1208,7 @@
        12.72
       ],
       [
-       7.01,
+       7.3,
        13.72
       ]
      ],
@@ -1220,11 +1220,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.16,
+       -7.45,
        13.5
       ],
       [
-       -7.16,
+       -7.45,
        13.5
       ]
      ],
@@ -1241,7 +1241,7 @@
      "tipo": "ret",
      "pts": [
       [
-       -7.01,
+       -7.3,
        13.72
       ],
       [
@@ -1261,7 +1261,7 @@
        13.72
       ],
       [
-       7.01,
+       7.3,
        14.72
       ]
      ],
@@ -1273,11 +1273,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.16,
+       -7.45,
        14.5
       ],
       [
-       -7.16,
+       -7.45,
        14.5
       ]
      ],
@@ -1294,7 +1294,7 @@
      "tipo": "ret",
      "pts": [
       [
-       -7.01,
+       -7.3,
        14.72
       ],
       [
@@ -1314,7 +1314,7 @@
        14.72
       ],
       [
-       7.01,
+       7.3,
        15.72
       ]
      ],
@@ -1326,11 +1326,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.16,
+       -7.45,
        15.5
       ],
       [
-       -7.16,
+       -7.45,
        15.5
       ]
      ],
@@ -1347,7 +1347,7 @@
      "tipo": "ret",
      "pts": [
       [
-       -7.01,
+       -7.3,
        15.72
       ],
       [
@@ -1367,7 +1367,7 @@
        15.72
       ],
       [
-       7.01,
+       7.3,
        16.720000000000002
       ]
      ],
@@ -1379,11 +1379,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.16,
+       -7.45,
        16.5
       ],
       [
-       -7.16,
+       -7.45,
        16.5
       ]
      ],
@@ -1425,11 +1425,11 @@
      "tipo": "ret",
      "pts": [
       [
-       -8.65,
+       -8.94,
        16.72
       ],
       [
-       -7.05,
+       -7.34,
        17.62
       ]
      ],
@@ -1441,11 +1441,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.05,
+       -7.34,
        17.02
       ],
       [
-       -8.65,
+       -8.94,
        17.02
       ]
      ],
@@ -1456,11 +1456,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.05,
+       -7.34,
        17.32
       ],
       [
-       -8.65,
+       -8.94,
        17.32
       ]
      ],
@@ -1471,11 +1471,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.05,
+       -7.34,
        17.619999999999997
       ],
       [
-       -8.65,
+       -8.94,
        17.619999999999997
       ]
      ],
@@ -1486,11 +1486,11 @@
      "tipo": "seta",
      "pts": [
       [
-       -7.85,
+       -8.14,
        16.8
       ],
       [
-       -7.85,
+       -8.14,
        17.55
       ]
      ],
@@ -1501,11 +1501,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -8.6,
+       -8.89,
        17.95
       ],
       [
-       -8.6,
+       -8.89,
        17.95
       ]
      ],
@@ -1519,7 +1519,7 @@
      "tipo": "linha",
      "pts": [
       [
-       -8.65,
+       -8.94,
        16.72
       ],
       [
@@ -1534,11 +1534,11 @@
      "tipo": "ret",
      "pts": [
       [
-       7.05,
+       7.34,
        16.72
       ],
       [
-       8.65,
+       8.94,
        17.62
       ]
      ],
@@ -1550,11 +1550,11 @@
      "tipo": "linha",
      "pts": [
       [
-       7.05,
+       7.34,
        17.02
       ],
       [
-       8.65,
+       8.94,
        17.02
       ]
      ],
@@ -1565,11 +1565,11 @@
      "tipo": "linha",
      "pts": [
       [
-       7.05,
+       7.34,
        17.32
       ],
       [
-       8.65,
+       8.94,
        17.32
       ]
      ],
@@ -1580,11 +1580,11 @@
      "tipo": "linha",
      "pts": [
       [
-       7.05,
+       7.34,
        17.619999999999997
       ],
       [
-       8.65,
+       8.94,
        17.619999999999997
       ]
      ],
@@ -1595,11 +1595,11 @@
      "tipo": "seta",
      "pts": [
       [
-       7.85,
+       8.14,
        16.8
       ],
       [
-       7.85,
+       8.14,
        17.55
       ]
      ],
@@ -1610,11 +1610,11 @@
      "tipo": "linha",
      "pts": [
       [
-       7.6499999999999995,
+       7.94,
        17.95
       ],
       [
-       7.6499999999999995,
+       7.94,
        17.95
       ]
      ],
@@ -1628,7 +1628,7 @@
      "tipo": "linha",
      "pts": [
       [
-       8.65,
+       8.94,
        16.72
       ],
       [
@@ -1647,7 +1647,7 @@
        4.72
       ],
       [
-       -7.01,
+       -7.3,
        16.72
       ]
      ],
@@ -1659,11 +1659,11 @@
      "tipo": "seta",
      "pts": [
       [
-       -8.155000000000001,
+       -8.3,
        5.2
       ],
       [
-       -8.155000000000001,
+       -8.3,
        15.8
       ]
      ],
@@ -1674,11 +1674,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -8.405000000000001,
+       -8.55,
        10.0
       ],
       [
-       -8.405000000000001,
+       -8.55,
        10.0
       ]
      ],
@@ -1709,7 +1709,7 @@
      "tipo": "ret",
      "pts": [
       [
-       7.01,
+       7.3,
        4.72
       ],
       [
@@ -1725,11 +1725,11 @@
      "tipo": "seta",
      "pts": [
       [
-       8.155000000000001,
+       8.3,
        5.2
       ],
       [
-       8.155000000000001,
+       8.3,
        15.8
       ]
      ],
@@ -1740,11 +1740,11 @@
      "tipo": "linha",
      "pts": [
       [
-       7.905000000000001,
+       8.05,
        10.0
       ],
       [
-       7.905000000000001,
+       8.05,
        10.0
       ]
      ],
@@ -1775,7 +1775,7 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.01,
+       -7.3,
        16.72
       ],
       [
@@ -1794,7 +1794,7 @@
        16.72
       ],
       [
-       7.01,
+       7.3,
        16.72
       ]
      ],
@@ -2032,11 +2032,11 @@
      "tipo": "ret",
      "pts": [
       [
-       -7.01,
+       -7.3,
        3.52
       ],
       [
-       -6.21,
+       -6.5,
        4.5200000000000005
       ]
      ],
@@ -2052,11 +2052,11 @@
      "tipo": "ret",
      "pts": [
       [
-       6.21,
+       6.5,
        3.52
       ],
       [
-       7.01,
+       7.3,
        4.5200000000000005
       ]
      ],
@@ -2072,11 +2072,11 @@
      "tipo": "ret",
      "pts": [
       [
-       -7.01,
+       -7.3,
        10.520000000000001
       ],
       [
-       -6.21,
+       -6.5,
        11.520000000000001
       ]
      ],
@@ -2092,11 +2092,11 @@
      "tipo": "ret",
      "pts": [
       [
-       6.21,
+       6.5,
        10.520000000000001
       ],
       [
-       7.01,
+       7.3,
        11.520000000000001
       ]
      ],
@@ -2112,11 +2112,11 @@
      "tipo": "ret",
      "pts": [
       [
-       -7.01,
+       -7.3,
        15.72
       ],
       [
-       -6.21,
+       -6.5,
        16.720000000000002
       ]
      ],
@@ -2132,11 +2132,11 @@
      "tipo": "ret",
      "pts": [
       [
-       6.21,
+       6.5,
        15.72
       ],
       [
-       7.01,
+       7.3,
        16.720000000000002
       ]
      ],
@@ -2523,7 +2523,7 @@
     [
      "arq",
      "trac",
-     "Corredores laterais em rampa (2,29 m) com corrimão duplo junto à parede (lado das poltronas livre para o acesso às fileiras); inclinação ≤ 8 %; desnível 0,62 m; carpete azul claro e fita LED nas duas bordas."
+     "Corredores laterais em rampa (2,00 m, da parede até a linha dos pilares) com corrimão duplo junto à parede (lado das poltronas livre para o acesso às fileiras); inclinação ≤ 8 %; desnível 0,62 m; carpete azul claro e fita LED nas duas bordas."
     ],
     [
      [
@@ -2571,7 +2571,7 @@
    "notas": [
     "Perfil B calculado para ver o apresentador a partir de 0,40 m acima do piso do palco com poltronas alternadas (C ≈ 0,06 m). Perfil A (C = 0,08) leva o fundo a +1,28 e exige degraus. Ver corte ARQ-02.",
     "Hoje, com piso plano, da 4ª fileira em diante a cabeça da frente encobre o apresentador da cintura para baixo (C < 0,06 m).",
-    "Corredor central (pedido da direção, 24/11/2026): 1,50 m no eixo, em rampa que acompanha as fileiras, com passadeira e LED nas bordas. Mantém 18 poltronas por fileira (2 blocos de 9); os corredores laterais passam a 2,29 m. Cada poltrona fica a no máximo 4 lugares de um corredor.",
+    "Corredor central (pedido da direção, 24/11/2026): 1,50 m no eixo, em rampa que acompanha as fileiras, com passadeira e LED nas bordas. Mantém 18 poltronas por fileira (2 blocos de 9); as poltronas vão até a linha dos pilares e os corredores laterais ficam com 2,00 m (parede → pilar). Cada poltrona fica a no máximo 4 lugares de um corredor.",
     "Portas do fundo: o corredor do fundo (1,98 m) continua em +0,20 ligando as duas portas, como no projeto de incêndio. A arquibancada termina na F15 (+0,82) com guarda-corpo de vidro e duas escadas de 4 degraus descem ao corredor junto às portas (solução semelhante à do ABL). Cadeirantes saem pela rampa até a porta da frente. Revisão do PSCIP continua necessária pela mudança de layout.",
     "Estrutura da arquibancada: estrutura metálica leve + painéis cimentícios/OSB com lã mineral no vazio (evita efeito tambor) ou alvenaria + laje. Carga de uso conforme NBR 6120 — validar com engenheiro estrutural.",
     "Pé-direito livre sobre a F15 e, principalmente, NAS RAMPAS LATERAIS: elas ficam sob a faixa da parede superior em dente de serra (1,00–1,85 m da parede). Se ali houver forro/viga rebaixado, a elevação de até 0,62 m pode reduzir a altura livre — medir na vistoria (meta ≥ 2,50 m livres).",
@@ -3564,11 +3564,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.01,
+       -7.3,
        9.7
       ],
       [
-       7.01,
+       7.3,
        9.7
       ]
      ],
@@ -3598,11 +3598,11 @@
      "tipo": "linha",
      "pts": [
       [
-       -7.01,
+       -7.3,
        18.6
       ],
       [
-       7.01,
+       7.3,
        18.6
       ]
      ],

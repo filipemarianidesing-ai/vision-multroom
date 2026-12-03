@@ -25,8 +25,8 @@ Y_FUNDO = 18.70                # parede do fundo
 Y_APOIO = -1.45                # parede frontal das salas de apoio e da plataforma (vetores da base: −1,45/−1,55 m)
 Y_PALCO_FUNDO = -6.97          # parede de fundo do palco (gráfico)
 XA = 0.75                      # meia largura do corredor central (1,50 m)
-BW = 6.26                      # largura de cada bloco de 9 poltronas
-XB = XA + BW                   # borda externa dos blocos (±7,01)
+BW = 6.55                      # largura de cada bloco de 9 poltronas (até a face dos pilares)
+XB = XA + BW                   # borda externa dos blocos (±7,30 = face interna dos pilares ⊗ a ±7,45)
 XE = XB + 0.84                 # eixo das escadas laterais
 ROW_FRONT = [2.05 + i for i in range(15)]          # borda frontal de cada fileira (1 = junto ao palco)
 # ---- paredes superiores (projeção) extraídas dos vetores da base, convertidas para metros
@@ -266,7 +266,7 @@ layout = {"pranchas": [
      "legenda": LEG_BASE + [
         ("arq", "ret", "Patamares das fileiras — tom mais escuro = mais alto. Cotas absolutas F1…F15 (plateia existente +0,20). Escadas de 4 degraus (15,5 × 30 cm) descem da F15 ao corredor do fundo."),
         ((0.10, 0.55, 0.30), "ret", "Corredor do fundo mantido em +0,20 e as 2 portas existentes (cantos do fundo): rota de fuga e acesso preservados."),
-        ("arq", "trac", "Corredores laterais em rampa (2,29 m) com corrimão duplo junto à parede (lado das poltronas livre para o acesso às fileiras); inclinação ≤ 8 %; desnível 0,62 m; carpete azul claro e fita LED nas duas bordas."),
+        ("arq", "trac", "Corredores laterais em rampa (2,00 m, da parede até a linha dos pilares) com corrimão duplo junto à parede (lado das poltronas livre para o acesso às fileiras); inclinação ≤ 8 %; desnível 0,62 m; carpete azul claro e fita LED nas duas bordas."),
         ((0.10, 0.55, 0.30), "ret", "Portas existentes mantidas: 2 na frente (junto ao palco) e 2 no fundo, duplas de 1,60 m, com barra antipânico e placa SAÍDA. Escadas de granito nos dois lados do palco mantidas. Plataforma elevatória da planta (esquerda) não foi vista na vistoria: confirmar."),
         ("arq", "linha", "Guarda-corpo/borda de patamar (altura e tipo conforme NBR 14718 e NT CBMES)."),
         ((0.0, 0.35, 0.9), "ret", "Espaços P.C.R. propostos (6) + assento de acompanhante ao lado — distribuídos na frente, meio e fundo."),
@@ -277,7 +277,7 @@ layout = {"pranchas": [
      "notas": [
         "Perfil B calculado para ver o apresentador a partir de 0,40 m acima do piso do palco com poltronas alternadas (C ≈ 0,06 m). Perfil A (C = 0,08) leva o fundo a +1,28 e exige degraus. Ver corte ARQ-02.",
         "Hoje, com piso plano, da 4ª fileira em diante a cabeça da frente encobre o apresentador da cintura para baixo (C < 0,06 m).",
-        "Corredor central (pedido da direção, 24/11/2026): 1,50 m no eixo, em rampa que acompanha as fileiras, com passadeira e LED nas bordas. Mantém 18 poltronas por fileira (2 blocos de 9); os corredores laterais passam a 2,29 m. Cada poltrona fica a no máximo 4 lugares de um corredor.",
+        "Corredor central (pedido da direção, 24/11/2026): 1,50 m no eixo, em rampa que acompanha as fileiras, com passadeira e LED nas bordas. Mantém 18 poltronas por fileira (2 blocos de 9); as poltronas vão até a linha dos pilares e os corredores laterais ficam com 2,00 m (parede → pilar). Cada poltrona fica a no máximo 4 lugares de um corredor.",
         "Portas do fundo: o corredor do fundo (1,98 m) continua em +0,20 ligando as duas portas, como no projeto de incêndio. A arquibancada termina na F15 (+0,82) com guarda-corpo de vidro e duas escadas de 4 degraus descem ao corredor junto às portas (solução semelhante à do ABL). Cadeirantes saem pela rampa até a porta da frente. Revisão do PSCIP continua necessária pela mudança de layout.",
         "Estrutura da arquibancada: estrutura metálica leve + painéis cimentícios/OSB com lã mineral no vazio (evita efeito tambor) ou alvenaria + laje. Carga de uso conforme NBR 6120 — validar com engenheiro estrutural.",
         "Pé-direito livre sobre a F15 e, principalmente, NAS RAMPAS LATERAIS: elas ficam sob a faixa da parede superior em dente de serra (1,00–1,85 m da parede). Se ali houver forro/viga rebaixado, a elevação de até 0,62 m pode reduzir a altura livre — medir na vistoria (meta ≥ 2,50 m livres).",

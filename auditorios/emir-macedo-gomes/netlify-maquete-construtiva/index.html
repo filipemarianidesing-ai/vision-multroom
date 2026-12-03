@@ -137,7 +137,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   let vooP = null, vooT = null;
   // ===================== geometria (da planta calibrada)
   const Z_REC = 1.45;   // recuo ao lado do palco, medido na planta vetorial
-  const PE = 6.5, H_INF = 3.2, H_FAIXA = 3.0, XW = 9.30, YF = 18.70, XA = 0.75, BW = 6.26, XB = XA + BW, BC = (XA + XB) / 2, XE = XB + 0.84;   // XA = meio corredor central; XB = borda externa dos blocos; XE = eixo das escadas laterais
+  const PE = 6.5, H_INF = 3.2, H_FAIXA = 3.0, XW = 9.30, YF = 18.70, XA = 0.75, BW = 6.55, XB = XA + BW, BC = (XA + XB) / 2, XE = XB + 0.84;   // XA = meio corredor central; XB = borda externa dos blocos (= face interna dos pilares redondos, 7,45 − 0,15); XE = eixo das escadas laterais
   const PERFIL = [0,0,0,0.01,0.04,0.07,0.11,0.15,0.20,0.26,0.32,0.39,0.46,0.54,0.62];
   const FR = PERFIL.map((_, i) => 2.05 + i);
   const K = 22.677, XC = 242.1, YB = 441.5, M = (x, y) => [(x - XC) / K, (YB - y) / K];
@@ -297,7 +297,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   const mAco = mat(0xC4572E, { metalness: 0.25, roughness: 0.55 }, true);
   const mAcoEsc = mat(0x8F3B1E, { metalness: 0.25, roughness: 0.6 }, true);
   const vigas = [], barrotes = [], pilaretes = [], bases = [];
-  const XS_PIL = []; for (let x = -XB; x <= XB + 0.01; x += 1.2522) XS_PIL.push(x);
+  const XS_PIL = []; const PIL_N = Math.round(2 * XB / 1.25); for (let k = 0; k <= PIL_N; k++) XS_PIL.push(-XB + k * 2 * XB / PIL_N);
   const XS_BAR = []; for (let x = -XB + 0.05; x <= XB; x += 0.6) XS_BAR.push(x);
   FR.forEach((f, i) => {
     const h = PERFIL[i]; if (h < 0.035) return;
@@ -658,7 +658,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     { l: 1, p: [-2.5, 0.40, 13.75], t: 'Cantoneira de aço L 40 mm', d: 'Perfis de aço em L formam as vigas e os pés de cada nível. É a parte que sustenta o peso da plateia.' },
     { l: 1, p: [-5.0, 0.02, 12.7], t: 'Chapa de base chumbada', d: 'Cada pé tem uma chapa de aço presa no piso com parafusos de chumbamento. Não é preciso quebrar o piso existente.' },
     { l: 1, p: [0.6, 0.50, 15.3], t: 'Travamento a cada 60 cm', d: 'Travessas de aço a cada 60 cm deixam o piso firme. Ninguém sente o chão balançar ao caminhar.' },
-    { l: 1, p: [-7.8, 0.35, 11.0], t: 'Rampas laterais', d: 'Os corredores laterais, de 2,29 m, viram rampas que sobem até a fileira 15, a +0,82. Toda a plateia fica acessível.' },
+    { l: 1, p: [-7.8, 0.35, 11.0], t: 'Rampas laterais', d: 'Os corredores laterais vão da parede até a linha dos pilares (2,00 m): as poltronas chegam até os pilares. Eles viram rampas que sobem até a fileira 15, a +0,82. Toda a plateia fica acessível.' },
     { l: 2, p: [2.0, 0.06, 14.2], t: 'Lã mineral', d: 'Lã de rocha no vão sob o piso. O piso não ressoa como tambor quando as pessoas andam.' },
     { l: 2, p: [-7.6, 0.10, 8.0], t: 'Eletrodutos até a operação', d: 'Os cabos de som, vídeo e rede vão do palco até a mesa de operação por baixo da arquibancada, sem fio solto.' },
     { l: 3, p: [3.0, 0.47, 14.2], t: 'Compensado naval 20 mm', d: 'Placa de madeira própria para ambiente úmido. Cobre todo o piso e recebe a fixação das poltronas.' },
@@ -694,7 +694,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   // ---------- medidas
   const MED = [
     { p: [0, 0.1, -0.6], t: 'boca 9,00 m' }, { p: [0, 0.1, 19.0], t: 'largura 18,60 m' }, { p: [-9.9, 0.1, 9.0], t: '19,45 m' },
-    { p: [4.5, 1.0, 16.2], t: 'topo +0,82' }, { p: [3.0, 0.3, 17.7], t: 'corredor do fundo +0,20' }, { p: [0, 0.7, 6.0], t: 'corredor central 1,50 m' }, { p: [-8.15, 0.8, 6.0], t: 'lateral 2,29 m' }, { p: [6.6, 0.25, 3.0], t: 'frente +0,20' }, { p: [-7.8, 1.0, 9.5], t: 'rampa ≤ 8 %' },
+    { p: [4.5, 1.0, 16.2], t: 'topo +0,82' }, { p: [3.0, 0.3, 17.7], t: 'corredor do fundo +0,20' }, { p: [0, 0.7, 6.0], t: 'corredor central 1,50 m' }, { p: [-8.15, 0.8, 6.0], t: 'lateral 2,00 m (até os pilares)' }, { p: [6.6, 0.25, 3.0], t: 'frente +0,20' }, { p: [-7.8, 1.0, 9.5], t: 'rampa ≤ 8 %' },
     { p: [3.5, 0.55, 10.1], t: 'fileiras a cada 1,00 m' }, { p: [-7.0, 4.0, 1.0], t: 'pé-direito ≈ 6,5 m (estimado)' }, { p: [0, 1.4, -1.2], t: 'palco 1,00 m' },
   ];
   MED.forEach(m => { const d = document.createElement('div'); d.className = 'med'; d.textContent = m.t; d.hidden = true; camHS.appendChild(d); m.el = d; });

@@ -33,7 +33,7 @@ Apresentação online: https://claude.ai/artifact/9HhEhzUAs88HXJcxnyjDr8 (privad
 - **Portas:** 4 portas duplas de 1,60 m mantidas, 2 na frente (junto ao palco) e 2 no fundo; escadas de granito nos dois lados do palco.
 - **Portas do fundo:** corredor do fundo mantido em +0,20 ligando as 2 portas; 2 escadas laterais de 4 degraus descem da fileira 15.
 - **Capacidade (layout atual):** 257 poltronas + 8 espaços para cadeira de rodas = 265 lugares (15 fileiras × 18 posições, menos 3 da operação e 10 posições ocupadas pelos espaços P.C.R.). Opção: as 2 vagas P.C.R. da 1ª fileira voltam a ser 4 poltronas → 261 poltronas + 6 P.C.R. = 267 lugares. Lotação final depende do PSCIP.
-- **Corredor central (formatura):** 1,50 m em rampa com passadeira e LED, escada central de 4 degraus a partir do corredor do fundo; 2 blocos de 9 poltronas por fileira, laterais de 2,29 m.
+- **Corredor central (formatura):** 1,50 m em rampa com passadeira e LED, escada central de 4 degraus a partir do corredor do fundo; 2 blocos de 9 poltronas por fileira, poltronas até a linha dos pilares, corredores laterais de 2,00 m (parede → pilar).
 - **LED:** 4,00 × 3,00 m, P2,9, motorizado no fundo do palco; projeção laser ≈ 9.000 lm como alternativa.
 
 ## Decisões em aberto
