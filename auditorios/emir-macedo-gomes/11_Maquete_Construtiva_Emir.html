@@ -166,7 +166,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
   renderer.setSize(el.clientWidth, el.clientHeight);
-  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   renderer.localClippingEnabled = true;
   el.appendChild(renderer.domElement);
   const scene = new THREE.Scene();
@@ -688,6 +688,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     if (vooP) { camera.position.lerp(vooP, 0.06); controls.target.lerp(vooT, 0.06); if (camera.position.distanceTo(vooP) < 0.02) vooP = null; }
     HS.forEach(h => { if (h.l !== etapa || document.body.classList.contains('limpo')) { h.el.hidden = true; return; } const dy = h.l >= 2 && h.l <= 5 ? (SEP.find(q => q[0] === h.l) || [0, 0])[1] * separar : 0; projetar(h.p, h.el, dy); });
     MED.forEach(m => { if (!medidas) { m.el.hidden = true; return; } projetar(m.p, m.el); });
+    forro.visible = camera.position.y < PE - 0.05;   // vista de fora, por cima: tira o forro para mostrar o interior
     controls.update(); renderer.render(scene, camera); requestAnimationFrame(loop);
   })();
 })();
