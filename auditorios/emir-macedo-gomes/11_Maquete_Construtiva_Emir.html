@@ -71,6 +71,14 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
 #legSom span { display: flex; gap: 8px; align-items: flex-start; }
 #legSom i { flex: none; width: 12px; height: 12px; border-radius: 3px; margin-top: 3px; }
 @media (max-width: 700px) { #legSom { top: calc(228px + env(safe-area-inset-top, 0px)); right: max(12px, env(safe-area-inset-right, 0px)); max-width: 240px; font-size: 12px; padding: 8px 10px; gap: 4px; } }
+/* imagem limpa: ao girar, tudo sai; descrições aparecem por alguns segundos a cada troca e somem */
+.painel, .etapas, #hsCamada, #card, #legSom, #btAbrir { transition: opacity .35s ease; }
+body.girando .painel, body.girando .etapas, body.girando #hsCamada, body.girando #card, body.girando #legSom, body.girando #btAbrir { opacity: 0; pointer-events: none; }
+#legEtapa, #detalhes { transition: opacity .5s ease, max-height .5s ease, margin .5s ease; max-height: 60vh; }
+body.calado #legEtapa { opacity: 0; max-height: 0; min-height: 0; overflow: hidden; margin: -4px 0; }
+body.calado .painel.aberto #detalhes { opacity: 0; max-height: 0; overflow: hidden; }
+body.calado #card, body.calado #legSom { opacity: 0; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { .painel, .etapas, #hsCamada, #card, #legSom, #legEtapa, #detalhes { transition: none; } }
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;500;600&display=swap">
 
@@ -607,6 +615,12 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   feixe([0, 0.45, 0.85], [0, 1.0, 6.5], COR_SUB, 150, 50, 3);                         // subwoofers: graves, pouco direcionais
   let somOn = false;
   // ===================== interação
+  // descrições: aparecem a cada troca (etapa, vista, ponto) e somem após alguns segundos; ao girar a câmera, toda a interface sai
+  var tCalar = null, tGiro = null;
+  function avisar(ms = 6000) { document.body.classList.remove('calado'); clearTimeout(tCalar); tCalar = setTimeout(() => document.body.classList.add('calado'), ms); }
+  controls.addEventListener('start', () => { clearTimeout(tGiro); clearTimeout(tCalar); document.body.classList.add('girando', 'calado'); });
+  controls.addEventListener('end', () => { clearTimeout(tGiro); tGiro = setTimeout(() => document.body.classList.remove('girando'), 500); });
+  ['.painel', '.etapas', '#card', '#legSom'].forEach(q => setTimeout(() => { const n = document.querySelector(q); if (n) { n.addEventListener('mouseenter', () => avisar(8000)); n.addEventListener('touchstart', () => avisar(8000), { passive: true }); } }, 0));
   const trilho = document.getElementById('trilho');
   trilho.innerHTML = ETAPAS.map((e, i) => `<button data-e="${i}"><b>${i}</b>${e.n}</button>`).join('');
   function mostrar(i) {
@@ -616,6 +630,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     trilho.querySelectorAll('button').forEach(b => b.classList.toggle('ativo', +b.dataset.e === i));
     document.getElementById('legEtapa').innerHTML = ETAPAS[i].t;
     document.getElementById('spec').innerHTML = `<b>${ETAPAS[i].n}</b>${ETAPAS[i].s}`;
+    avisar();
   }
   trilho.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { parar(); mostrar(+b.dataset.e); } });
   let rebatido = 0, alvoReb = 0;
@@ -647,6 +662,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     const pos = (v === 'geral' || v === 'som') ? p.map((c, i) => t[i] + (c - t[i]) * f) : p;
     vooP = null; camera.position.set(...pos); controls.target.set(...t); controls.update();
     document.querySelectorAll('#vistas button').forEach(b => b.classList.toggle('ativo', b.dataset.v === v));
+    avisar();
   }
   document.getElementById('vistas').addEventListener('click', e => { if (e.target.dataset.v) vista(e.target.dataset.v); });
   const painelEl = document.getElementById('painel'), btDet = document.getElementById('btDet');
@@ -697,7 +713,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   const camHS = document.getElementById('hsCamada');
   HS.forEach((h, i) => { const b = document.createElement('button'); b.className = 'hs'; b.hidden = true; b.setAttribute('aria-label', h.t); b.addEventListener('click', () => abrirCard(i)); camHS.appendChild(b); h.el = b; });
   const card = document.getElementById('card');
-  function abrirCard(i) { document.getElementById('cardT').textContent = HS[i].t; document.getElementById('cardD').textContent = HS[i].d; card.hidden = false; }
+  function abrirCard(i) { document.getElementById('cardT').textContent = HS[i].t; document.getElementById('cardD').textContent = HS[i].d; card.hidden = false; avisar(7000); }
   document.getElementById('cardFechar').addEventListener('click', () => { card.hidden = true; });
   // ---------- medidas
   const MED = [
@@ -751,7 +767,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   legSom.innerHTML = '<b>Caminho do som</b><span><i style="background:#F2A541"></i>Colunas de voz principais: da 1ª fileira até o meio</span><span><i style="background:#3FC1E8"></i>Colunas de delay (≈ 30 ms): do meio até o fundo</span><span><i style="background:#B07CFF"></i>Subwoofers 18": graves para toda a plateia</span>';
   document.body.appendChild(legSom);
   btSom.addEventListener('click', () => {
-    somOn = !somOn; btSom.classList.toggle('ativo', somOn); btSom.setAttribute('aria-pressed', somOn); legSom.hidden = !somOn;
+    somOn = !somOn; btSom.classList.toggle('ativo', somOn); btSom.setAttribute('aria-pressed', somOn); legSom.hidden = !somOn; avisar(8000);
     if (somOn && etapa < 7) mostrar(7);
     if (somOn) vista('som');
   });
