@@ -349,12 +349,12 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   const plano = (x, z, w, d, y, m, g, rx = 0) => { const p = new THREE.Mesh(new THREE.PlaneGeometry(w, d), m); p.rotation.x = -Math.PI / 2 + rx; p.position.set(x, y, z); p.receiveShadow = true; g.add(p); return p; };
   plano(0, (1.72 - 0.97) / 2, 2 * XW, 1.72 + 0.97, 0.012, mCarp, g4);
   FR.forEach((f, i) => { const h = PERFIL[i]; [-1, 1].forEach(s => { plano(s * BC, f + 0.17, BW, 1.0, h + 0.004 + (h > 0 ? 0 : 0.008), mCarp, g4); if (h - (PERFIL[i - 1] || 0) > 0.005) caixa(BW, 0.004, 0.05, s * BC, h + 0.006, f - 0.31, mFaixa, g4); }); });
-  const mCarpL = mat(0xC3CAD4, { roughness: 1 }, true);   // circulação (corredores laterais e do fundo): carpete claro para destacar
-  const mCarpC = mat(0x7A1E2B, { map: tCarpete, roughness: 1 }, true);   // passadeira do corredor central (formatura)
+  const mCarpL = mat(0x8DB3DE, { roughness: 1 }, true);   // circulação (corredores laterais, do fundo e central): carpete azul claro
+  const mCarpC = mCarpL;   // corredor central da formatura: mesmo carpete azul claro
   plano(0, (1.72 + FR[3] - 0.33) / 2, 2 * XA, FR[3] - 0.33 - 1.72, 0.014, mCarpC, g4);
   rampasC.forEach(([z0, h0, h1]) => { const L = Math.hypot(1.0, h1 - h0), p = plano(0, z0 + 0.5, 2 * XA, L, (h0 + h1) / 2 + 0.006, mCarpC, g4); p.rotation.x = -Math.PI / 2 - Math.atan2(h1 - h0, 1.0); });
   [0.465, 0.31, 0.155].forEach((hh, k) => plano(0, 16.72 + 0.15 + 0.30 * k, 2 * XA, 0.30, hh + 0.004, mCarpC, g4));
-  [-1, 1].forEach(s => { const pts = []; for (let z = 1.75; z <= 16.7; z += 0.2) pts.push(new THREE.Vector3(s * (XA - 0.06), rampaEm(z) + 0.014, z)); g4.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 90, 0.012, 6), mLed)); });
+  [-1, 1].forEach(s => { const pts = []; for (let z = 1.75; z <= 16.7; z += 0.2) pts.push(new THREE.Vector3(s * (XA - 0.06), rampaEm(z) + 0.014, z)); g4.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 90, 0.02, 6), mLed)); });
   plano(0, (16.72 + YF) / 2, 2 * XW, YF - 16.72, 0.016, mCarpL, g4);
   [-1, 1].forEach(s => [0.465, 0.31, 0.155].forEach((hh, k) => plano(s * XE, 16.72 + 0.15 + 0.30 * k, 1.6, 0.30, hh + 0.004, mCarpL, g4)));
   [-1, 1].forEach(s => { plano(s * (XB + XW) / 2, (1.72 + 4.72) / 2, XW - XB, 3.0, 0.016, mCarpL, g4); });
@@ -363,7 +363,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
     p.rotation.x = -Math.PI / 2 - Math.atan2(h1 - h0, 1.0);
   });
   const mInox = mat(0xE3E7EC, { metalness: 0.3, roughness: 0.3 });
-  [-1, 1].forEach(s => [XB + 0.06, XW - 0.06].forEach(x => [0.70, 0.92].forEach(hc => {
+  [-1, 1].forEach(s => [XW - 0.06].forEach(x => [0.70, 0.92].forEach(hc => {   // corrimão só junto à parede: o lado das cadeiras fica livre para o acesso às fileiras
     const pts = []; for (let z = 4.4; z <= 16.6; z += 0.25) pts.push(new THREE.Vector3(s * x, alturaEm(Math.min(z, 16.6)) + hc, z));
     const tubo = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 60, 0.02, 8), mInox); g4.add(tubo);
     for (let z = 4.6; z <= 16.7; z += 1.5) caixa(0.03, hc, 0.03, s * x, alturaEm(z) + hc / 2, z, mInox, g4);
@@ -371,7 +371,7 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
   // balizamento de LED ao longo das rampas
   [-1, 1].forEach(s => [XB + 0.14, XW - 0.22].forEach(x => {
     const pts = []; for (let z = 1.2; z <= 16.6; z += 0.25) pts.push(new THREE.Vector3(s * x, alturaEm(z) + 0.012, z));
-    g4.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 80, 0.012, 6), mLed));
+    g4.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 80, 0.02, 6), mLed));
   }));
   const mVidro = new THREE.MeshPhysicalMaterial({ color: 0xBFE3F2, transparent: true, opacity: 0.25, roughness: 0.05, metalness: 0, side: THREE.DoubleSide });
   [-1, 1].forEach(s => { caixa(BW, 1.05, 0.02, s * BC, 0.62 + 0.525, 16.70, mVidro, g4); caixa(BW, 0.04, 0.06, s * BC, 0.62 + 1.07, 16.70, mInox, g4); });
