@@ -13,7 +13,7 @@ Os dois cenários usam a mesma base: a infraestrutura do essencial já fica pron
 | Som principal | 2 colunas de voz na parede ao lado da boca de cena (SOM-01), 2 colunas de delay ≈ 30 ms nas laterais (SOM-04), DSP com presets (SOM-08), amplificação (SOM-09), mesa digital 16 canais (SOM-06) | Cobertura uniforme e fala clara da 1ª à última fileira, sem excitar a reverberação |
 | Microfones | Púlpito, 2 canais sem fio, 4 com fio, 2 DIs, 2 retornos | Falas institucionais, perguntas, contingência |
 | Operação | Painel de cenas (SOM-15), treinamento (SRV-05) | Escola opera sem técnico |
-| Acústica | Forro de madeira cinza claro fechando as janelas altas (ACU-06) + placas difusoras 120 × 60 cm do topo do beiral (≈ 3,50 m) nas laterais e da faixa azul no fundo, até o forro, ≈ 210 m² (ACU-01) + cortinas de fundo e de boca de cena (ACU-04) | TR de ≈ 1,4–2,2 s para ≈ 1,1 s (estimado, ocupado) |
+| Acústica | Forro de madeira cinza claro fechando as janelas altas (ACU-06) + placas difusoras 120 × 60 cm no beiral e no dente de serra (a partir de ≈ 3,20 m) nas laterais e da faixa azul no fundo, até o forro, ≈ 220 m² (ACU-01) + cortinas de fundo e de boca de cena (ACU-04) | TR de ≈ 1,4–2,2 s para ≈ 1,1 s (estimado, ocupado) |
 | Imagem | Projeção laser + tela (VID-03), seletor de fontes (VID-04), monitor de retorno | Conteúdo visível com investimento menor |
 | Luz | Varas dentro do palco, atrás da boca de cena, com elipsoidais, wash e contraluz (LUZ-01 a 04), controle DMX por cenas, controle da luz de plateia | Rosto iluminado, cenas simples |
 | Acessibilidade | 6 espaços P.C.R. + 6 assentos reservados (ARQ-05); confirmar a plataforma elevatória do palco (ARQ-09) | Atende o Dec. 5.296/2004 e a NBR 9050 |

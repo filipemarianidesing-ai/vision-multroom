@@ -367,7 +367,7 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
   let vooP = null, vooT = null;
   // ===================== geometria (da planta calibrada)
   const Z_REC = 1.45;   // recuo ao lado do palco, medido na planta vetorial
-  const PE = 6.5, H_INF = 3.2, H_BEI = H_INF + 0.30, X_BEI = 7.40, H_FAIXA = 3.0, XW = 9.30, YF = 18.70, XA = 0.75, BW = 6.55, XB = XA + BW, BC = (XA + XB) / 2, XE = XB + 0.84;   // XA = meio corredor central; XB = borda externa dos blocos (= face interna dos pilares redondos, 7,45 − 0,15); XE = eixo das escadas laterais
+  const PE = 6.5, H_INF = 3.2, H_BEI = H_INF + 0.40, X_BEI = 7.40, H_FAIXA = 3.0, XW = 9.30, YF = 18.70, XA = 0.75, BW = 6.55, XB = XA + BW, BC = (XA + XB) / 2, XE = XB + 0.84;   // XA = meio corredor central; XB = borda externa dos blocos (= face interna dos pilares redondos, 7,45 − 0,15); XE = eixo das escadas laterais
   const PERFIL = [0,0,0,0.01,0.04,0.07,0.11,0.15,0.20,0.26,0.32,0.39,0.46,0.54,0.62];
   const FR = PERFIL.map((_, i) => 2.05 + i);
   const K = 22.677, XC = 242.1, YB = 441.5, M = (x, y) => [(x - XC) / K, (YB - y) / K];
@@ -391,8 +391,8 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
       s: '<ul><li>Carpete em placas, náilon, tráfego intenso, classe de reação ao fogo exigida pelo CBMES</li><li>Faixa antiderrapante contrastante na borda de cada patamar</li><li>Corrimão duplo em aço inox (0,70 e 0,92 m) nas rampas</li><li>Guarda-corpo de vidro laminado no fundo (NBR 14718)</li></ul>' },
     { n: 'Poltronas', t: '<strong>Etapa 5:</strong> poltronas estofadas com assento rebatível, fixadas no patamar, e 6 espaços para cadeira de rodas. Use “Rebater assentos” para ver a passagem livre.',
       s: '<ul><li>Poltrona estofada, encosto alto, assento rebatível por mola/contrapeso</li><li>Braço compartilhado, prancheta escamoteável opcional</li><li>Fixação no patamar com chumbador</li><li>6 espaços P.C.R. + 6 assentos reservados (Dec. 5.296/2004)</li></ul>' },
-    { n: 'Acústica', t: '<strong>Etapa 6:</strong> forro de madeira cinza claro fechando as janelas altas, com difusores retangulares cinza escuro (facetas em diamante) do topo do beiral (≈ 3,50 m) até o forro nas paredes laterais e do topo da faixa azul até o forro no fundo. Cortinas azuis no palco: a da boca de cena vai até o teto.',
-      s: '<ul><li>Placas difusoras retangulares ≈ 120 × 60 cm, facetas em diamante, espuma acústica revestida de tecido, cinza escuro, com classe de reação ao fogo exigida pelo CBMES</li><li>Forro de madeira revestido, cinza claro, fecha as janelas altas e recebe as placas</li><li>Paredes do dente de serra a partir do topo do beiral (≈ 3,50 m) e parede do fundo a partir do topo da faixa azul (≈ 3,0 m), até o forro — ≈ 210 m² (≈ 220 m² com perdas)</li><li>Faixa azul-marinho, marquise e beiral reto de 0,30 m existentes mantidos embaixo</li></ul>' },
+    { n: 'Acústica', t: '<strong>Etapa 6:</strong> forro de madeira cinza claro fechando as janelas altas, com difusores retangulares cinza escuro (facetas em diamante) no beiral (a partir de ≈ 3,20 m) e no dente de serra acima dele até o forro nas paredes laterais e do topo da faixa azul até o forro no fundo. Cortinas azuis no palco: a da boca de cena vai até o teto.',
+      s: '<ul><li>Placas difusoras retangulares ≈ 120 × 60 cm, facetas em diamante, espuma acústica revestida de tecido, cinza escuro, com classe de reação ao fogo exigida pelo CBMES</li><li>Forro de madeira revestido, cinza claro, fecha as janelas altas e recebe as placas</li><li>Face do beiral de 0,40 m e paredes do dente de serra acima dele (a partir de ≈ 3,20 m) e parede do fundo a partir do topo da faixa azul (≈ 3,0 m), até o forro — ≈ 220 m² (≈ 230 m² com perdas)</li><li>Faixa azul-marinho, marquise e beiral reto de 0,40 m existentes mantidos embaixo</li></ul>' },
     { n: 'Som, LED e luz', t: '<strong>Etapa 7:</strong> 2 colunas de voz na parede junto à boca de cena e 2 colunas de delay no meio do auditório, 2 subwoofers 18" no chão, painel LED 4,00 × 3,00 m motorizado, varas de luz dentro do palco e 12 ribaltas RGBW lavando o teto.',
       s: '<ul><li>Colunas de voz principais presas na parede, ao lado da boca de cena</li><li>2 colunas de delay nas paredes laterais, no meio do auditório, com atraso ajustado no processador (chegam junto com o som da frente)</li><li>2 subwoofers 18" lado a lado no chão da plateia, no centro, à frente do palco; desligáveis na palestra</li><li>Painel LED 4,00 × 3,00 m (P2,9) com 2 talhas elétricas</li><li>Varas de luz LED com DMX dentro do palco, atrás da boca de cena</li><li>12 ribaltas RGBW (6 por lado) na extremidade de baixo da parede das janelas, viradas para o teto</li></ul>' },
   ];
@@ -464,7 +464,7 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
   const alturaEm = z => { let h = 0; FR.forEach((f, i) => { if (z >= f - 0.33) h = PERFIL[i]; }); return z > 16.72 ? 0 : h; };
 
   // PE, H_INF e H_FAIXA estimados pelas fotos e vídeos da vistoria (01/12/2026): pé-direito ≈ 6,5 m; faixa azul inferior ≈ 3,0 m
-  // H_BEI/X_BEI: beiral reto de ≈ 0,30 m sobre a marquise, alinhado aos pilares (fotos da vistoria); a parede das janelas começa recuada, em cima dele
+  // H_BEI/X_BEI: beiral reto de ≈ 0,40 m sobre a marquise, alinhado aos pilares, da parede da frente até a parede do fundo (fotos da vistoria); a parede das janelas começa recuada, em cima dele
   // ===================== 0 — existente
   const g0 = E[0];
   caixa(2 * XW, 0.12, YF + Z_REC, 0, -0.06, (YF - Z_REC) / 2, mat(0x6B7080), g0);
@@ -518,13 +518,14 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
   [M(73.2, 183.6), M(73.2, 353.7), M(411.0, 183.6), M(411.0, 353.7)].forEach(([x, z]) => { const c = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.15, H_INF, 20), mat(0xF2F3F5, { roughness: 0.6 })); c.position.set(x, H_INF / 2, z); c.castShadow = true; g0.add(c); });
   [ZZ_E, ZZ_D].forEach((zz, k) => {
     for (let i = 0; i < zz.length - 1; i++) painel(zz[i], zz[i + 1], H_BEI, PE, mParS, g0, 0.12);
-    const s = k ? 1 : -1, z0 = zz[0][1], z1 = zz[zz.length - 1][1];
+    const s = k ? 1 : -1, zB = YF, zF = -Z_REC;   // beiral e laje correm da parede do fundo até a parede da frente
+    const ord = zz[0][1] > zz[zz.length - 1][1] ? zz : zz.slice().reverse();   // do fundo para a frente
     // laje da marquise (reta, dos pilares até a parede do corredor)
-    const sh = new THREE.Shape(); sh.moveTo(s * XW, z0); sh.lineTo(s * X_BEI, z0); sh.lineTo(s * X_BEI, z1); sh.lineTo(s * XW, z1);
+    const sh = new THREE.Shape(); sh.moveTo(s * XW, zB); sh.lineTo(s * X_BEI, zB); sh.lineTo(s * X_BEI, zF); sh.lineTo(s * XW, zF);
     const f = new THREE.Mesh(new THREE.ShapeGeometry(sh), mSof); f.rotation.x = Math.PI / 2; f.position.y = H_INF; g0.add(f);
-    // beiral reto de 0,30 m na frente da marquise + topo dele até a base do dente de serra
-    const bei = painel([s * X_BEI, z0], [s * X_BEI, z1], H_INF, H_BEI, mBei, g0, 0.12); if (bei) bei.userData.info = 'beiral';
-    const sh2 = new THREE.Shape(); sh2.moveTo(s * X_BEI, z0); zz.forEach(p => sh2.lineTo(p[0], p[1])); sh2.lineTo(s * X_BEI, z1);
+    // beiral reto de 0,40 m na frente da marquise + laje no topo dele até a base do dente de serra (vista de cima: reto, sem vazios)
+    const bei = painel([s * X_BEI, zB], [s * X_BEI, zF], H_INF, H_BEI, mBei, g0, 0.12); if (bei) bei.userData.info = 'beiral';
+    const sh2 = new THREE.Shape(); sh2.moveTo(s * X_BEI, zB); sh2.lineTo(ord[0][0], zB); ord.forEach(p => sh2.lineTo(p[0], p[1])); sh2.lineTo(ord[ord.length - 1][0], zF); sh2.lineTo(s * X_BEI, zF);
     const f2 = new THREE.Mesh(new THREE.ShapeGeometry(sh2), mSof); f2.rotation.x = Math.PI / 2; f2.position.y = H_BEI; g0.add(f2);
     for (let z = 0.5; z < YF - 0.5; z += 3.0) caixa(0.12, 0.03, 1.2, s * (XW - 0.55), H_INF - 0.02, z + 0.6, new THREE.MeshBasicMaterial({ color: 0xFFFFFF }), g0);   // luminárias lineares da marquise
   });
@@ -718,8 +719,10 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
         listas[(i + 2 * j) % 3].push(m);
       }
     }
-    // janelas altas ficam nas paredes superiores (dente de serra): o forro de madeira fecha as janelas e recebe as placas, do topo do beiral (≈ 3,50 m) até o forro
+    // janelas altas ficam nas paredes superiores (dente de serra): o forro de madeira fecha as janelas e recebe as placas, do topo do beiral (≈ 3,60 m) até o forro; a face do beiral também recebe uma fiada de placas
     [ZZ_E, ZZ_D].forEach(zz => { for (let i = 0; i < zz.length - 1; i++) face(zz[i], zz[i + 1], H_BEI + 0.02, PE_TOPO - 0.05); });
+    // placas também na face do beiral (0,40 m), alinhadas com as de cima, da parede do fundo até a parede da frente
+    [-1, 1].forEach(s => face([s * (X_BEI - 0.07), YF - 0.02], [s * (X_BEI - 0.07), -Z_REC + 0.02], H_INF + 0.02, H_BEI - 0.01));
     face([-XW + 0.02, YF - 0.02], [XW - 0.02, YF - 0.02], H_FAIXA + 0.05, PE_TOPO - 0.05);
     listas.forEach((l, k) => { if (!l.length) return; const im = new THREE.InstancedMesh(geo, tons[k], l.length); l.forEach((m, i) => im.setMatrixAt(i, m)); im.castShadow = true; im.receiveShadow = true; im.userData.info = 'difusor'; grp.add(im); });
   }
@@ -946,8 +949,8 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
     { l: 5, p: [-3.5, 0.95, 9.5], t: 'Poltrona com assento rebatível', d: 'Poltronas estofadas, assento que levanta sozinho e libera a passagem. A escola escolhe a cor e o tecido.' },
     { l: 5, p: [-5.9, 0.35, 11.35], t: 'Espaço para cadeira de rodas', d: 'São 6 espaços com lugar para acompanhante, na frente, no meio e no fundo, com boa visão do palco.' },
     { l: 6, p: [0, 4.5, 18.5], t: 'Difusores na parede do fundo', d: 'Placas retangulares cinza escuro, com facetas em diamante, sobre o forro de madeira cinza claro, do topo da faixa azul até o forro.' },
-    { l: 6, p: [-7.9, 4.6, 4.6], t: 'Janelas fechadas e difusores', d: 'O forro de madeira cinza claro fecha as janelas altas do dente de serra e recebe as placas difusoras cinza escuro, do topo do beiral (≈ 3,50 m) até o forro.' },
-    { l: 6, p: [-7.36, 3.35, 10.0], t: 'Faixa azul e marquise', d: 'A faixa azul-marinho, a marquise branca com luminárias e o beiral reto de 0,30 m na frente dela (alinhado aos pilares) ficam como estão. A parede das janelas começa recuada, em cima do beiral.' },
+    { l: 6, p: [-7.9, 4.6, 4.6], t: 'Janelas fechadas e difusores', d: 'O forro de madeira cinza claro fecha as janelas altas do dente de serra e recebe as placas difusoras cinza escuro; as placas continuam na face do beiral, de ≈ 3,20 m até o forro.' },
+    { l: 6, p: [-7.36, 3.35, 10.0], t: 'Faixa azul e marquise', d: 'A faixa azul-marinho, a marquise branca com luminárias e o beiral reto de 0,40 m na frente dela (alinhado aos pilares) ficam como estão. A parede das janelas começa recuada, em cima do beiral.' },
     { l: 7, p: [-7.6, 4.3, 14.0], t: 'Ribaltas RGBW', d: 'Seis barras de LED RGBW de cada lado, na extremidade de baixo da parede das janelas, lavando parede e teto com a cor da cena.' },
     { l: 6, p: [0, 3.2, -6.0], t: 'Cortinas do palco', d: 'Cortina da boca de cena do piso do palco até o teto, com bambinela e galão dourado. Cortina de fundo também até o teto, com a porta do fundo atrás; o painel de LED fica na frente dela e sobe nas talhas.' },
     { l: 7, p: [-5.0, 3.3, -1.33], t: 'Colunas de voz principais', d: 'Duas colunas de voz presas na parede, ao lado da boca de cena, viradas para a plateia.' },
@@ -1028,8 +1031,8 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
       chips: [['265', 'lugares (257 + 8 P.C.R.)'], ['361,7 m²', 'de plateia'], ['15', 'fileiras']] },
     { id: 'arq', aba: 'Arquibancada', k: 'Arquibancada e acessibilidade', t: 'Todos veem o palco. Ninguém encontra degrau.', x: 'O piso sobe até +0,82 m na última fileira. O aluno cadeirante entra pela porta do fundo, segue pela rampa do corredor do fundo e desce pelo corredor central até a frente: sem nenhum degrau (rota em verde).', cam: [[-2.5, 14.5, 24.5], [0.0, 0.0, 8.5]], amp: true, rota: true, dur: 11000,
       chips: [['+0,82 m', 'última fileira'], ['8,3 %', 'rampa máxima'], ['0', 'degraus na rota'], ['6', 'espaços P.C.R.']] },
-    { id: 'acu', aba: 'Acústica', k: 'Tratamento acústico', t: 'Fala clara da primeira à última fileira', x: 'Forro de madeira cinza claro fecha as janelas altas e recebe placas difusoras de 120 × 60 cm com facetas em diamante, do topo do beiral de 0,30 m até o forro nas laterais e da faixa azul até o forro no fundo.', cam: [[2.5, 2.4, 9.5], [-1.0, 3.6, 18.6]], dur: 9000,
-      chips: [['≈ 210 m²', 'de difusores'], ['1,0–1,1 s', 'reverberação prevista'], ['120 × 60', 'cm por placa']] },
+    { id: 'acu', aba: 'Acústica', k: 'Tratamento acústico', t: 'Fala clara da primeira à última fileira', x: 'Forro de madeira cinza claro fecha as janelas altas e recebe placas difusoras de 120 × 60 cm com facetas em diamante, no beiral de 0,40 m e no dente de serra acima dele até o forro nas laterais e da faixa azul até o forro no fundo.', cam: [[2.5, 2.4, 9.5], [-1.0, 3.6, 18.6]], dur: 9000,
+      chips: [['≈ 220 m²', 'de difusores'], ['1,0–1,1 s', 'reverberação prevista'], ['120 × 60', 'cm por placa']] },
     { id: 'som', aba: 'Som', k: 'Sonorização', t: 'O som chega igual em todos os lugares', x: 'Colunas de voz ao lado da boca de cena cobrem até o meio; colunas de delay nas laterais, atrasadas cerca de 30 ms, cobrem o fundo. Dois subwoofers de 18" no centro, à frente do palco.', cam: [[-9.5, 13.5, 21.5], [0, 0.8, 7.0]], amp: true, som: true, dur: 11000,
       chips: [['2 + 2', 'colunas de voz e de delay'], ['≈ 30 ms', 'atraso do delay'], ['2 × 18"', 'subwoofers']] },
     { id: 'luz', aba: 'Luz cênica', k: 'Iluminação cênica', t: 'Uma cena de cor em um toque', x: 'Doze ribaltas RGBW sobre a marquise lavam paredes e teto de cor; três varas dentro do palco iluminam quem se apresenta. Azul, verde, vermelho, rosa: cenas prontas no controle.', cam: [[-1.2, 2.3, 0.6], [0.4, 4.4, 15.5]], show: true, cores: true, dur: 14000,
@@ -1203,7 +1206,7 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
     'Espaço para cadeira de rodas': 'Lugares reservados com acompanhante e boa visão',
     'Difusores na parede do fundo': 'Placas que espalham o som e cortam o eco',
     'Janelas fechadas e difusores': 'Forro de madeira fecha as janelas e recebe as placas',
-    'Faixa azul e marquise': 'Existentes, com beiral reto de 0,30 m na frente',
+    'Faixa azul e marquise': 'Existentes, com beiral reto de 0,40 m na frente',
     'Ribaltas RGBW': '12 barras de LED que pintam o teto com a cor da cena',
     'Cortinas do palco': 'Boca de cena e fundo em veludo, até o teto',
     'Colunas de voz principais': 'Na parede ao lado do palco · cobrem até o meio',
@@ -1212,7 +1215,7 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
     'Painel de LED 4,00 × 3,00 m': 'P2,9 · sobe nas talhas para liberar o palco',
     'Varas de luz dentro do palco': 'Refletores LED com DMX e cenas prontas',
     'Operação': 'Mesa de som, luz e vídeo na última fileira',
-    'Placa difusora "diamante"': '120 × 60 cm, facetas em diamante · ≈ 210 m² no total',
+    'Placa difusora "diamante"': '120 × 60 cm, facetas em diamante · ≈ 220 m² no total',
     'Forro de madeira cinza claro': 'Fecha as janelas altas e recebe as placas difusoras',
     'Painéis de LED do forro': 'Luz de serviço, dimerizável nas cenas',
     'Poltrona estofada': 'Assento rebatível, tecido antichama · ajuda a absorver o som',
