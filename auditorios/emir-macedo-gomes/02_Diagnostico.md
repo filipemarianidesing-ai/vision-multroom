@@ -127,7 +127,7 @@ A planta arquitetônica disponível (recorte da prancha 02/08 do PSCIP) tem só 
 | Portas | duas portas duplas de saída no fundo e duas na frente, junto ao palco (madeira, visor, placa SAÍDA) | manter |
 | Piso | plano, carpete azul sobre o piso; cadeiras soltas | — |
 
-Consequências para o projeto: as janelas a fechar com o forro de madeira são as **altas**; os difusores vão da faixa azul (≈ 3,0–3,2 m) até o forro; o ar-condicionado existente garante a ventilação com as janelas fechadas (conferir capacidade e retorno de ar); as nuvens acústicas foram retiradas porque conflitam com os painéis de LED do forro.
+Consequências para o projeto: as janelas a fechar com o forro de madeira são as **altas**; os difusores vão do beiral (≈ 3,20 m nas laterais; ≈ 3,68 m no fundo, acima do console das ribaltas) até o forro; o ar-condicionado existente garante a ventilação com as janelas fechadas (conferir capacidade e retorno de ar); as nuvens acústicas foram retiradas porque conflitam com os painéis de LED do forro.
 
 
 ## Revisão de compatibilização (03/12/2026)

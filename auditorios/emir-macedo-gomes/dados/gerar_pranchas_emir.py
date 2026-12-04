@@ -215,7 +215,7 @@ for zz in (ZZ_E, ZZ_D):
         luz.append(R(mx - 0.25, my - 0.25, mx + 0.25, my + 0.25, cor="luz", opacidade=0.9))
 for x in (-5.4, -1.8, 1.8, 5.4):   # 4 ribaltas na parede do fundo, no mesmo nível das laterais
     luz.append(R(x - 0.5, 18.25, x + 0.5, 18.45, cor="luz", opacidade=0.9))
-luz.append(T(-6.8, 0.25, "RIBALTAS RGBW (16): 6 por lado sobre o beiral + 4 na parede do fundo, todas a ≈ 3,65 m, viradas para o teto", cor="luz", tam=6, negrito=True))
+luz.append(T(-6.8, 0.25, "RIBALTAS RGBW (16): U no nível do beiral: 6 por lado + 4 no console do fundo, ≈ 3,65 m, viradas para o teto", cor="luz", tam=6, negrito=True))
 # luz de serviço (branca fria 6500 K): 20 luminárias lineares no forro, circuito próprio
 for x in (-6.6, -2.2, 2.2, 6.6):
     for z in (2.15, 5.75, 9.35, 12.95, 16.55):
@@ -241,7 +241,7 @@ for zz in (ZZ_E, ZZ_D):
         if abs(a[0] - b[0]) < 0.05: continue
         acu.append(L([a, b], cor="acu", espessura=3.2))
 acu.append(T(-6.9, 14.2, "PAREDES SUPERIORES: forro de madeira cinza claro (fecha as janelas) + placas diamante cinza escuro, do beiral (≈ 3,20 m) ao forro", cor="acu", tam=5.6, negrito=True))
-acu.append(R(-XW, 18.45, XW, 18.7, cor="acu", opacidade=0.85, tag="FUNDO: forro de madeira + placas diamante, do topo da faixa azul (≈ 3,0 m) ao forro", tag_desloc=[-190, -10]))
+acu.append(R(-XW, 18.45, XW, 18.7, cor="acu", opacidade=0.85, tag="FUNDO: console das ribaltas no nível do beiral (U); placas de ≈ 3,68 m ao forro", tag_desloc=[-190, -10]))
 acu.append(T(-4.8, 3.2, "Teto frontal refletor (mantém reflexão útil da fala)", cor="cinza", tam=6))
 acu.append(L([[-3.0, -6.05], [3.0, -6.05]], cor="acu", espessura=3.0, tag="CORTINA DE FUNDO", tag_desloc=[30, -2]))
 for s in (-1, 1):
@@ -339,7 +339,7 @@ layout = {"pranchas": [
         ((0.35, 0.55, 0.85), "ret", "Luz de serviço: luminárias lineares LED 6500 K (branca fria) no forro, em circuito próprio com botoeira junto às portas e cena “Serviço” na mesa: acende tudo para a saída e a limpeza; independente da luz de plateia dimerizável."),
         ("luz", "circ", "Balizadores de LED de parede (39), embutidos a 25 cm do piso nas paredes das rampas (fundo e laterais): facho rasante 1–3 W, 24 V, IP54, em circuito DMX próprio (fixo, sequencial, pulsar, cores) e no circuito de emergência para manter a rota acessível iluminada."),
         ("luz", "circ", "Refletores LED: elipsoidais na PALCO-1 (frontal, com facas para não atingir o LED), wash RGBW na PALCO-2 e contraluz/moving na PALCO-3."),
-        ("luz", "ret", "Ribaltas RGBW (16): 6 por lado sobre o beiral da marquise e 4 na parede do fundo, todas a ≈ 3,65 m, lavando as paredes de difusores e o teto; splitter DMX e quadro de luz."),
+        ("luz", "ret", "Ribaltas RGBW (16): 6 por lado sobre o beiral da marquise e 4 no console do fundo, que continua o beiral em U, todas a ≈ 3,65 m, abaixo das placas, lavando as paredes de difusores e o teto; splitter DMX e quadro de luz."),
         ("video", "ret", "Painel LED (referência para controle de luz incidente)."),
      ],
      "notas": [
@@ -353,12 +353,12 @@ layout = {"pranchas": [
     {"codigo": "ACU-01", "titulo": "Tratamento acústico — placas difusoras diamante", "descricao": "Perímetro acima das janelas (laterais e fundo), cortinas de palco e pontos de vedação",
      "itens": acu,
      "legenda": LEG_BASE + [
-        ("acu", "ret", "Placas difusoras diamante ≈ 120 × 60 cm, cinza escuro: espuma acústica 50 mm revestida de tecido, classe de reação ao fogo conforme CBMES — sobre forro de madeira cinza claro que fecha as janelas altas, do beiral (≈ 3,20 m) ao forro nas paredes superiores, cobrindo a face do beiral e do topo da faixa azul (≈ 3,0 m) ao forro no fundo."),
+        ("acu", "ret", "Placas difusoras diamante ≈ 120 × 60 cm, cinza escuro: espuma acústica 50 mm revestida de tecido, classe de reação ao fogo conforme CBMES — sobre forro de madeira cinza claro que fecha as janelas altas, do beiral (≈ 3,20 m) ao forro nas paredes superiores, cobrindo a face do beiral e, no fundo, do nível do beiral (≈ 3,68 m, acima do console das ribaltas) ao forro."),
         ("acu", "linha", "Cortinas de palco: fundo, pernas, bambolinas e boca de cena (veludo pregueado com afastamento)."),
      ],
      "notas": [
         "Placas diamante cinza escuro (espuma 50 mm revestida de tecido acústico) sobre forro de madeira revestido de tecido cinza claro, que fecha as janelas altas: ≈ 220 m² com pé-direito de 6,5 m (estimado pelas fotos — confirmar com trena a laser). TR estimado cai de 1,4–2,2 s para ≈ 1,1 s (500–1 kHz, ocupado), dentro da meta de fala da DIN 18041. Sem nuvens no teto.",
-        "Faixa azul-marinho (até ≈ 3,0 m), marquise (≈ 3,2 m) e beiral reto de 0,40 m (até ≈ 3,60 m) existentes ficam como estão; nas laterais as placas começam na face do beiral, no fundo no topo da faixa azul, e vão até o forro.",
+        "Faixa azul-marinho (até ≈ 3,0 m), marquise (≈ 3,2 m) e beiral reto de 0,40 m (até ≈ 3,60 m) existentes ficam como estão; nas laterais as placas começam na face do beiral, no fundo acima do console das ribaltas, que continua a linha do beiral em U, e vão até o forro.",
         "Espuma absorve pouco nos graves (125 Hz): o TR em baixa frequência fica um pouco acima da meta; corrigir, se preciso, com cortinas pesadas ou caixas de grave no fundo do palco.",
         "Áreas finais só após medir TR (ISO 3382-2) e ruído de fundo (NBR 10152:2017) e levantar pé-direito, forro e materiais.",
         "Paredes superiores em dente de serra: as placas acompanham todas as faces, mantendo o desenho original; as quinas em diamante espalham o som que não é absorvido, evitando eco e reflexões concentradas.",
@@ -449,7 +449,7 @@ for yy in (11.4, 14.4, 17.0):
 # pé-direito (estimado pelas fotos), faixa azul e marquise
 for H, lab, xl, yl in ((6.5, "forro ≈ 6,5 m (estimado pelas fotos — confirmar)", -6.9, 6.58),
                        (3.6, "beiral reto 0,40 m (3,20 → 3,60 m): ribaltas; placas na face do beiral e acima", 9.6, 3.72),
-                       (3.2, "", 0, 0), (3.0, "faixa azul até ≈ 3,0 m: início das placas no fundo", 0.3, 2.78)):
+                       (3.2, "", 0, 0), (3.0, "faixa azul até ≈ 3,0 m", 0.3, 2.78)):
     s = pg.new_shape(); s.draw_line(Q(-7.0, H), Q(18.7, H)); s.finish(color=(0.6, 0.6, 0.6), width=0.5, dashes="[6 3] 0"); s.commit()
     if lab: p.texto(Q(xl, yl), lab, size=6, cor="cinza")
 # beiral em vista (parede lateral ao fundo do corte): faixa entre a marquise e o topo do beiral
