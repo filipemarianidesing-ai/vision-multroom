@@ -214,6 +214,13 @@ for zz in (ZZ_E, ZZ_D):
         mx, my = (a[0] + b[0]) / 2, (a[1] + b[1]) / 2
         luz.append(R(mx - 0.25, my - 0.25, mx + 0.25, my + 0.25, cor="luz", opacidade=0.9))
 luz.append(T(-6.8, 1.2, "RIBALTAS RGBW (12): 6 por lado, sobre o beiral (≈ 3,65 m), viradas para o teto", cor="luz", tam=6, negrito=True))
+# balizadores de LED de parede (facho rasante): rampa do fundo e rampas laterais, a 25 cm do piso
+for i in range(17):
+    luz.append(C(-8.8 + i * 1.10, 18.58, raio_m=0.09, cor="luz"))
+for s_ in (-1, 1):
+    for k in range(11):
+        luz.append(C(s_ * 9.18, 16.0 - k * 1.40, raio_m=0.09, cor="luz"))
+luz.append(T(-6.6, 18.15, "BALIZADORES LED (39): 17 na parede do fundo + 11 em cada parede lateral, h = 25 cm do piso, facho rasante na rampa", cor="luz", tam=5.6, negrito=True))
 luz.append(R(0.80, 15.80, 2.85, 16.62, cor="luz", opacidade=0.5, tag="FOH: mesa DMX", tag_desloc=[-30, -16]))
 luz.append(R(-8.4, -1.6, -7.8, -2.3, cor="luz", opacidade=0.9, tag="SPLITTER DMX / QD-LUZ", tag_desloc=[-20, 30]))
 luz.append(R(-2.0, -6.04, 2.0, -5.88, cor="video", opacidade=0.9))
@@ -322,6 +329,7 @@ layout = {"pranchas": [
      "itens": luz,
      "legenda": LEG_BASE + [
         ("luz", "linha", "3 varas de luz dentro do palco, atrás da boca de cena: PALCO-1 (8,0 m), PALCO-2 (7,4 m) e PALCO-3 (6,6 m), a ≈ 5,2 m."),
+        ("luz", "circ", "Balizadores de LED de parede (39), embutidos a 25 cm do piso nas paredes das rampas (fundo e laterais): facho rasante 1–3 W, 24 V, IP54, em circuito DMX próprio (fixo, sequencial, pulsar, cores) e no circuito de emergência para manter a rota acessível iluminada."),
         ("luz", "circ", "Refletores LED: elipsoidais na PALCO-1 (frontal, com facas para não atingir o LED), wash RGBW na PALCO-2 e contraluz/moving na PALCO-3."),
         ("luz", "ret", "Ribaltas RGBW (12) sobre o beiral da marquise (≈ 3,65 m), lavando a parede de difusores e o teto; splitter DMX e quadro de luz."),
         ("video", "ret", "Painel LED (referência para controle de luz incidente)."),

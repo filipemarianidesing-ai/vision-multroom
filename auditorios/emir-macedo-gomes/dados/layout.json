@@ -5870,6 +5870,453 @@
      "negrito": true
     },
     {
+     "tipo": "circ",
+     "pts": [
+      [
+       -8.8,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -7.700000000000001,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -6.6000000000000005,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -5.5,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -4.4,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -3.3000000000000007,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -2.2,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -1.0999999999999996,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       0.0,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       1.0999999999999996,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       2.1999999999999993,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       3.3000000000000007,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       4.4,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       5.5,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       6.600000000000001,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       7.699999999999999,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       8.8,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       16.0
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       14.6
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       13.2
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       11.8
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       10.4
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       9.0
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       7.600000000000001
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       6.200000000000001
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       4.800000000000001
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       3.4000000000000004
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       2.0
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       16.0
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       14.6
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       13.2
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       11.8
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       10.4
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       9.0
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       7.600000000000001
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       6.200000000000001
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       4.800000000000001
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       3.4000000000000004
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       2.0
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -6.6,
+       18.15
+      ],
+      [
+       -6.6,
+       18.15
+      ]
+     ],
+     "texto": "BALIZADORES LED (39): 17 na parede do fundo + 11 em cada parede lateral, h = 25 cm do piso, facho rasante na rampa",
+     "espessura": 0.01,
+     "cor": "luz",
+     "tam": 5.6,
+     "negrito": true
+    },
+    {
      "tipo": "ret",
      "pts": [
       [
@@ -5979,6 +6426,11 @@
      "luz",
      "linha",
      "3 varas de luz dentro do palco, atrás da boca de cena: PALCO-1 (8,0 m), PALCO-2 (7,4 m) e PALCO-3 (6,6 m), a ≈ 5,2 m."
+    ],
+    [
+     "luz",
+     "circ",
+     "Balizadores de LED de parede (39), embutidos a 25 cm do piso nas paredes das rampas (fundo e laterais): facho rasante 1–3 W, 24 V, IP54, em circuito DMX próprio (fixo, sequencial, pulsar, cores) e no circuito de emergência para manter a rota acessível iluminada."
     ],
     [
      "luz",

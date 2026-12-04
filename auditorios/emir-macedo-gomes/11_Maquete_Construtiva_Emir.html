@@ -98,6 +98,11 @@ h1 { font-family: var(--f-head); font-weight: 400; letter-spacing: .02em; }
 .menu { position: absolute; bottom: calc(100% + 10px); right: 0; z-index: 20; width: max-content; max-width: min(440px, calc(100vw - 32px)); box-sizing: border-box;
   background: #172133; border: 1px solid var(--line); border-radius: 10px; padding: 10px; box-shadow: 0 10px 30px rgba(0,0,0,.45); }
 .menu .grupo { display: flex; flex-wrap: wrap; gap: 6px; }
+#mLuz { width: 360px; max-width: calc(100vw - 24px); max-height: 72vh; overflow-y: auto; }
+#mLuz .mTit { margin: 10px 0 6px; font-size: 12px; letter-spacing: .04em; color: #9FB0C8; }
+#mLuz .mTit:first-child { margin-top: 0; }
+#mLuz .cores button { width: 30px; height: 30px; padding: 0; border-radius: 50%; background: var(--c); border: 2px solid rgba(255,255,255,.25); }
+#mLuz .cores button.ativo { background: var(--c); border-color: #F2C14E; box-shadow: 0 0 0 2px rgba(242,193,78,.35); }
 #app #btAbrir { position: absolute; top: auto; left: auto; right: max(12px, env(safe-area-inset-right, 0px)); bottom: calc(12px + env(safe-area-inset-bottom, 0px)); }
 body.limpo #barra, body.limpo #detalhes { display: none !important; }
 body.intro #barra { display: none; }
@@ -114,6 +119,7 @@ body.girando #hsCamada { opacity: 0; pointer-events: none; }
   #barra { position: relative; }
   .mwrap { position: static; }
   .menu { left: max(12px, env(safe-area-inset-left, 0px)); right: max(12px, env(safe-area-inset-right, 0px)); bottom: calc(100% + 8px); width: auto; max-width: none; }
+  #mLuz { width: auto; max-width: none; }
   #app #detalhes { position: fixed; left: 0; right: 0; bottom: 0; top: auto; width: auto; max-height: 62%; z-index: 30; border-left: 0; border-top: 1px solid var(--line); border-radius: 14px 14px 0 0;
     padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); padding-left: max(16px, env(safe-area-inset-left, 0px)); }
 }
@@ -339,6 +345,20 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
     <button id="btLuz" aria-pressed="false">Luz: degraus</button>
     <button id="btSom" aria-pressed="false">Caminho do som</button>
   </div></div></div>
+        <div class="mwrap"><button id="btLuzes" aria-expanded="false" aria-controls="mLuz">Luzes ▴</button><div class="menu" id="mLuz" hidden>
+    <p class="mTit">Cenas prontas</p><div class="grupo">
+      <button data-cena="aula">Aula</button><button data-cena="formatura">Formatura</button><button data-cena="show">Show</button><button data-cena="palestra">Palestra</button><button data-cena="video">Vídeo no LED</button>
+    </div>
+    <p class="mTit">Liga / desliga</p><div class="grupo">
+      <button data-lz="teto" aria-pressed="true">Luz do teto</button><button data-lz="marq" aria-pressed="true">Marquise</button><button data-lz="corr" aria-pressed="true">LED dos corredores</button><button data-lz="bal" aria-pressed="true">Balizadores das rampas</button><button data-lz="rib" aria-pressed="true">Ribaltas</button>
+    </div>
+    <p class="mTit">Efeito dos balizadores</p><div class="grupo">
+      <button data-ef="fixo">Fixo</button><button data-ef="seq">Sequencial</button><button data-ef="pulsar">Pulsar</button><button data-ef="cores">Cores</button>
+    </div>
+    <p class="mTit">Cor das ribaltas</p><div class="grupo cores">
+      <button data-cr="rgb" title="RGB (uma cor em cada)" aria-label="RGB" style="--c:conic-gradient(#FF2A2A 0 33%,#22DD55 0 66%,#2A5BFF 0)"></button><button data-cr="azul" aria-label="Azul" style="--c:#2A5BFF"></button><button data-cr="verde" aria-label="Verde" style="--c:#22DD55"></button><button data-cr="vermelho" aria-label="Vermelho" style="--c:#FF2A2A"></button><button data-cr="rosa" aria-label="Rosa" style="--c:#FF4FB8"></button><button data-cr="roxo" aria-label="Roxo" style="--c:#8A3CFF"></button><button data-cr="ambar" aria-label="Âmbar" style="--c:#FFB020"></button><button data-cr="branco" aria-label="Branco quente" style="--c:#FFF1DA"></button><button data-cr="ciclo" title="Troca de cor automática" aria-label="Ciclo de cores" style="--c:linear-gradient(90deg,#2A5BFF,#22DD55,#FFB020,#FF2A2A,#FF4FB8)"></button>
+    </div>
+  </div></div>
         <button id="btPlay">▶ Apresentar</button>
         <button id="btDet" aria-expanded="false" aria-controls="detalhes">Detalhes</button>
         <button id="btFechar" title="Só a imagem" aria-label="Esconder a barra e mostrar só a maquete">Só a imagem</button>
@@ -393,8 +413,8 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
       s: '<ul><li>Poltrona estofada, encosto alto, assento rebatível por mola/contrapeso</li><li>Braço compartilhado, prancheta escamoteável opcional</li><li>Fixação no patamar com chumbador</li><li>6 espaços P.C.R. + 6 assentos reservados (Dec. 5.296/2004)</li></ul>' },
     { n: 'Acústica', t: '<strong>Etapa 6:</strong> forro de madeira cinza claro fechando as janelas altas, com difusores retangulares cinza escuro (facetas em diamante) no beiral (a partir de ≈ 3,20 m) e no dente de serra acima dele até o forro nas paredes laterais e do topo da faixa azul até o forro no fundo. Cortinas azuis no palco: a da boca de cena vai até o teto.',
       s: '<ul><li>Placas difusoras retangulares ≈ 120 × 60 cm, facetas em diamante, espuma acústica revestida de tecido, cinza escuro, com classe de reação ao fogo exigida pelo CBMES</li><li>Forro de madeira revestido, cinza claro, fecha as janelas altas e recebe as placas</li><li>Face do beiral de 0,40 m e paredes do dente de serra acima dele (a partir de ≈ 3,20 m) e parede do fundo a partir do topo da faixa azul (≈ 3,0 m), até o forro — ≈ 220 m² (≈ 230 m² com perdas)</li><li>Faixa azul-marinho, marquise e beiral reto de 0,40 m existentes mantidos embaixo</li></ul>' },
-    { n: 'Som, LED e luz', t: '<strong>Etapa 7:</strong> 2 colunas de voz na parede junto à boca de cena e 2 colunas de delay no meio do auditório, 2 subwoofers 18" no chão, painel LED 4,00 × 3,00 m motorizado, varas de luz dentro do palco e 12 ribaltas RGBW lavando o teto.',
-      s: '<ul><li>Colunas de voz principais presas na parede, ao lado da boca de cena</li><li>2 colunas de delay nas paredes laterais, no meio do auditório, com atraso ajustado no processador (chegam junto com o som da frente)</li><li>2 subwoofers 18" lado a lado no chão da plateia, no centro, à frente do palco; desligáveis na palestra</li><li>Painel LED 4,00 × 3,00 m (P2,9) com 2 talhas elétricas</li><li>Varas de luz LED com DMX dentro do palco, atrás da boca de cena</li><li>12 ribaltas RGBW (6 por lado) na extremidade de baixo da parede das janelas, viradas para o teto</li></ul>' },
+    { n: 'Som, LED e luz', t: '<strong>Etapa 7:</strong> 2 colunas de voz na parede junto à boca de cena e 2 colunas de delay no meio do auditório, 2 subwoofers 18" no chão, painel LED 4,00 × 3,00 m motorizado, varas de luz dentro do palco, 12 ribaltas RGBW lavando o teto e balizadores de LED nas paredes das rampas, com facho rasante no piso. No botão Luzes dá para ligar cada circuito e trocar as cores.',
+      s: '<ul><li>Colunas de voz principais presas na parede, ao lado da boca de cena</li><li>2 colunas de delay nas paredes laterais, no meio do auditório, com atraso ajustado no processador (chegam junto com o som da frente)</li><li>2 subwoofers 18" lado a lado no chão da plateia, no centro, à frente do palco; desligáveis na palestra</li><li>Painel LED 4,00 × 3,00 m (P2,9) com 2 talhas elétricas</li><li>Varas de luz LED com DMX dentro do palco, atrás da boca de cena</li><li>12 ribaltas RGBW (6 por lado) na extremidade de baixo da parede das janelas, viradas para o teto</li><li>39 balizadores de LED de parede (17 na rampa do fundo, 11 em cada rampa lateral), facho rasante no piso, circuito DMX com efeitos</li></ul>' },
   ];
   let etapa = ETAPAS.length - 1;
 
@@ -514,6 +534,7 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
   }));
   // marquise lateral (laje branca sob a parede das janelas) e pilares redondos (símbolos ⊗ da planta, confirmados nas fotos)
   const mSof = new THREE.MeshLambertMaterial({ color: 0xE9EBEF, emissive: 0x3A3D44, side: THREE.DoubleSide });
+  const mLumMarq = new THREE.MeshBasicMaterial({ color: 0xFFFFFF });   // luminárias lineares da marquise (circuito próprio no painel de luzes)
   const mBei = new THREE.MeshLambertMaterial({ color: 0xF1F2F4, emissive: 0x44474E, side: THREE.DoubleSide });
   [M(73.2, 183.6), M(73.2, 353.7), M(411.0, 183.6), M(411.0, 353.7)].forEach(([x, z]) => { const c = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.15, H_INF, 20), mat(0xF2F3F5, { roughness: 0.6 })); c.position.set(x, H_INF / 2, z); c.castShadow = true; g0.add(c); });
   [ZZ_E, ZZ_D].forEach((zz, k) => {
@@ -527,7 +548,7 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
     const bei = painel([s * X_BEI, zB], [s * X_BEI, zF], H_INF, H_BEI, mBei, g0, 0.12); if (bei) bei.userData.info = 'beiral';
     const sh2 = new THREE.Shape(); sh2.moveTo(s * X_BEI, zB); sh2.lineTo(ord[0][0], zB); ord.forEach(p => sh2.lineTo(p[0], p[1])); sh2.lineTo(ord[ord.length - 1][0], zF); sh2.lineTo(s * X_BEI, zF);
     const f2 = new THREE.Mesh(new THREE.ShapeGeometry(sh2), mSof); f2.rotation.x = Math.PI / 2; f2.position.y = H_BEI; g0.add(f2);
-    for (let z = 0.5; z < YF - 0.5; z += 3.0) caixa(0.12, 0.03, 1.2, s * (XW - 0.55), H_INF - 0.02, z + 0.6, new THREE.MeshBasicMaterial({ color: 0xFFFFFF }), g0);   // luminárias lineares da marquise
+    for (let z = 0.5; z < YF - 0.5; z += 3.0) caixa(0.12, 0.03, 1.2, s * (XW - 0.55), H_INF - 0.02, z + 0.6, mLumMarq, g0);   // luminárias lineares da marquise
   });
   [-1, 1].forEach(s => painel([s * 4.5, -Z_REC], [s * XW, -Z_REC], 3.0, PE, mPar, g0, 0.15));
   // boca de cena aberta até o forro (a cortina da boca vai até o teto, como na foto da vistoria); o forro continua sobre o palco
@@ -805,6 +826,35 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
       sp.position.copy(pos); sp.target.position.copy(pos).addScaledVector(n, 1.6); sp.target.position.y = PE; ribaltas.add(sp); ribaltas.add(sp.target);
     });
   });
+
+  // balizadores de parede (LED 1–2 cm, facho rasante): rampa do fundo e rampas laterais, lavando o piso de lado
+  const texFacho = (() => { const c = document.createElement('canvas'); c.width = 256; c.height = 128; const x = c.getContext('2d');
+    const g = x.createRadialGradient(128, 130, 2, 128, 130, 118); g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(0.22, 'rgba(255,255,255,0.75)'); g.addColorStop(0.6, 'rgba(255,255,255,0.22)'); g.addColorStop(1, 'rgba(255,255,255,0)');
+    x.fillStyle = g; x.beginPath(); x.moveTo(128, 130); x.arc(128, 130, 120, Math.PI * 1.06, Math.PI * 1.94); x.closePath(); x.fill();
+    x.globalCompositeOperation = 'destination-out'; for (let i = 0; i < 9; i++) { const a = Math.PI * (1.1 + i * 0.1); x.strokeStyle = 'rgba(0,0,0,0.2)'; x.lineWidth = 6; x.beginPath(); x.moveTo(128, 130); x.lineTo(128 + 140 * Math.cos(a), 130 + 140 * Math.sin(a)); x.stroke(); }
+    return new THREE.CanvasTexture(c); })();
+  const texBrilho = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const x = c.getContext('2d'); const g = x.createRadialGradient(32, 32, 0, 32, 32, 32);
+    g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(0.2, 'rgba(255,255,255,0.8)'); g.addColorStop(0.5, 'rgba(255,255,255,0.18)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(c); })();
+  const balizadores = new THREE.Group(); g7.add(balizadores); window.__balizadores = balizadores;
+  const BAL = [], COR_BAL0 = 0xFFC870, mCaixaBal = mat(0x2A2E35, { metalness: 0.5, roughness: 0.4 });
+  function balizador(px, pz, ux, uz, nx, nz, hfun, w, d, ord) {   // (px,pz) na face da parede; u = ao longo da parede; n = para dentro do corredor
+    const y = hfun(px + nx * 0.05, pz + nz * 0.05) + 0.25;
+    const cx0 = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.05, 0.022), mCaixaBal); cx0.position.set(px + nx * 0.011, y, pz + nz * 0.011); cx0.rotation.y = Math.atan2(nx, nz); balizadores.add(cx0);
+    const em = new THREE.Mesh(new THREE.BoxGeometry(0.02, 0.012, 0.006), new THREE.MeshBasicMaterial({ color: COR_BAL0 }));
+    em.position.set(px + nx * 0.024, y - 0.012, pz + nz * 0.024); em.rotation.y = cx0.rotation.y; balizadores.add(em);
+    const g = new THREE.PlaneGeometry(w, d, 8, 8), pos = g.attributes.position;
+    for (let i = 0; i < pos.count; i++) { const u = pos.getX(i), v = pos.getY(i) + d / 2 + 0.02, X = px + ux * u + nx * v, Z = pz + uz * u + nz * v; pos.setXYZ(i, X, hfun(X, Z) + 0.022, Z); }
+    g.computeVertexNormals();
+    const mw = new THREE.MeshBasicMaterial({ color: COR_BAL0, map: texFacho, transparent: true, opacity: 1.0, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide });
+    const wash = new THREE.Mesh(g, mw); wash.renderOrder = 3; balizadores.add(wash);
+    const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: texBrilho, color: COR_BAL0, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false }));
+    glow.position.set(px + nx * 0.04, y - 0.012, pz + nz * 0.04); glow.scale.set(0.11, 0.11, 1); balizadores.add(glow);
+    BAL.push({ em, wash, glow, ord, p: [px + nx * 0.03, y - 0.012, pz + nz * 0.03], n: [nx, nz] });
+  }
+  // rampa do fundo: na parede do fundo, a cada 1,10 m, olhando para a plateia
+  for (let i = 0; i <= 16; i++) { const x = -8.8 + i * 1.10; balizador(x, YF - 0.075, 1, 0, 0, -1, (X) => hFundo(X) + 0.016, 2.6, 1.55, 1 - Math.abs(x) / XW); }
+  // rampas laterais: na parede lateral, a cada 1,40 m
+  [-1, 1].forEach(s => { for (let z = 16.0; z >= 1.9; z -= 1.40) balizador(s * (XW - 0.075), z, 0, 1, -s, 0, (X, Z) => rampaEm(Z) + 0.004, 3.0, 1.65, 1 + (16.0 - z) / 14); });
   window.__modoShow = () => { hemi.intensity = 0.32; amb.intensity = 0.04; sol.intensity = 0.12; mForro.emissive.setHex(0x15171B); mPainelLed.color.setHex(0x3A3D44); };
 
   // sonorização: colunas de voz presas nas paredes (substituem o Line Bonsai suspenso)
@@ -951,6 +1001,7 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
     { l: 6, p: [0, 4.5, 18.5], t: 'Difusores na parede do fundo', d: 'Placas retangulares cinza escuro, com facetas em diamante, sobre o forro de madeira cinza claro, do topo da faixa azul até o forro.' },
     { l: 6, p: [-7.9, 4.6, 4.6], t: 'Janelas fechadas e difusores', d: 'O forro de madeira cinza claro fecha as janelas altas do dente de serra e recebe as placas difusoras cinza escuro; as placas continuam na face do beiral, de ≈ 3,20 m até o forro.' },
     { l: 6, p: [-7.36, 3.35, 10.0], t: 'Faixa azul e marquise', d: 'A faixa azul-marinho, a marquise branca com luminárias e o beiral reto de 0,40 m na frente dela (alinhado aos pilares) ficam como estão. A parede das janelas começa recuada, em cima do beiral.' },
+    { l: 7, p: [-9.0, 0.75, 13.2], t: 'Balizadores das rampas', d: 'Balizadores de LED pequenos (facho de 1–2 cm) na parede, a 25 cm do piso: 17 na rampa do fundo e 11 em cada rampa lateral. Lavam o piso de lado, sem ofuscar, e fazem efeitos (fixo, sequencial, pulsar, cores). Teste no botão Luzes.' },
     { l: 7, p: [-7.6, 4.3, 14.0], t: 'Ribaltas RGBW', d: 'Seis barras de LED RGBW de cada lado, na extremidade de baixo da parede das janelas, lavando parede e teto com a cor da cena.' },
     { l: 6, p: [0, 3.2, -6.0], t: 'Cortinas do palco', d: 'Cortina da boca de cena do piso do palco até o teto, com bambinela e galão dourado. Cortina de fundo também até o teto, com a porta do fundo atrás; o painel de LED fica na frente dela e sobe nas talhas.' },
     { l: 7, p: [-5.0, 3.3, -1.33], t: 'Colunas de voz principais', d: 'Duas colunas de voz presas na parede, ao lado da boca de cena, viradas para a plateia.' },
@@ -1035,7 +1086,7 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
       chips: [['≈ 220 m²', 'de difusores'], ['1,0–1,1 s', 'reverberação prevista'], ['120 × 60', 'cm por placa']] },
     { id: 'som', aba: 'Som', k: 'Sonorização', t: 'O som chega igual em todos os lugares', x: 'Colunas de voz ao lado da boca de cena cobrem até o meio; colunas de delay nas laterais, atrasadas cerca de 30 ms, cobrem o fundo. Dois subwoofers de 18" no centro, à frente do palco.', cam: [[-9.5, 13.5, 21.5], [0, 0.8, 7.0]], amp: true, som: true, dur: 11000,
       chips: [['2 + 2', 'colunas de voz e de delay'], ['≈ 30 ms', 'atraso do delay'], ['2 × 18"', 'subwoofers']] },
-    { id: 'luz', aba: 'Luz cênica', k: 'Iluminação cênica', t: 'Uma cena de cor em um toque', x: 'Doze ribaltas RGBW sobre a marquise lavam paredes e teto de cor; três varas dentro do palco iluminam quem se apresenta. Azul, verde, vermelho, rosa: cenas prontas no controle.', cam: [[-1.2, 2.3, 0.6], [0.4, 4.4, 15.5]], show: true, cores: true, dur: 14000,
+    { id: 'luz', aba: 'Luz cênica', k: 'Iluminação cênica', t: 'Uma cena de cor em um toque', x: 'Doze ribaltas RGBW sobre a marquise lavam paredes e teto de cor; três varas dentro do palco iluminam quem se apresenta; balizadores nas paredes das rampas lavam o piso de lado. Azul, verde, vermelho, rosa: cenas prontas no controle e no botão Luzes.', cam: [[-1.2, 2.3, 0.6], [0.4, 4.4, 15.5]], show: true, cores: true, dur: 14000,
       chips: [['12', 'ribaltas RGBW'], ['3', 'varas no palco'], ['DMX', 'cenas por botão']] },
     { id: 'img', aba: 'Painel LED', k: 'Imagem', t: 'Painel de LED 4,00 × 3,00 m', x: 'Imagem nítida com a luz acesa: abertura de formatura, mostra cultural, vídeos e fotos. Duas talhas elétricas sobem o painel para liberar o palco no teatro.', cam: [[0.0, 1.95, 7.5], [0.0, 3.4, -5.9]], show: true, telao: true, dur: 12000,
       chips: [['4 × 3 m', 'painel de LED'], ['P2,9', 'pixel pitch'], ['motorizado', 'sobe e desce']] },
@@ -1068,6 +1119,61 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
     cTmp.copy(PALETA[(k + PALETA.length - 1) % PALETA.length]).lerp(PALETA[k], f * f * (3 - 2 * f));
     ribM.forEach(r => r.o.material.color.copy(cTmp)); ribL.forEach(r => r.o.color.copy(cTmp));
   }
+  // --- painel de luzes: circuitos independentes, efeito dos balizadores e cor das ribaltas
+  const ribWash = [], ribLed = [];
+  ribaltas.traverse(o => { if (!o.isMesh || !o.material || !o.material.isMeshBasicMaterial) return; if (o.material.blending === THREE.AdditiveBlending) ribWash.push(o); else if (CORES_RIB.includes(o.material.color.getHex())) ribLed.push(o); });
+  const LZ = { teto: true, marq: true, corr: true, bal: true, rib: true, efeito: 'fixo', corRib: 'rgb', corBal: COR_BAL0 };
+  const CORES_NOME = { azul: 0x2A5BFF, verde: 0x22DD55, vermelho: 0xFF2A2A, rosa: 0xFF4FB8, ambar: 0xFFB020, branco: 0xFFF1DA, roxo: 0x8A3CFF };
+  function aplicarLuzes() {
+    if (LZ.teto) { hemi.intensity = 0.95; amb.intensity = 0.18; sol.intensity = 0.7; mForro.emissive.setHex(0x5A5F68); mPainelLed.color.setHex(0xFFFFFF); }
+    else { hemi.intensity = LZ.marq ? 0.36 : 0.24; amb.intensity = 0.03; sol.intensity = 0.06; mForro.emissive.setHex(0x15171B); mPainelLed.color.setHex(0x3A3D44); }
+    mLumMarq.color.setHex(LZ.marq ? 0xFFFFFF : 0x50555E);
+    mLed.color.setHex(LZ.corr ? (LZ.teto ? 0xFFE9B0 : 0xFFF4D6) : 0x3A3A3A);
+    BAL.forEach(b => { b.wash.visible = b.glow.visible = LZ.bal; if (!LZ.bal) b.em.material.color.setHex(0x30333A); });
+    ribWash.forEach(o => { o.visible = LZ.rib; }); ribL.forEach(r => { r.o.intensity = LZ.rib ? 2.2 : 0; });
+    if (!LZ.rib) ribLed.forEach(o => o.material.color.setHex(0x26282D));
+    else if (LZ.corRib === 'rgb') { ribM.forEach(r => r.o.material.color.setHex(r.c0)); ribL.forEach(r => r.o.color.setHex(r.c0)); }
+    else if (LZ.corRib !== 'ciclo') { ribM.forEach(r => r.o.material.color.setHex(CORES_NOME[LZ.corRib])); ribL.forEach(r => r.o.color.setHex(CORES_NOME[LZ.corRib])); }
+    document.querySelectorAll('#mLuz [data-lz]').forEach(b => { const on = !!LZ[b.dataset.lz]; b.classList.toggle('ativo', on); b.setAttribute('aria-pressed', on); });
+    document.querySelectorAll('#mLuz [data-ef]').forEach(b => b.classList.toggle('ativo', b.dataset.ef === LZ.efeito));
+    document.querySelectorAll('#mLuz [data-cr]').forEach(b => b.classList.toggle('ativo', LZ.rib && b.dataset.cr === LZ.corRib));
+  }
+  const cBal = new THREE.Color(), cBal0 = new THREE.Color();
+  function luzesTick(t) {
+    if (LZ.bal && etapa >= 7) {
+      cBal0.setHex(LZ.corBal); const dia = hemi.intensity > 0.6;   // com a luz do teto acesa o facho fica discreto
+      BAL.forEach(b => {
+        let k = 1;
+        if (LZ.efeito === 'seq') { const f = ((t * 0.55 - b.ord * 0.9) % 1 + 1) % 1; k = 0.22 + 0.78 * Math.pow(0.5 + 0.5 * Math.cos(f * Math.PI * 2), 3); }
+        else if (LZ.efeito === 'pulsar') k = 0.3 + 0.7 * (0.5 + 0.5 * Math.sin(t * 2.2));
+        else if (LZ.efeito === 'cores') { cBal0.setHSL(((t * 0.08 + b.ord * 0.35) % 1), 0.95, 0.6); }
+        cBal.copy(cBal0).multiplyScalar(k); b.em.material.color.copy(cBal); b.wash.material.color.copy(cBal).multiplyScalar(dia ? 0.3 : 1); b.glow.material.color.copy(cBal); b.glow.scale.setScalar(0.06 + 0.07 * k);
+      });
+    }
+    if (LZ.rib && LZ.corRib === 'ciclo' && !document.body.classList.contains('apr')) coresRib(t);
+  }
+  window.__luzes = { LZ, aplicar: aplicarLuzes, BAL };
+  const CENAS_LUZ = {
+    aula: { teto: true, marq: true, corr: true, bal: true, rib: false, efeito: 'fixo', corRib: 'rgb' },
+    formatura: { teto: false, marq: true, corr: true, bal: true, rib: true, efeito: 'seq', corRib: 'azul' },
+    show: { teto: false, marq: false, corr: true, bal: true, rib: true, efeito: 'cores', corRib: 'ciclo' },
+    palestra: { teto: false, marq: true, corr: true, bal: true, rib: true, efeito: 'fixo', corRib: 'branco' },
+    video: { teto: false, marq: false, corr: true, bal: true, rib: false, efeito: 'fixo', corRib: 'rgb' }
+  };
+  (() => {
+    const bt = document.getElementById('btLuzes'), m = document.getElementById('mLuz');
+    bt.addEventListener('click', e => { e.stopPropagation(); const on = m.hidden; document.querySelectorAll('.menu').forEach(x => { x.hidden = true; }); document.querySelectorAll('.mwrap > button').forEach(b => b.setAttribute('aria-expanded', 'false')); m.hidden = !on; bt.setAttribute('aria-expanded', on); });
+    m.addEventListener('click', e => {
+      e.stopPropagation(); const b = e.target.closest('button'); if (!b) return;
+      if (etapa < 7) mostrar(7);
+      if (b.dataset.lz) LZ[b.dataset.lz] = !LZ[b.dataset.lz];
+      if (b.dataset.ef) { LZ.efeito = b.dataset.ef; LZ.bal = true; }
+      if (b.dataset.cr) { LZ.corRib = b.dataset.cr; LZ.rib = true; }
+      if (b.dataset.cena) Object.assign(LZ, CENAS_LUZ[b.dataset.cena]);
+      if (b.dataset.cena || b.dataset.lz === 'teto') { document.querySelectorAll('#mLuz [data-cena]').forEach(x => x.classList.toggle('ativo', x === b && !!b.dataset.cena)); }
+      aplicarLuzes();
+    });
+  })();
   // --- telão: imagens que passam
   const telaPadrao = cx.getImageData(0, 0, 1024, 576);
   function centro(t, y, f, c) { cx.font = f; cx.fillStyle = c; cx.textAlign = 'center'; cx.fillText(t, 512, y); }
@@ -1107,7 +1213,7 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
   adRange.addEventListener('input', () => { adTocado = true; adX(adRange.value); });
   // --- galeria
   const GAL = [['dia_fundo', 'Da última fileira'], ['show_fundo', 'Luz de cena, da última fileira'], ['dia_geral', 'Vista geral'], ['dia_palco', 'Do palco para a plateia'], ['show_diag', 'Luz de cena, vista diagonal'],
-    ['dia_diag', 'Diagonal, da frente para o fundo'], ['dia_frente', 'Portas da frente e escada de granito'], ['dia_subs', 'Subwoofers à frente do palco'], ['dia_lateral', 'Corredor lateral até os pilares'], ['dia_rampa', 'Corredor do fundo em rampa, sem degraus'], ['show_palco', 'Luz de cena, do palco']];
+    ['dia_diag', 'Diagonal, da frente para o fundo'], ['dia_frente', 'Portas da frente e escada de granito'], ['dia_subs', 'Subwoofers à frente do palco'], ['dia_lateral', 'Corredor lateral até os pilares'], ['dia_rampa', 'Corredor do fundo em rampa, sem degraus'], ['show_rampa', 'Balizadores lavando a rampa do fundo, à noite'], ['show_palco', 'Luz de cena, do palco']];
   const galTr = $('galTrilho');
   galTr.innerHTML = GAL.map(([f, c]) => `<figure><img src="img/${f}.jpg" alt="${c}" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>${c}</figcaption></figure>`).join('')
     + '<figure data-video><video src="img/video_apresentacao.mp4" controls muted playsinline preload="none" onerror="this.closest(\'figure\').remove()"></video><figcaption>Vídeo da apresentação</figcaption></figure>';
@@ -1208,6 +1314,7 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
     'Janelas fechadas e difusores': 'Forro de madeira fecha as janelas e recebe as placas',
     'Faixa azul e marquise': 'Existentes, com beiral reto de 0,40 m na frente',
     'Ribaltas RGBW': '12 barras de LED que pintam o teto com a cor da cena',
+    'Balizadores das rampas': 'LED de 1–2 cm na parede lavando a rampa de lado · efeitos no botão Luzes',
     'Cortinas do palco': 'Boca de cena e fundo em veludo, até o teto',
     'Colunas de voz principais': 'Na parede ao lado do palco · cobrem até o meio',
     'Colunas de delay': 'Atrasadas ≈ 30 ms: o fundo ouve junto com a frente',
@@ -1288,6 +1395,7 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
     somG.visible = somOn && etapa >= 7;
     if (somG.visible) { const tt = performance.now() / 2600; ONDAS.forEach(o => { const f = (tt + o.f) % 1, d = 0.06 + f * 0.94; o.anel.position.z = d * o.L; o.anel.scale.set(o.rH * d, o.rV * d, 1); o.anel.material.opacity = 0.85 * (1 - f); }); }
     forro.visible = camera.position.y < PE - 0.05;   // vista de fora, por cima: tira o forro para mostrar o interior
+    luzesTick(tNow / 1000);
     aprTick(); controls.update(); renderer.render(scene, camera); requestAnimationFrame(loop);
   })();
 })();
