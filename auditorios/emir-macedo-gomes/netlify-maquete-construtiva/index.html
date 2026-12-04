@@ -246,6 +246,12 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
 #barra #legEtapa { -webkit-line-clamp: 5; }
 @media (max-width: 760px) { .aInfo { flex-direction: column; align-items: flex-start; gap: 8px; } #dica { font-size: 12.5px; } #barra .menus { flex: 1 1 100%; flex-wrap: wrap; min-width: 0; } }
 @media (prefers-reduced-motion: reduce) { .aInfo, #barra .leg, #dica { transition: none; } }
+#tipPeca { position: absolute; z-index: 8; display: grid; gap: 2px; padding: 8px 12px; border-radius: 8px; background: rgba(7,10,16,.9); border: 1px solid rgba(226,176,74,.55);
+  box-shadow: 0 6px 18px rgba(0,0,0,.4); pointer-events: none; opacity: 0; transform: translateY(4px); transition: opacity .2s ease, transform .2s ease; width: max-content; box-sizing: border-box; }
+#tipPeca.ver { opacity: 1; transform: none; }
+#tipPeca b { font: 600 15px var(--f-ui); color: var(--ouro); letter-spacing: .02em; }
+#tipPeca span { font-size: 13.5px; line-height: 1.3; color: #E8ECF2; }
+@media (prefers-reduced-motion: reduce) { #tipPeca { transition: none; } }
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;500;600&display=swap">
 
@@ -257,7 +263,7 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
     <div class="topoAcoes"><button id="btModo">Explorar livre</button><button id="btTela" aria-label="Tela cheia" title="Tela cheia">⛶</button></div>
   </header>
   <div id="palco3d">
-    <div id="dica" aria-hidden="true">Segure o dedo na tela para ver a descrição</div>
+    <div id="dica" aria-hidden="true">Toque numa peça para ver o que é · segure para ver o capítulo</div>
     <div id="cena" aria-label="Maquete construtiva 3D do auditório"></div>
     <div id="hsCamada" aria-label="Pontos de detalhe"></div>
     <button id="btAbrir" aria-label="Mostrar a barra de legenda e controles">☰ Legenda</button>
@@ -704,7 +710,7 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
       const base = new THREE.Matrix4().makeBasis(t, n, v);
       const nu = Math.max(1, Math.round(L / TU)), nv = Math.max(1, Math.round((z1 - z0) / TV)), du = L / nu, dv = (z1 - z0) / nv;
       const back = new THREE.Mesh(new THREE.BoxGeometry(L, z1 - z0, 0.025), fundoMat);
-      back.position.set(mid.x + n.x * 0.02, (z0 + z1) / 2, mid.z + n.z * 0.02); back.rotation.y = -Math.atan2(dz, dx); grp.add(back); if (soForro) return;
+      back.position.set(mid.x + n.x * 0.02, (z0 + z1) / 2, mid.z + n.z * 0.02); back.rotation.y = -Math.atan2(dz, dx); back.userData.info = 'forroMadeira'; grp.add(back); if (soForro) return;
       for (let i = 0; i < nu; i++) for (let j = 0; j < nv; j++) {
         const p = new THREE.Vector3(a[0] + dx * (i + 0.5) / nu, z0 + dv * (j + 0.5), a[1] + dz * (i + 0.5) / nu).addScaledVector(n, 0.08);
         const m = base.clone().scale(new THREE.Vector3(du * 0.90, 1, dv * 0.84)); m.setPosition(p);
@@ -714,7 +720,7 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
     // janelas altas ficam nas paredes superiores (dente de serra): o forro de madeira fecha as janelas e recebe as placas, do topo da faixa até o forro
     [ZZ_E, ZZ_D].forEach(zz => { for (let i = 0; i < zz.length - 1; i++) face(zz[i], zz[i + 1], H_INF, PE_TOPO - 0.05); });
     face([-XW + 0.02, YF - 0.02], [XW - 0.02, YF - 0.02], H_FAIXA + 0.05, PE_TOPO - 0.05);
-    listas.forEach((l, k) => { if (!l.length) return; const im = new THREE.InstancedMesh(geo, tons[k], l.length); l.forEach((m, i) => im.setMatrixAt(i, m)); im.castShadow = true; im.receiveShadow = true; grp.add(im); });
+    listas.forEach((l, k) => { if (!l.length) return; const im = new THREE.InstancedMesh(geo, tons[k], l.length); l.forEach((m, i) => im.setMatrixAt(i, m)); im.castShadow = true; im.receiveShadow = true; im.userData.info = 'difusor'; grp.add(im); });
   }
   difusoresDiamante(g6, PE);
   // nuvens acústicas
@@ -730,7 +736,7 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
     const pos = geo.attributes.position;
     for (let i = 0; i < pos.count; i++) pos.setZ(i, Math.sin(pos.getX(i) * 18) * 0.06);
     geo.computeVertexNormals();
-    const m = new THREE.Mesh(geo, mat(cor, { side: THREE.DoubleSide, roughness: 1 }));
+    const m = new THREE.Mesh(geo, mat(cor, { side: THREE.DoubleSide, roughness: 1 })); m.userData.info = cor === 0x22305A ? 'cortinaBoca' : 'cortinaFundo';
     m.position.set((x0 + x1) / 2, (y0 + y1) / 2, z); m.castShadow = true; g.add(m); return m;
   }
   cortina(-3.0, 3.0, -6.18, 1.0, PE - 0.02, 0x15161A, g6);   // cortina de fundo até o forro (a porta do fundo do palco fica atrás dela; o LED sobe nas talhas)
@@ -802,7 +808,7 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
   function colunaVoz(x, y, z, h, yawDeg, tiltDeg, w) {
     const grp = new THREE.Group(); grp.position.set(x, y, z); grp.rotation.order = 'YXZ';
     grp.rotation.y = THREE.MathUtils.degToRad(yawDeg); grp.rotation.x = THREE.MathUtils.degToRad(tiltDeg); g7.add(grp);
-    const cx = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.13), mCx); grp.add(cx);
+    const cx = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.13), mCx); grp.add(cx); grp.userData.info = z < 0 ? 'cxPrincipal' : 'cxDelay';
     const gr = new THREE.Mesh(new THREE.PlaneGeometry(w - 0.02, h - 0.04), mGr); gr.position.z = 0.066; grp.add(gr);
     caixa(0.06, 0.06, 0.16, x, y + h / 2 - 0.1, z, mat(0x6B7280, { metalness: 0.7 }), g7);   // suporte de parede
     return grp;
@@ -814,7 +820,7 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
     // delay: nas paredes laterais, no meio do auditório (acima da marquise), viradas para o fundo da plateia
     const xw = zzX(s < 0 ? ZZ_E : ZZ_D, 8.5) - s * 0.1;
     colunaVoz(xw, 3.9, 8.5, 0.9, s < 0 ? 90 - 55 : -90 + 55, 10, 0.11);
-    const sub = caixa(0.56, 0.70, 0.75, s * 0.30, 0.36, 0.42, mat(0x151719, { roughness: 0.7 }), g7);
+    const sub = caixa(0.56, 0.70, 0.75, s * 0.30, 0.36, 0.42, mat(0x151719, { roughness: 0.7 }), g7); sub.userData.info = 'sub';
     const cone = new THREE.Mesh(new THREE.CircleGeometry(0.22, 32), mat(0x2b2f36)); cone.position.set(0, 0.02, 0.376); sub.add(cone);
   });
 
@@ -1163,12 +1169,92 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
     if (c.id === 'desafio' && !adTocado) { const v = 50 + 34 * Math.sin(t * 0.9); adRange.value = v; adX(v.toFixed(1)); }
     if (c.id === 'gal' && tocando) { const k = Math.floor(t / 3.4); if (k !== galK && k > 0) { galK = k; if (galAt() < galN() - 1) galIr(galAt() + 1); } } else if (c.id !== 'gal') galK = -1;
   }
+
+  // ===================== toque na peça: mostra o que é, no ponto tocado, por 1,5 s
+  const TIP_MS = 1500;   // tempo que a descrição fica na tela (calibrar: 1000 a 2000)
+  const INFO = {
+    palco: ['Palco existente', 'Piso de madeira a 1,00 m · boca de cena de 9,00 m'],
+    azul: ['Revestimento azul-marinho', 'Faixa inferior das paredes · existente, mantido'],
+    granito: ['Escada de granito do palco', '5 degraus de cada lado · existente'],
+    porta: ['Porta de saída 1,60 m', 'Duas folhas com visor e barra antipânico'],
+    extintor: ['Extintor', 'Posição conforme o projeto de incêndio (PSCIP)'],
+    forro: ['Forro existente', 'Laje branca com painéis de LED embutidos'],
+    painelForro: ['Painel de LED do forro', 'Luz de serviço, dimerizável nas cenas'],
+    marquise: ['Marquise lateral', 'Recebe as ribaltas RGBW viradas para o teto'],
+    aco: ['Estrutura metálica da arquibancada', 'Aço galvanizado apoiado sobre o piso atual, sem demolir'],
+    la: ['Lã mineral (lã de vidro)', 'Sob os patamares: o piso não ressoa ao caminhar'],
+    duto: ['Eletrodutos embutidos', 'Cabos de som e luz do FOH até o palco'],
+    deck: ['Deck dos patamares', 'Compensado naval sobre a estrutura metálica'],
+    espelho: ['Espelho do degrau em madeira', 'Acabamento frontal de cada patamar'],
+    ledDegrau: ['LED de balizamento', 'Fita de LED nos degraus: circulação segura no escuro'],
+    carpete: ['Carpete da plateia', 'Placas antichama · abafa o ruído de passos'],
+    carpeteClaro: ['Carpete azul claro', 'Circulações: corredor central, laterais e do fundo'],
+    faixa: ['Faixa de sinalização', 'Marca a borda de cada degrau (NBR 9050)'],
+    inox: ['Corrimão em inox', 'Duas alturas, 0,70 e 0,92 m (NBR 9050)'],
+    vidro: ['Guarda-corpo de vidro', 'Vidro laminado de 1,10 m, sem tapar a visão'],
+    poltrona: ['Poltrona estofada', 'Assento rebatível, tecido antichama · 257 lugares'],
+    poltronaPe: ['Estrutura da poltrona', 'Fixada no patamar, com numeração da fileira'],
+    braco: ['Braço da poltrona', 'Madeira, acabamento resistente a uso escolar'],
+    pcr: ['Espaço P.C.R.', 'Lugar reservado para cadeira de rodas · 8 no total'],
+    difusor: ['Placa difusora "diamante"', '120 × 60 cm · espalha o som e corta o eco (≈ 284 m²)'],
+    forroMadeira: ['Forro de madeira cinza claro', 'Fecha as janelas altas e recebe as placas difusoras'],
+    cortinaBoca: ['Cortina da boca de cena', 'Veludo azul do piso do palco até o teto, com bambinela'],
+    cortinaFundo: ['Cortina de fundo e pernas', 'Veludo preto até o teto · a porta do fundo fica atrás'],
+    ledPainel: ['Painel de LED 4,00 × 3,00 m', 'P2,9 · sobe nas talhas para liberar o palco'],
+    vara: ['Vara de luz cênica', 'Refletores LED com DMX e cenas prontas'],
+    cxPrincipal: ['Coluna de voz principal', 'Na parede ao lado da boca de cena · cobre até o meio'],
+    cxDelay: ['Coluna de delay', 'Atrasada ≈ 30 ms: o fundo ouve junto com a frente'],
+    sub: ['Subwoofer 18"', 'Graves para música e vídeo · desligável na palestra'],
+    ribalta: ['Ribalta RGBW', 'Lava o teto de cor: azul, verde, vermelho, rosa…'],
+  };
+  const INFO_MAT = new Map([[mPalco, 'palco'], [mAzul, 'azul'], [mGranito, 'granito'], [mExt, 'extintor'], [mForro, 'forro'], [mPainelLed, 'painelForro'], [mSof, 'marquise'],
+    [mAco, 'aco'], [mAcoEsc, 'aco'], [mLa, 'la'], [mDuto, 'duto'], [mDeck, 'deck'], [mEsp, 'espelho'], [mLed, 'ledDegrau'], [mCarp, 'carpete'], [mCarpL, 'carpeteClaro'], [mFaixa, 'faixa'],
+    [mInox, 'inox'], [mVidro, 'vidro'], [mEst, 'poltrona'], [mEstEsc, 'poltrona'], [mPreto, 'poltronaPe'], [mBraco, 'braco'], [mPcr, 'pcr'], [mVara, 'vara'], [mRefl, 'vara']]);
+  led.userData.info = 'ledPainel'; ribaltas.userData.info = 'ribalta';
+  g0.traverse(o => { if (o.isMesh && o.material && o.material.map === tMadeira && o.material.color.getHex() === 0x6B3A24) o.userData.info = 'porta'; });
+  (function () {
+    const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(), palco = document.getElementById('palco3d');
+    const tip = document.createElement('div'); tip.id = 'tipPeca'; tip.setAttribute('role', 'status'); palco.appendChild(tip);
+    let t0 = null, x0 = 0, y0 = 0, tFim = null;
+    const visivel = o => { for (; o; o = o.parent) if (!o.visible) return false; return true; };
+    function chave(h) {
+      for (let o = h.object; o; o = o.parent) if (o.userData.info) return o.userData.info;
+      return INFO_MAT.get(h.object.material);
+    }
+    function mostrar(px, py) {
+      const r = renderer.domElement.getBoundingClientRect();
+      ndc.set(((px - r.left) / r.width) * 2 - 1, -((py - r.top) / r.height) * 2 + 1);
+      ray.setFromCamera(ndc, camera);
+      const hits = ray.intersectObjects(scene.children.filter(o => o.visible), true);
+      for (const h of hits) {
+        const m = h.object.material; if (!m || !visivel(h.object) || !h.object.isMesh) continue;
+        const k = chave(h);
+        if (!k) { if (m.blending === THREE.AdditiveBlending || (m.transparent && m.opacity < 0.4) || m.depthWrite === false) continue; return; }
+        const [t, d] = INFO[k]; const pr = palco.getBoundingClientRect();
+        tip.innerHTML = ''; const bt = document.createElement('b'); bt.textContent = t; const sp = document.createElement('span'); sp.textContent = d; tip.append(bt, sp);
+        tip.classList.remove('ver'); tip.style.left = '0px'; tip.style.top = '0px';
+        const w = Math.min(300, pr.width - 24); tip.style.maxWidth = w + 'px';
+        const tw = tip.offsetWidth, th = tip.offsetHeight;
+        let lx = px - pr.left + 14, ly = py - pr.top - th - 14;
+        if (lx + tw > pr.width - 8) lx = px - pr.left - tw - 14; if (lx < 8) lx = 8; if (ly < 8) ly = py - pr.top + 18;
+        tip.style.left = lx + 'px'; tip.style.top = ly + 'px';
+        void tip.offsetWidth; tip.classList.add('ver'); clearTimeout(tFim); tFim = setTimeout(() => tip.classList.remove('ver'), TIP_MS);
+        return;
+      }
+    }
+    renderer.domElement.addEventListener('pointerdown', e => { if (e.button > 0) return; t0 = performance.now(); x0 = e.clientX; y0 = e.clientY; tip.classList.remove('ver'); });
+    renderer.domElement.addEventListener('pointerup', e => { if (t0 !== null && performance.now() - t0 < 400 && Math.hypot(e.clientX - x0, e.clientY - y0) < 7) mostrar(e.clientX, e.clientY); t0 = null; });
+    controls.addEventListener('start', () => { clearTimeout(tFim); });
+  })();
   window.__apr = { irCap, modoApr, tocar, pausar };
   // descrições só enquanto a tela é pressionada: segurar mostra, soltar esconde (tecla I também, segurando)
   (function () {
     const b = document.body, palco = document.getElementById('palco3d'), dica = document.getElementById('dica');
+    let tSeg = null;   // segurar parado ~0,45 s mostra o texto do capítulo; um toque rápido mostra o que é a peça tocada
     const ver = () => b.classList.add('verLeg'), esconder = () => b.classList.remove('verLeg');
-    palco.addEventListener('pointerdown', e => { if (e.button > 0 || e.target.closest('#ovCapa, #ovFim, #adRange, button, a, input')) return; ver(); });
+    palco.addEventListener('pointerdown', e => { if (e.button > 0 || e.target.closest('#ovCapa, #ovFim, #adRange, button, a, input')) return; clearTimeout(tSeg); tSeg = setTimeout(ver, 450); });
+    palco.addEventListener('pointermove', e => { if (e.buttons && Math.hypot(e.movementX, e.movementY) > 2) clearTimeout(tSeg); });
+    ['pointerup', 'pointercancel'].forEach(t => window.addEventListener(t, () => clearTimeout(tSeg)));
     ['pointerup', 'pointercancel', 'blur'].forEach(t => window.addEventListener(t, esconder));
     document.addEventListener('visibilitychange', esconder);
     window.addEventListener('keydown', e => { if ((e.key === 'i' || e.key === 'I') && !e.repeat) ver(); });
