@@ -1,7 +1,7 @@
 # Pré-projeto — Auditório EEEM Emir de Macedo Gomes (Linhares/ES)
 
 Mariani Áudio e Vídeo · Rev. 1 · 03/12/2026 · **Simulação de pré-projeto**
-Apresentação online: https://claude.ai/artifact/9HhEhzUAs88HXJcxnyjDr8 (privada até ser compartilhada pelo menu Share)
+Apresentação online (3D + imagens realistas + galeria): https://claude.ai/artifact/BUnQyZm7ZPwPNj8V3BLbze · site independente para compartilhar: `Site_Apresentacao_Auditorio_Emir.zip` (gerado por `dados/gerar_site_emir.py`) · roteiro da reunião: `14_Roteiro_Reuniao_Direcao.md`
 
 ## Arquivos
 
