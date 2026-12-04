@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mariani Áudio e Vídeo · Projetos</title>
+<meta name="description" content="Projetos de auditórios, som, luz cênica e vídeo da Mariani Áudio e Vídeo.">
+<meta name="theme-color" content="#0B1019">
+<style>
+  :root { --fundo: #0B1019; --cartao: #141B28; --borda: #263044; --texto: #ECEFF4; --suave: #9AA4B5; --ouro: #E8A33A; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; background: var(--fundo); color: var(--texto);
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 880px; margin: 0 auto; padding: 56px max(5vw, 16px) 48px; }
+  .marca { font-weight: 800; letter-spacing: .02em; font-size: 15px; }
+  .marca span { color: var(--ouro); font-weight: 600; letter-spacing: .14em; font-size: 12px; margin-left: 8px; }
+  h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.08; letter-spacing: -.02em; margin: 28px 0 10px; }
+  p.intro { color: var(--suave); margin: 0 0 36px; max-width: 60ch; }
+  a.projeto { display: grid; grid-template-columns: minmax(0, 1fr); text-decoration: none; color: inherit;
+    background: var(--cartao); border: 1px solid var(--borda); border-radius: 14px; overflow: hidden; transition: border-color .2s, transform .2s; }
+  a.projeto:hover, a.projeto:focus-visible { border-color: var(--ouro); transform: translateY(-2px); }
+  a.projeto img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+  .info { padding: 18px 20px 20px; }
+  .info small { color: var(--ouro); font-weight: 600; font-size: 13px; }
+  .info h2 { margin: 4px 0 6px; font-size: 21px; line-height: 1.25; }
+  .info p { margin: 0; color: var(--suave); font-size: 15px; }
+  .ver { margin-top: 14px; display: inline-block; font-weight: 600; color: var(--ouro); }
+  footer { margin-top: 48px; color: var(--suave); font-size: 13px; border-top: 1px solid var(--borda); padding-top: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="marca">MARIANI <span>ÁUDIO E VÍDEO</span></div>
+  <h1>Projetos</h1>
+  <p class="intro">Auditórios, sonorização, luz cênica e vídeo. Abra o projeto para ver a maquete 3D, as imagens e a apresentação.</p>
+
+  <a class="projeto" href="emir-macedo-gomes/">
+    <img src="emir-macedo-gomes/img/show_fundo.jpg" alt="Auditório da EEEM Emir de Macedo Gomes com luz de cena" loading="lazy">
+    <div class="info">
+      <small>Linhares/ES · Pré-projeto</small>
+      <h2>Auditório EEEM Emir de Macedo Gomes</h2>
+      <p>Arquibancada acessível, acústica, som, luz cênica e painel de LED.</p>
+      <span class="ver">Abrir projeto →</span>
+    </div>
+  </a>
+
+  <footer>Mariani Áudio e Vídeo</footer>
+</main>
+</body>
+</html>
