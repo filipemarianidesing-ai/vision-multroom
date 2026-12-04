@@ -13,7 +13,7 @@ Os dois cenários usam a mesma base: a infraestrutura do essencial já fica pron
 | Som principal | 2 colunas de voz na parede ao lado da boca de cena (SOM-01), 2 colunas de delay ≈ 30 ms nas laterais (SOM-04), DSP com presets (SOM-08), amplificação (SOM-09), mesa digital 16 canais (SOM-06) | Cobertura uniforme e fala clara da 1ª à última fileira, sem excitar a reverberação |
 | Microfones | Púlpito, 2 canais sem fio, 4 com fio, 2 DIs, 2 retornos | Falas institucionais, perguntas, contingência |
 | Operação | Painel de cenas (SOM-15), treinamento (SRV-05) | Escola opera sem técnico |
-| Acústica | Forro de madeira cinza claro fechando as janelas altas (ACU-06) + placas difusoras 120 × 60 cm do topo da faixa azul até o forro, ≈ 284 m² (ACU-01) + cortinas de fundo e de boca de cena (ACU-04) | TR de ≈ 1,4–2,2 s para ≈ 0,9–1,2 s (estimado) |
+| Acústica | Forro de madeira cinza claro fechando as janelas altas (ACU-06) + placas difusoras 120 × 60 cm do topo do beiral (≈ 3,50 m) nas laterais e da faixa azul no fundo, até o forro, ≈ 210 m² (ACU-01) + cortinas de fundo e de boca de cena (ACU-04) | TR de ≈ 1,4–2,2 s para ≈ 1,1 s (estimado, ocupado) |
 | Imagem | Projeção laser + tela (VID-03), seletor de fontes (VID-04), monitor de retorno | Conteúdo visível com investimento menor |
 | Luz | Varas dentro do palco, atrás da boca de cena, com elipsoidais, wash e contraluz (LUZ-01 a 04), controle DMX por cenas, controle da luz de plateia | Rosto iluminado, cenas simples |
 | Acessibilidade | 6 espaços P.C.R. + 6 assentos reservados (ARQ-05); confirmar a plataforma elevatória do palco (ARQ-09) | Atende o Dec. 5.296/2004 e a NBR 9050 |
@@ -31,7 +31,7 @@ Os dois cenários usam a mesma base: a infraestrutura do essencial já fica pron
 | Painel LED | 4,00 × 3,00 m P2,9, motorizado no fundo do palco + processadora + estrutura (VID-01/02/05) | Imagem com luz acesa, cenário digital para formaturas e teatro |
 | Graves e palco | 2 subwoofers de 18" lado a lado no chão, no centro, à frente do palco (SOM-02), stagebox digital, 4 retornos, 4 canais sem fio | Música e apresentações |
 | Luz cênica | 12 ribaltas RGBW sobre a marquise lavando o teto (LUZ-08), moving heads nas varas do palco, mesa DMX completa | Teatro, música, formaturas |
-| Acústica | Pernas e bambolinas no palco (sem nuvens: conflitariam com os painéis de LED do forro) | TR ≈ 0,8–1,0 s (estimado); evita eco de retorno ao palco |
+| Acústica | Pernas e bambolinas no palco (sem nuvens: conflitariam com os painéis de LED do forro) | TR ≈ 1,0 s (estimado); evita eco de retorno ao palco |
 | Registro | Câmera PTZ + captura | Gravação e transmissão |
 
 **Obra civil:** média/alta, concentrada na arquibancada. Exige estrutural, revisão do PSCIP (saídas do fundo) e eventualmente obra externa junto às portas.

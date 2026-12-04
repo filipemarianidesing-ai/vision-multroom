@@ -47,15 +47,17 @@ def camada_paredes(rotulos=True):
         faixa = [[s_ * XW, zz[0][1]]] + zz + [[s_ * XW, zz[-1][1]]]
         it.append({"tipo": "poli", "pts": faixa, "cor": (0.35, 0.35, 0.35), "opacidade": 0.10, "espessura": 0.01})
         it.append({"tipo": "poli", "pts": zz, "fechado": False, "preenchido": False, "cor": (0.12, 0.12, 0.12), "espessura": 1.6})
+        it.append({"tipo": "linha", "pts": [[s_ * 7.40, zz[0][1]], [s_ * 7.40, zz[-1][1]]], "cor": (0.12, 0.12, 0.12), "espessura": 0.9, "tracejado": True})   # beiral reto 0,30 m (projeção)
     it.append({"tipo": "poli", "pts": PALCO_SUP, "fechado": False, "preenchido": False, "cor": (0.12, 0.12, 0.12), "espessura": 1.6})
     for q in PILARES:
         it.append({"tipo": "circ", "pts": [q], "raio_m": 0.16, "cor": (0.12, 0.12, 0.12), "opacidade": 0.9})
     if rotulos:
         it.append(T(-9.15, 15.0, "parede superior em dente de serra", cor=(0.12, 0.12, 0.12), rot=90, tam=5.6, negrito=True))
+        it.append(T(-7.25, 1.0, "beiral reto 0,30 m (3,20 → 3,50 m)", cor=(0.12, 0.12, 0.12), rot=90, tam=5.0))
         it.append(T(-2.6, -6.6, "contorno superior do palco em leque", cor=(0.12, 0.12, 0.12), tam=5.6, negrito=True))
     return it
 
-LEG_PAREDE = ((0.12, 0.12, 0.12), "linha", "Paredes superiores (projeção da base): dente de serra recuado 1,00–1,85 m na plateia; leque no palco (8,93 → 6,1 m). Faixa cinza: área sob a parede superior; altura livre a levantar. ● = símbolo ⊗ da base (pilar/pendural?).")
+LEG_PAREDE = ((0.12, 0.12, 0.12), "linha", "Paredes superiores (projeção da base): dente de serra recuado 1,00–1,85 m na plateia; leque no palco (8,93 → 6,1 m). Tracejado em x = ±7,40 m: beiral reto de 0,30 m (3,20 → 3,50 m) na frente da marquise, alinhado aos pilares; a parede das janelas começa recuada, em cima dele. Faixa cinza: marquise sob a parede superior. ● = símbolo ⊗ da base (pilar/pendural?).")
 
 PERFIL_B = [0, 0, 0, 0.01, 0.04, 0.07, 0.11, 0.15, 0.20, 0.26, 0.32, 0.39, 0.46, 0.54, 0.62]
 PERFIL_A = [0, 0, 0, 0.04, 0.09, 0.15, 0.22, 0.31, 0.40, 0.49, 0.60, 0.71, 0.83, 0.95, 1.08]
@@ -203,7 +205,7 @@ for y, comp, nome in ((-1.6, 8.0, "VARA PALCO-1 (frontal)"), (-3.0, 7.4, "VARA P
         luz.append(C(-comp / 2 + comp * (k + 0.5) / n, y, raio_m=0.15, cor="luz"))
 for x in (-2.7, -0.9, 0.9, 2.7):
     luz.append(S([x, -1.6], [x * 0.8, 0.6], cor="luz", espessura=0.5, tracejado=True))
-# ribaltas RGBW: 6 por lado, na extremidade de baixo da parede das janelas (sobre a marquise), lavando o teto
+# ribaltas RGBW: 6 por lado, na extremidade de baixo da parede das janelas (sobre o beiral da marquise), lavando o teto
 for zz in (ZZ_E, ZZ_D):
     faces = [(a, b) for a, b in zip(zz[:-1], zz[1:]) if math.dist(a, b) > 1.2]
     faces.sort(key=lambda f: (f[0][1] + f[1][1]) / 2)
@@ -211,7 +213,7 @@ for zz in (ZZ_E, ZZ_D):
         a, b = faces[round(j * (len(faces) - 1) / 5)]
         mx, my = (a[0] + b[0]) / 2, (a[1] + b[1]) / 2
         luz.append(R(mx - 0.25, my - 0.25, mx + 0.25, my + 0.25, cor="luz", opacidade=0.9))
-luz.append(T(-6.8, 1.2, "RIBALTAS RGBW (12): 6 por lado, sobre a marquise, viradas para o teto", cor="luz", tam=6, negrito=True))
+luz.append(T(-6.8, 1.2, "RIBALTAS RGBW (12): 6 por lado, sobre o beiral (≈ 3,55 m), viradas para o teto", cor="luz", tam=6, negrito=True))
 luz.append(R(0.80, 15.80, 2.85, 16.62, cor="luz", opacidade=0.5, tag="FOH: mesa DMX", tag_desloc=[-30, -16]))
 luz.append(R(-8.4, -1.6, -7.8, -2.3, cor="luz", opacidade=0.9, tag="SPLITTER DMX / QD-LUZ", tag_desloc=[-20, 30]))
 luz.append(R(-2.0, -6.04, 2.0, -5.88, cor="video", opacidade=0.9))
@@ -224,7 +226,7 @@ for zz in (ZZ_E, ZZ_D):
     for a, b in zip(zz[:-1], zz[1:]):
         if abs(a[0] - b[0]) < 0.05: continue
         acu.append(L([a, b], cor="acu", espessura=3.2))
-acu.append(T(-6.9, 14.2, "PAREDES SUPERIORES: forro de madeira cinza claro (fecha as janelas) + placas diamante cinza escuro, do topo da faixa azul (≈ 3,0 m) ao forro", cor="acu", tam=5.6, negrito=True))
+acu.append(T(-6.9, 14.2, "PAREDES SUPERIORES: forro de madeira cinza claro (fecha as janelas) + placas diamante cinza escuro, do topo do beiral (≈ 3,50 m) ao forro", cor="acu", tam=5.6, negrito=True))
 acu.append(R(-XW, 18.45, XW, 18.7, cor="acu", opacidade=0.85, tag="FUNDO: forro de madeira + placas diamante, do topo da faixa azul (≈ 3,0 m) ao forro", tag_desloc=[-190, -10]))
 acu.append(T(-4.8, 3.2, "Teto frontal refletor (mantém reflexão útil da fala)", cor="cinza", tam=6))
 acu.append(L([[-3.0, -6.05], [3.0, -6.05]], cor="acu", espessura=3.0, tag="CORTINA DE FUNDO", tag_desloc=[30, -2]))
@@ -321,7 +323,7 @@ layout = {"pranchas": [
      "legenda": LEG_BASE + [
         ("luz", "linha", "3 varas de luz dentro do palco, atrás da boca de cena: PALCO-1 (8,0 m), PALCO-2 (7,4 m) e PALCO-3 (6,6 m), a ≈ 5,2 m."),
         ("luz", "circ", "Refletores LED: elipsoidais na PALCO-1 (frontal, com facas para não atingir o LED), wash RGBW na PALCO-2 e contraluz/moving na PALCO-3."),
-        ("luz", "ret", "Ribaltas RGBW (12) sobre a marquise, lavando a parede de difusores e o teto; splitter DMX e quadro de luz."),
+        ("luz", "ret", "Ribaltas RGBW (12) sobre o beiral da marquise (≈ 3,55 m), lavando a parede de difusores e o teto; splitter DMX e quadro de luz."),
         ("video", "ret", "Painel LED (referência para controle de luz incidente)."),
      ],
      "notas": [
@@ -335,12 +337,12 @@ layout = {"pranchas": [
     {"codigo": "ACU-01", "titulo": "Tratamento acústico — placas difusoras diamante", "descricao": "Perímetro acima das janelas (laterais e fundo), cortinas de palco e pontos de vedação",
      "itens": acu,
      "legenda": LEG_BASE + [
-        ("acu", "ret", "Placas difusoras diamante ≈ 120 × 60 cm, cinza escuro: espuma acústica 50 mm revestida de tecido, classe de reação ao fogo conforme CBMES — sobre forro de madeira cinza claro que fecha as janelas altas, do topo da faixa azul (≈ 3,0 m) ao forro, nas paredes superiores e no fundo."),
+        ("acu", "ret", "Placas difusoras diamante ≈ 120 × 60 cm, cinza escuro: espuma acústica 50 mm revestida de tecido, classe de reação ao fogo conforme CBMES — sobre forro de madeira cinza claro que fecha as janelas altas, do topo do beiral (≈ 3,50 m) ao forro nas paredes superiores e do topo da faixa azul (≈ 3,0 m) ao forro no fundo."),
         ("acu", "linha", "Cortinas de palco: fundo, pernas, bambolinas e boca de cena (veludo pregueado com afastamento)."),
      ],
      "notas": [
-        "Placas diamante cinza escuro (espuma 50 mm revestida de tecido acústico) sobre forro de madeira revestido de tecido cinza claro, que fecha as janelas altas: ≈ 284 m² com pé-direito de 6,5 m (estimado pelas fotos — confirmar com trena a laser). TR estimado cai de 1,4–2,2 s para ≈ 0,9–1,0 s (500–1 kHz, ocupado). Sem nuvens no teto.",
-        "Faixa azul-marinho existente (até ≈ 3,0 m) fica como está; as placas começam no topo dela e vão até o forro.",
+        "Placas diamante cinza escuro (espuma 50 mm revestida de tecido acústico) sobre forro de madeira revestido de tecido cinza claro, que fecha as janelas altas: ≈ 210 m² com pé-direito de 6,5 m (estimado pelas fotos — confirmar com trena a laser). TR estimado cai de 1,4–2,2 s para ≈ 1,1 s (500–1 kHz, ocupado), dentro da meta de fala da DIN 18041. Sem nuvens no teto.",
+        "Faixa azul-marinho (até ≈ 3,0 m), marquise (≈ 3,2 m) e beiral reto de 0,30 m (até ≈ 3,50 m) existentes ficam como estão; nas laterais as placas começam no topo do beiral, no fundo no topo da faixa azul, e vão até o forro.",
         "Espuma absorve pouco nos graves (125 Hz): o TR em baixa frequência fica um pouco acima da meta; corrigir, se preciso, com cortinas pesadas ou caixas de grave no fundo do palco.",
         "Áreas finais só após medir TR (ISO 3382-2) e ruído de fundo (NBR 10152:2017) e levantar pé-direito, forro e materiais.",
         "Paredes superiores em dente de serra: as placas acompanham todas as faces, mantendo o desenho original; as quinas em diamante espalham o som que não é absorvido, evitando eco e reflexões concentradas.",
@@ -424,14 +426,18 @@ s = pg.new_shape(); s.draw_rect(pymupdf.Rect(Q(-1.45, 4.0), Q(-1.30, 2.6))); s.f
 p.texto(Q(-4.6, 4.25), "coluna de voz CV (parede)", size=6.5, cor="som")
 for yy in (2.4, 5.4, 9.4):
     s = pg.new_shape(); s.draw_line(Q(-1.3, 3.3), Q(yy, 1.12 + (PERFIL_B[min(14, int(yy - 2.05))] if yy > 2.05 else 0))); s.finish(color=G.hexrgb("som"), width=0.4, dashes="[1 2] 0"); s.commit()
-s = pg.new_shape(); s.draw_rect(pymupdf.Rect(Q(8.45, 4.35), Q(8.6, 3.45))); s.finish(color=G.hexrgb("som"), fill=G.hexrgb("som"), width=1); s.commit()
-p.texto(Q(8.8, 4.5), "coluna de delay DLY (≈ 30 ms)", size=6.5, cor="som")
+s = pg.new_shape(); s.draw_rect(pymupdf.Rect(Q(8.45, 4.6), Q(8.6, 3.7))); s.finish(color=G.hexrgb("som"), fill=G.hexrgb("som"), width=1); s.commit()
+p.texto(Q(8.8, 4.75), "coluna de delay DLY (≈ 30 ms)", size=6.5, cor="som")
 for yy in (11.4, 14.4, 17.0):
-    s = pg.new_shape(); s.draw_line(Q(8.6, 3.9), Q(yy, 1.12 + PERFIL_B[min(14, int(yy - 2.05))])); s.finish(color=G.hexrgb("som"), width=0.4, dashes="[1 2] 0"); s.commit()
+    s = pg.new_shape(); s.draw_line(Q(8.6, 4.15), Q(yy, 1.12 + PERFIL_B[min(14, int(yy - 2.05))])); s.finish(color=G.hexrgb("som"), width=0.4, dashes="[1 2] 0"); s.commit()
 # pé-direito (estimado pelas fotos), faixa azul e marquise
-for H, lab in ((6.5, "forro ≈ 6,5 m (estimado pelas fotos — confirmar)"), (3.2, "marquise ≈ 3,2 m: ribaltas RGBW viradas para o teto"), (3.0, "topo da faixa azul ≈ 3,0 m: início das placas diamante")):
+for H, lab, xl, yl in ((6.5, "forro ≈ 6,5 m (estimado pelas fotos — confirmar)", -6.9, 6.58),
+                       (3.5, "beiral reto 0,30 m (3,20 → 3,50 m): ribaltas e início das placas nas laterais", 9.6, 3.62),
+                       (3.2, "", 0, 0), (3.0, "faixa azul até ≈ 3,0 m: início das placas no fundo", 0.3, 2.78)):
     s = pg.new_shape(); s.draw_line(Q(-7.0, H), Q(18.7, H)); s.finish(color=(0.6, 0.6, 0.6), width=0.5, dashes="[6 3] 0"); s.commit()
-    p.texto(Q(10.0 if H < 4 else -6.9, H + 0.08), lab, size=6, cor="cinza")
+    if lab: p.texto(Q(xl, yl), lab, size=6, cor="cinza")
+# beiral em vista (parede lateral ao fundo do corte): faixa entre a marquise e o topo do beiral
+s = pg.new_shape(); s.draw_rect(pymupdf.Rect(Q(0.0, 3.5), Q(18.2, 3.2))); s.finish(color=(0.45, 0.45, 0.45), fill=(0.93, 0.93, 0.93), width=0.6, fill_opacity=0.6); s.commit()
 # cortina da boca de cena: do piso do palco até o forro
 s = pg.new_shape(); s.draw_line(Q(-1.38, 1.0), Q(-1.38, 6.5)); s.finish(color=G.hexrgb("acu"), width=1.6, dashes="[5 2] 0"); s.commit()
 p.texto(Q(-1.2, 6.15), "cortina da boca de cena até o forro", size=6.3, cor="acu")

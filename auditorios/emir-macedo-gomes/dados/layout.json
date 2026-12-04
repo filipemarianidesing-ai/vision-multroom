@@ -231,6 +231,26 @@
      "espessura": 1.6
     },
     {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.4,
+       18.203
+      ],
+      [
+       -7.4,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
      "tipo": "poli",
      "pts": [
       [
@@ -456,6 +476,26 @@
      "espessura": 1.6
     },
     {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.4,
+       18.203
+      ],
+      [
+       7.4,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
      "tipo": "poli",
      "pts": [
       [
@@ -578,6 +618,28 @@
      "rot": 90,
      "tam": 5.6,
      "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.25,
+       1.0
+      ],
+      [
+       -7.25,
+       1.0
+      ]
+     ],
+     "texto": "beiral reto 0,30 m (3,20 → 3,50 m)",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "rot": 90,
+     "tam": 5.0
     },
     {
      "tipo": "linha",
@@ -2478,7 +2540,7 @@
       0.12
      ],
      "linha",
-     "Paredes superiores (projeção da base): dente de serra recuado 1,00–1,85 m na plateia; leque no palco (8,93 → 6,1 m). Faixa cinza: área sob a parede superior; altura livre a levantar. ● = símbolo ⊗ da base (pilar/pendural?)."
+     "Paredes superiores (projeção da base): dente de serra recuado 1,00–1,85 m na plateia; leque no palco (8,93 → 6,1 m). Tracejado em x = ±7,40 m: beiral reto de 0,30 m (3,20 → 3,50 m) na frente da marquise, alinhado aos pilares; a parede das janelas começa recuada, em cima dele. Faixa cinza: marquise sob a parede superior. ● = símbolo ⊗ da base (pilar/pendural?)."
     ],
     [
      "arq",
@@ -2783,6 +2845,26 @@
      "espessura": 1.6
     },
     {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.4,
+       18.203
+      ],
+      [
+       -7.4,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
      "tipo": "poli",
      "pts": [
       [
@@ -3008,6 +3090,26 @@
      "espessura": 1.6
     },
     {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.4,
+       18.203
+      ],
+      [
+       7.4,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
      "tipo": "poli",
      "pts": [
       [
@@ -3130,6 +3232,28 @@
      "rot": 90,
      "tam": 5.6,
      "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.25,
+       1.0
+      ],
+      [
+       -7.25,
+       1.0
+      ]
+     ],
+     "texto": "beiral reto 0,30 m (3,20 → 3,50 m)",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "rot": 90,
+     "tam": 5.0
     },
     {
      "tipo": "linha",
@@ -3616,7 +3740,7 @@
       0.12
      ],
      "linha",
-     "Paredes superiores (projeção da base): dente de serra recuado 1,00–1,85 m na plateia; leque no palco (8,93 → 6,1 m). Faixa cinza: área sob a parede superior; altura livre a levantar. ● = símbolo ⊗ da base (pilar/pendural?)."
+     "Paredes superiores (projeção da base): dente de serra recuado 1,00–1,85 m na plateia; leque no palco (8,93 → 6,1 m). Tracejado em x = ±7,40 m: beiral reto de 0,30 m (3,20 → 3,50 m) na frente da marquise, alinhado aos pilares; a parede das janelas começa recuada, em cima dele. Faixa cinza: marquise sob a parede superior. ● = símbolo ⊗ da base (pilar/pendural?)."
     ],
     [
      "som",
@@ -3890,6 +4014,26 @@
      "espessura": 1.6
     },
     {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.4,
+       18.203
+      ],
+      [
+       -7.4,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
      "tipo": "poli",
      "pts": [
       [
@@ -4115,6 +4259,26 @@
      "espessura": 1.6
     },
     {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.4,
+       18.203
+      ],
+      [
+       7.4,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
      "tipo": "poli",
      "pts": [
       [
@@ -4237,6 +4401,28 @@
      "rot": 90,
      "tam": 5.6,
      "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.25,
+       1.0
+      ],
+      [
+       -7.25,
+       1.0
+      ]
+     ],
+     "texto": "beiral reto 0,30 m (3,20 → 3,50 m)",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "rot": 90,
+     "tam": 5.0
     },
     {
      "tipo": "linha",
@@ -4491,7 +4677,7 @@
       0.12
      ],
      "linha",
-     "Paredes superiores (projeção da base): dente de serra recuado 1,00–1,85 m na plateia; leque no palco (8,93 → 6,1 m). Faixa cinza: área sob a parede superior; altura livre a levantar. ● = símbolo ⊗ da base (pilar/pendural?)."
+     "Paredes superiores (projeção da base): dente de serra recuado 1,00–1,85 m na plateia; leque no palco (8,93 → 6,1 m). Tracejado em x = ±7,40 m: beiral reto de 0,30 m (3,20 → 3,50 m) na frente da marquise, alinhado aos pilares; a parede das janelas começa recuada, em cima dele. Faixa cinza: marquise sob a parede superior. ● = símbolo ⊗ da base (pilar/pendural?)."
     ],
     [
      "video",
@@ -4753,6 +4939,26 @@
      "espessura": 1.6
     },
     {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.4,
+       18.203
+      ],
+      [
+       -7.4,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
      "tipo": "poli",
      "pts": [
       [
@@ -4978,6 +5184,26 @@
      "espessura": 1.6
     },
     {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.4,
+       18.203
+      ],
+      [
+       7.4,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
      "tipo": "poli",
      "pts": [
       [
@@ -5100,6 +5326,28 @@
      "rot": 90,
      "tam": 5.6,
      "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.25,
+       1.0
+      ],
+      [
+       -7.25,
+       1.0
+      ]
+     ],
+     "texto": "beiral reto 0,30 m (3,20 → 3,50 m)",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "rot": 90,
+     "tam": 5.0
     },
     {
      "tipo": "linha",
@@ -5615,7 +5863,7 @@
        1.2
       ]
      ],
-     "texto": "RIBALTAS RGBW (12): 6 por lado, sobre a marquise, viradas para o teto",
+     "texto": "RIBALTAS RGBW (12): 6 por lado, sobre o beiral (≈ 3,55 m), viradas para o teto",
      "espessura": 0.01,
      "cor": "luz",
      "tam": 6,
@@ -5725,7 +5973,7 @@
       0.12
      ],
      "linha",
-     "Paredes superiores (projeção da base): dente de serra recuado 1,00–1,85 m na plateia; leque no palco (8,93 → 6,1 m). Faixa cinza: área sob a parede superior; altura livre a levantar. ● = símbolo ⊗ da base (pilar/pendural?)."
+     "Paredes superiores (projeção da base): dente de serra recuado 1,00–1,85 m na plateia; leque no palco (8,93 → 6,1 m). Tracejado em x = ±7,40 m: beiral reto de 0,30 m (3,20 → 3,50 m) na frente da marquise, alinhado aos pilares; a parede das janelas começa recuada, em cima dele. Faixa cinza: marquise sob a parede superior. ● = símbolo ⊗ da base (pilar/pendural?)."
     ],
     [
      "luz",
@@ -5740,7 +5988,7 @@
     [
      "luz",
      "ret",
-     "Ribaltas RGBW (12) sobre a marquise, lavando a parede de difusores e o teto; splitter DMX e quadro de luz."
+     "Ribaltas RGBW (12) sobre o beiral da marquise (≈ 3,55 m), lavando a parede de difusores e o teto; splitter DMX e quadro de luz."
     ],
     [
      "video",
@@ -5988,6 +6236,26 @@
      "espessura": 1.6
     },
     {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.4,
+       18.203
+      ],
+      [
+       -7.4,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
      "tipo": "poli",
      "pts": [
       [
@@ -6213,6 +6481,26 @@
      "espessura": 1.6
     },
     {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.4,
+       18.203
+      ],
+      [
+       7.4,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
      "tipo": "poli",
      "pts": [
       [
@@ -6335,6 +6623,28 @@
      "rot": 90,
      "tam": 5.6,
      "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.25,
+       1.0
+      ],
+      [
+       -7.25,
+       1.0
+      ]
+     ],
+     "texto": "beiral reto 0,30 m (3,20 → 3,50 m)",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "rot": 90,
+     "tam": 5.0
     },
     {
      "tipo": "linha",
@@ -6850,7 +7160,7 @@
        14.2
       ]
      ],
-     "texto": "PAREDES SUPERIORES: forro de madeira cinza claro (fecha as janelas) + placas diamante cinza escuro, do topo da faixa azul (≈ 3,0 m) ao forro",
+     "texto": "PAREDES SUPERIORES: forro de madeira cinza claro (fecha as janelas) + placas diamante cinza escuro, do topo do beiral (≈ 3,50 m) ao forro",
      "espessura": 0.01,
      "cor": "acu",
      "tam": 5.6,
@@ -7043,12 +7353,12 @@
       0.12
      ],
      "linha",
-     "Paredes superiores (projeção da base): dente de serra recuado 1,00–1,85 m na plateia; leque no palco (8,93 → 6,1 m). Faixa cinza: área sob a parede superior; altura livre a levantar. ● = símbolo ⊗ da base (pilar/pendural?)."
+     "Paredes superiores (projeção da base): dente de serra recuado 1,00–1,85 m na plateia; leque no palco (8,93 → 6,1 m). Tracejado em x = ±7,40 m: beiral reto de 0,30 m (3,20 → 3,50 m) na frente da marquise, alinhado aos pilares; a parede das janelas começa recuada, em cima dele. Faixa cinza: marquise sob a parede superior. ● = símbolo ⊗ da base (pilar/pendural?)."
     ],
     [
      "acu",
      "ret",
-     "Placas difusoras diamante ≈ 120 × 60 cm, cinza escuro: espuma acústica 50 mm revestida de tecido, classe de reação ao fogo conforme CBMES — sobre forro de madeira cinza claro que fecha as janelas altas, do topo da faixa azul (≈ 3,0 m) ao forro, nas paredes superiores e no fundo."
+     "Placas difusoras diamante ≈ 120 × 60 cm, cinza escuro: espuma acústica 50 mm revestida de tecido, classe de reação ao fogo conforme CBMES — sobre forro de madeira cinza claro que fecha as janelas altas, do topo do beiral (≈ 3,50 m) ao forro nas paredes superiores e do topo da faixa azul (≈ 3,0 m) ao forro no fundo."
     ],
     [
      "acu",
@@ -7057,8 +7367,8 @@
     ]
    ],
    "notas": [
-    "Placas diamante cinza escuro (espuma 50 mm revestida de tecido acústico) sobre forro de madeira revestido de tecido cinza claro, que fecha as janelas altas: ≈ 284 m² com pé-direito de 6,5 m (estimado pelas fotos — confirmar com trena a laser). TR estimado cai de 1,4–2,2 s para ≈ 0,9–1,0 s (500–1 kHz, ocupado). Sem nuvens no teto.",
-    "Faixa azul-marinho existente (até ≈ 3,0 m) fica como está; as placas começam no topo dela e vão até o forro.",
+    "Placas diamante cinza escuro (espuma 50 mm revestida de tecido acústico) sobre forro de madeira revestido de tecido cinza claro, que fecha as janelas altas: ≈ 210 m² com pé-direito de 6,5 m (estimado pelas fotos — confirmar com trena a laser). TR estimado cai de 1,4–2,2 s para ≈ 1,1 s (500–1 kHz, ocupado), dentro da meta de fala da DIN 18041. Sem nuvens no teto.",
+    "Faixa azul-marinho (até ≈ 3,0 m), marquise (≈ 3,2 m) e beiral reto de 0,30 m (até ≈ 3,50 m) existentes ficam como estão; nas laterais as placas começam no topo do beiral, no fundo no topo da faixa azul, e vão até o forro.",
     "Espuma absorve pouco nos graves (125 Hz): o TR em baixa frequência fica um pouco acima da meta; corrigir, se preciso, com cortinas pesadas ou caixas de grave no fundo do palco.",
     "Áreas finais só após medir TR (ISO 3382-2) e ruído de fundo (NBR 10152:2017) e levantar pé-direito, forro e materiais.",
     "Paredes superiores em dente de serra: as placas acompanham todas as faces, mantendo o desenho original; as quinas em diamante espalham o som que não é absorvido, evitando eco e reflexões concentradas.",
@@ -7299,6 +7609,26 @@
      "espessura": 1.6
     },
     {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.4,
+       18.203
+      ],
+      [
+       -7.4,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
      "tipo": "poli",
      "pts": [
       [
@@ -7524,6 +7854,26 @@
      "espessura": 1.6
     },
     {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.4,
+       18.203
+      ],
+      [
+       7.4,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
      "tipo": "poli",
      "pts": [
       [
@@ -7646,6 +7996,28 @@
      "rot": 90,
      "tam": 5.6,
      "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.25,
+       1.0
+      ],
+      [
+       -7.25,
+       1.0
+      ]
+     ],
+     "texto": "beiral reto 0,30 m (3,20 → 3,50 m)",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "rot": 90,
+     "tam": 5.0
     },
     {
      "tipo": "linha",
@@ -8065,7 +8437,7 @@
       0.12
      ],
      "linha",
-     "Paredes superiores (projeção da base): dente de serra recuado 1,00–1,85 m na plateia; leque no palco (8,93 → 6,1 m). Faixa cinza: área sob a parede superior; altura livre a levantar. ● = símbolo ⊗ da base (pilar/pendural?)."
+     "Paredes superiores (projeção da base): dente de serra recuado 1,00–1,85 m na plateia; leque no palco (8,93 → 6,1 m). Tracejado em x = ±7,40 m: beiral reto de 0,30 m (3,20 → 3,50 m) na frente da marquise, alinhado aos pilares; a parede das janelas começa recuada, em cima dele. Faixa cinza: marquise sob a parede superior. ● = símbolo ⊗ da base (pilar/pendural?)."
     ],
     [
      "infra",
