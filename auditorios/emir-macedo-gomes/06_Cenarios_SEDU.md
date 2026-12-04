@@ -30,7 +30,7 @@ Os dois cenários usam a mesma base: a infraestrutura do essencial já fica pron
 | Arquibancada | Elevação do piso no perfil B (ARQ-01), corredor central de 1,50 m em rampa para a entrada da formatura, rampas laterais com corrimão duplo só junto à parede (ARQ-02), guarda-corpo de vidro (ARQ-03), corredor do fundo em rampa, sem nenhum degrau, ligando as duas portas ao corredor central (ARQ-04), carpete azul claro em todos os corredores (ARQ-07) e fita LED nas bordas das rampas (ARQ-08) | Todas as fileiras veem o palco; melhora o som direto; o vazio sob os patamares vira caminho de cabos |
 | Painel LED | 4,00 × 3,00 m P2,9, motorizado no fundo do palco + processadora + estrutura (VID-01/02/05) | Imagem com luz acesa, cenário digital para formaturas e teatro |
 | Graves e palco | 2 subwoofers de 18" lado a lado no chão, no centro, à frente do palco (SOM-02), stagebox digital, 4 retornos, 4 canais sem fio | Música e apresentações |
-| Luz cênica | 12 ribaltas RGBW sobre a marquise lavando o teto (LUZ-08), moving heads nas varas do palco, mesa DMX completa | Teatro, música, formaturas |
+| Luz cênica | 16 ribaltas RGBW (6 por lado sobre o beiral e 4 na parede do fundo) lavando paredes e teto (LUZ-08), moving heads nas varas do palco, mesa DMX completa | Teatro, música, formaturas |
 | Acústica | Pernas e bambolinas no palco (sem nuvens: conflitariam com os painéis de LED do forro) | TR ≈ 1,0 s (estimado); evita eco de retorno ao palco |
 | Registro | Câmera PTZ + captura | Gravação e transmissão |
 
