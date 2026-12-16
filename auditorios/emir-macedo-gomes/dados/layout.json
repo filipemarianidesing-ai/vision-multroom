@@ -1,0 +1,9394 @@
+{
+ "pranchas": [
+  {
+   "codigo": "ARQ-01",
+   "titulo": "Arquibancada — elevação do piso",
+   "descricao": "Arquitetura: perfil B (rampa acessível), lugares reservados, operação e pontos de compatibilização",
+   "itens": [
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       -9.3,
+       18.203
+      ],
+      [
+       -7.448,
+       18.203
+      ],
+      [
+       -8.299,
+       16.673
+      ],
+      [
+       -7.448,
+       16.206
+      ],
+      [
+       -7.448,
+       16.118
+      ],
+      [
+       -8.299,
+       14.592
+      ],
+      [
+       -7.448,
+       14.12
+      ],
+      [
+       -7.448,
+       14.036
+      ],
+      [
+       -8.299,
+       12.515
+      ],
+      [
+       -7.448,
+       12.043
+      ],
+      [
+       -7.448,
+       10.702
+      ],
+      [
+       -8.299,
+       9.172
+      ],
+      [
+       -7.448,
+       8.705
+      ],
+      [
+       -7.448,
+       8.617
+      ],
+      [
+       -8.299,
+       7.095
+      ],
+      [
+       -7.448,
+       6.623
+      ],
+      [
+       -7.448,
+       6.54
+      ],
+      [
+       -8.299,
+       5.009
+      ],
+      [
+       -7.448,
+       4.542
+      ],
+      [
+       -7.448,
+       3.201
+      ],
+      [
+       -8.299,
+       1.676
+      ],
+      [
+       -7.448,
+       1.204
+      ],
+      [
+       -7.448,
+       1.12
+      ],
+      [
+       -8.299,
+       -0.41
+      ],
+      [
+       -7.448,
+       -0.873
+      ],
+      [
+       -9.3,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.35,
+      0.35
+     ],
+     "opacidade": 0.1,
+     "espessura": 0.01
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       -7.448,
+       18.203
+      ],
+      [
+       -8.299,
+       16.673
+      ],
+      [
+       -7.448,
+       16.206
+      ],
+      [
+       -7.448,
+       16.118
+      ],
+      [
+       -8.299,
+       14.592
+      ],
+      [
+       -7.448,
+       14.12
+      ],
+      [
+       -7.448,
+       14.036
+      ],
+      [
+       -8.299,
+       12.515
+      ],
+      [
+       -7.448,
+       12.043
+      ],
+      [
+       -7.448,
+       10.702
+      ],
+      [
+       -8.299,
+       9.172
+      ],
+      [
+       -7.448,
+       8.705
+      ],
+      [
+       -7.448,
+       8.617
+      ],
+      [
+       -8.299,
+       7.095
+      ],
+      [
+       -7.448,
+       6.623
+      ],
+      [
+       -7.448,
+       6.54
+      ],
+      [
+       -8.299,
+       5.009
+      ],
+      [
+       -7.448,
+       4.542
+      ],
+      [
+       -7.448,
+       3.201
+      ],
+      [
+       -8.299,
+       1.676
+      ],
+      [
+       -7.448,
+       1.204
+      ],
+      [
+       -7.448,
+       1.12
+      ],
+      [
+       -8.299,
+       -0.41
+      ],
+      [
+       -7.448,
+       -0.873
+      ]
+     ],
+     "fechado": false,
+     "preenchido": false,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 1.6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.4,
+       18.7
+      ],
+      [
+       -7.4,
+       -1.45
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       9.3,
+       18.203
+      ],
+      [
+       7.448,
+       18.203
+      ],
+      [
+       8.299,
+       16.673
+      ],
+      [
+       7.448,
+       16.206
+      ],
+      [
+       7.448,
+       16.118
+      ],
+      [
+       8.299,
+       14.592
+      ],
+      [
+       7.448,
+       14.12
+      ],
+      [
+       7.448,
+       14.036
+      ],
+      [
+       8.299,
+       12.515
+      ],
+      [
+       7.448,
+       12.043
+      ],
+      [
+       7.448,
+       10.702
+      ],
+      [
+       8.299,
+       9.172
+      ],
+      [
+       7.448,
+       8.705
+      ],
+      [
+       7.448,
+       8.617
+      ],
+      [
+       8.299,
+       7.095
+      ],
+      [
+       7.448,
+       6.623
+      ],
+      [
+       7.448,
+       6.54
+      ],
+      [
+       8.299,
+       5.009
+      ],
+      [
+       7.448,
+       4.542
+      ],
+      [
+       7.448,
+       3.201
+      ],
+      [
+       8.299,
+       1.676
+      ],
+      [
+       7.448,
+       1.204
+      ],
+      [
+       7.448,
+       1.12
+      ],
+      [
+       8.299,
+       -0.41
+      ],
+      [
+       7.448,
+       -0.873
+      ],
+      [
+       9.3,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.35,
+      0.35
+     ],
+     "opacidade": 0.1,
+     "espessura": 0.01
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       7.448,
+       18.203
+      ],
+      [
+       8.299,
+       16.673
+      ],
+      [
+       7.448,
+       16.206
+      ],
+      [
+       7.448,
+       16.118
+      ],
+      [
+       8.299,
+       14.592
+      ],
+      [
+       7.448,
+       14.12
+      ],
+      [
+       7.448,
+       14.036
+      ],
+      [
+       8.299,
+       12.515
+      ],
+      [
+       7.448,
+       12.043
+      ],
+      [
+       7.448,
+       10.702
+      ],
+      [
+       8.299,
+       9.172
+      ],
+      [
+       7.448,
+       8.705
+      ],
+      [
+       7.448,
+       8.617
+      ],
+      [
+       8.299,
+       7.095
+      ],
+      [
+       7.448,
+       6.623
+      ],
+      [
+       7.448,
+       6.54
+      ],
+      [
+       8.299,
+       5.009
+      ],
+      [
+       7.448,
+       4.542
+      ],
+      [
+       7.448,
+       3.201
+      ],
+      [
+       8.299,
+       1.676
+      ],
+      [
+       7.448,
+       1.204
+      ],
+      [
+       7.448,
+       1.12
+      ],
+      [
+       8.299,
+       -0.41
+      ],
+      [
+       7.448,
+       -0.873
+      ]
+     ],
+     "fechado": false,
+     "preenchido": false,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 1.6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.4,
+       18.7
+      ],
+      [
+       7.4,
+       -1.45
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       -4.449,
+       -1.654
+      ],
+      [
+       -3.056,
+       -4.564
+      ],
+      [
+       -3.056,
+       -6.209
+      ],
+      [
+       3.003,
+       -6.209
+      ],
+      [
+       3.06,
+       -4.564
+      ],
+      [
+       4.48,
+       -1.654
+      ]
+     ],
+     "fechado": false,
+     "preenchido": false,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 1.6
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -7.448,
+       11.373
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -7.448,
+       3.872
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       7.448,
+       11.373
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       7.448,
+       3.872
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -9.15,
+       15.0
+      ],
+      [
+       -9.15,
+       15.0
+      ]
+     ],
+     "texto": "parede superior em dente de serra",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "rot": 90,
+     "tam": 5.6,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.25,
+       1.0
+      ],
+      [
+       -7.25,
+       1.0
+      ]
+     ],
+     "texto": "beiral reto 0,40 m (3,20 → 3,60 m)",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "rot": 90,
+     "tam": 5.0
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -2.6,
+       -6.6
+      ],
+      [
+       -2.6,
+       -6.6
+      ]
+     ],
+     "texto": "contorno superior do palco em leque",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "tam": 5.6,
+     "negrito": true
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.3,
+       1.7199999999999998
+      ],
+      [
+       -0.75,
+       2.7199999999999998
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.06,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.75,
+       1.7199999999999998
+      ],
+      [
+       7.3,
+       2.7199999999999998
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.06,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.45,
+       2.5
+      ],
+      [
+       -7.45,
+       2.5
+      ]
+     ],
+     "texto": "F1  +0,20",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.6,
+     "txt_desloc": [
+      -38,
+      0
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.3,
+       2.7199999999999998
+      ],
+      [
+       -0.75,
+       3.7199999999999998
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.06,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.75,
+       2.7199999999999998
+      ],
+      [
+       7.3,
+       3.7199999999999998
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.06,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.45,
+       3.5
+      ],
+      [
+       -7.45,
+       3.5
+      ]
+     ],
+     "texto": "F2  +0,20",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.6,
+     "txt_desloc": [
+      -38,
+      0
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.3,
+       3.7199999999999998
+      ],
+      [
+       -0.75,
+       4.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.06,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.75,
+       3.7199999999999998
+      ],
+      [
+       7.3,
+       4.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.06,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.45,
+       4.5
+      ],
+      [
+       -7.45,
+       4.5
+      ]
+     ],
+     "texto": "F3  +0,20",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.6,
+     "txt_desloc": [
+      -38,
+      0
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.3,
+       4.72
+      ],
+      [
+       -0.75,
+       5.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.06806451612903225,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.75,
+       4.72
+      ],
+      [
+       7.3,
+       5.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.06806451612903225,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.45,
+       5.5
+      ],
+      [
+       -7.45,
+       5.5
+      ]
+     ],
+     "texto": "F4  +0,21",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.6,
+     "txt_desloc": [
+      -38,
+      0
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.3,
+       5.72
+      ],
+      [
+       -0.75,
+       6.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.09225806451612903,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.75,
+       5.72
+      ],
+      [
+       7.3,
+       6.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.09225806451612903,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.45,
+       6.5
+      ],
+      [
+       -7.45,
+       6.5
+      ]
+     ],
+     "texto": "F5  +0,24",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.6,
+     "txt_desloc": [
+      -38,
+      0
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.3,
+       6.72
+      ],
+      [
+       -0.75,
+       7.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.11645161290322581,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.75,
+       6.72
+      ],
+      [
+       7.3,
+       7.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.11645161290322581,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.45,
+       7.5
+      ],
+      [
+       -7.45,
+       7.5
+      ]
+     ],
+     "texto": "F6  +0,27",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.6,
+     "txt_desloc": [
+      -38,
+      0
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.3,
+       7.720000000000001
+      ],
+      [
+       -0.75,
+       8.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.14870967741935484,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.75,
+       7.720000000000001
+      ],
+      [
+       7.3,
+       8.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.14870967741935484,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.45,
+       8.5
+      ],
+      [
+       -7.45,
+       8.5
+      ]
+     ],
+     "texto": "F7  +0,31",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.6,
+     "txt_desloc": [
+      -38,
+      0
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.3,
+       8.72
+      ],
+      [
+       -0.75,
+       9.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.18096774193548387,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.75,
+       8.72
+      ],
+      [
+       7.3,
+       9.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.18096774193548387,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.45,
+       9.5
+      ],
+      [
+       -7.45,
+       9.5
+      ]
+     ],
+     "texto": "F8  +0,35",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.6,
+     "txt_desloc": [
+      -38,
+      0
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.3,
+       9.72
+      ],
+      [
+       -0.75,
+       10.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.22129032258064518,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.75,
+       9.72
+      ],
+      [
+       7.3,
+       10.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.22129032258064518,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.45,
+       10.5
+      ],
+      [
+       -7.45,
+       10.5
+      ]
+     ],
+     "texto": "F9  +0,40",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.6,
+     "txt_desloc": [
+      -38,
+      0
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.3,
+       10.72
+      ],
+      [
+       -0.75,
+       11.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.2696774193548387,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.75,
+       10.72
+      ],
+      [
+       7.3,
+       11.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.2696774193548387,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.45,
+       11.5
+      ],
+      [
+       -7.45,
+       11.5
+      ]
+     ],
+     "texto": "F10  +0,46",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.6,
+     "txt_desloc": [
+      -38,
+      0
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.3,
+       11.72
+      ],
+      [
+       -0.75,
+       12.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.31806451612903225,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.75,
+       11.72
+      ],
+      [
+       7.3,
+       12.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.31806451612903225,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.45,
+       12.5
+      ],
+      [
+       -7.45,
+       12.5
+      ]
+     ],
+     "texto": "F11  +0,52",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.6,
+     "txt_desloc": [
+      -38,
+      0
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.3,
+       12.72
+      ],
+      [
+       -0.75,
+       13.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.37451612903225806,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.75,
+       12.72
+      ],
+      [
+       7.3,
+       13.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.37451612903225806,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.45,
+       13.5
+      ],
+      [
+       -7.45,
+       13.5
+      ]
+     ],
+     "texto": "F12  +0,59",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.6,
+     "txt_desloc": [
+      -38,
+      0
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.3,
+       13.72
+      ],
+      [
+       -0.75,
+       14.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.4309677419354839,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.75,
+       13.72
+      ],
+      [
+       7.3,
+       14.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.4309677419354839,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.45,
+       14.5
+      ],
+      [
+       -7.45,
+       14.5
+      ]
+     ],
+     "texto": "F13  +0,66",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.6,
+     "txt_desloc": [
+      -38,
+      0
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.3,
+       14.72
+      ],
+      [
+       -0.75,
+       15.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.495483870967742,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.75,
+       14.72
+      ],
+      [
+       7.3,
+       15.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.495483870967742,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.45,
+       15.5
+      ],
+      [
+       -7.45,
+       15.5
+      ]
+     ],
+     "texto": "F14  +0,74",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.6,
+     "txt_desloc": [
+      -38,
+      0
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.3,
+       15.72
+      ],
+      [
+       -0.75,
+       16.720000000000002
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.56,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.75,
+       15.72
+      ],
+      [
+       7.3,
+       16.720000000000002
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.56,
+     "espessura": 0.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.45,
+       16.5
+      ],
+      [
+       -7.45,
+       16.5
+      ]
+     ],
+     "texto": "F15  +0,82",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.6,
+     "txt_desloc": [
+      -38,
+      0
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -9.3,
+       16.72
+      ],
+      [
+       9.3,
+       18.7
+      ]
+     ],
+     "cor": [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "opacidade": 0.16,
+     "espessura": 0.6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -6.6,
+       17.02
+      ],
+      [
+       -6.6,
+       17.02
+      ]
+     ],
+     "texto": "CORREDOR DO FUNDO EM RAMPA — SEM DEGRAUS (rota acessível e de fuga)",
+     "espessura": 0.01,
+     "cor": [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "tam": 5.6,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.100000000000001,
+       16.72
+      ],
+      [
+       -8.100000000000001,
+       18.7
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 0.6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -0.75,
+       16.72
+      ],
+      [
+       -0.75,
+       18.7
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 0.6
+    },
+    {
+     "tipo": "seta",
+     "pts": [
+      [
+       -7.700000000000001,
+       17.95
+      ],
+      [
+       -1.15,
+       17.95
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 1.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -5.7250000000000005,
+       18.22
+      ],
+      [
+       -5.7250000000000005,
+       18.22
+      ]
+     ],
+     "texto": "RAMPA 8,3 % — 7,35 m — sobe 0,62",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.6,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -9.05,
+       17.45
+      ],
+      [
+       -9.05,
+       17.45
+      ]
+     ],
+     "texto": "+0,20",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.0,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.3,
+       16.72
+      ],
+      [
+       -9.3,
+       16.72
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 1.6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.100000000000001,
+       16.8
+      ],
+      [
+       -0.75,
+       16.8
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 0.5,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.100000000000001,
+       18.64
+      ],
+      [
+       -0.75,
+       18.64
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 0.5,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       8.100000000000001,
+       16.72
+      ],
+      [
+       8.100000000000001,
+       18.7
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 0.6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       0.75,
+       16.72
+      ],
+      [
+       0.75,
+       18.7
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 0.6
+    },
+    {
+     "tipo": "seta",
+     "pts": [
+      [
+       7.700000000000001,
+       17.95
+      ],
+      [
+       1.15,
+       17.95
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 1.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       3.125000000000001,
+       18.22
+      ],
+      [
+       3.125000000000001,
+       18.22
+      ]
+     ],
+     "texto": "RAMPA 8,3 % — 7,35 m — sobe 0,62",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.6,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       8.45,
+       17.45
+      ],
+      [
+       8.45,
+       17.45
+      ]
+     ],
+     "texto": "+0,20",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.0,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.3,
+       16.72
+      ],
+      [
+       9.3,
+       16.72
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 1.6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       8.100000000000001,
+       16.8
+      ],
+      [
+       0.75,
+       16.8
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 0.5,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       8.100000000000001,
+       18.64
+      ],
+      [
+       0.75,
+       18.64
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 0.5,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -0.3,
+       18.3
+      ],
+      [
+       -0.3,
+       18.3
+      ]
+     ],
+     "texto": "+0,82",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.0,
+     "negrito": true
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -9.3,
+       4.72
+      ],
+      [
+       -7.3,
+       16.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.14,
+     "tracejado": true
+    },
+    {
+     "tipo": "seta",
+     "pts": [
+      [
+       -8.3,
+       5.2
+      ],
+      [
+       -8.3,
+       15.8
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 1.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.55,
+       10.0
+      ],
+      [
+       -8.55,
+       10.0
+      ]
+     ],
+     "texto": "RAMPA i máx. 8% — 0,62 m",
+     "espessura": 0.01,
+     "cor": "arq",
+     "rot": 90,
+     "tam": 6,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -9.22,
+       4.72
+      ],
+      [
+       -9.22,
+       16.72
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 0.6,
+     "tracejado": true
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       7.3,
+       4.72
+      ],
+      [
+       9.3,
+       16.72
+      ]
+     ],
+     "cor": "arq",
+     "opacidade": 0.14,
+     "tracejado": true
+    },
+    {
+     "tipo": "seta",
+     "pts": [
+      [
+       8.3,
+       5.2
+      ],
+      [
+       8.3,
+       15.8
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 1.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       8.05,
+       10.0
+      ],
+      [
+       8.05,
+       10.0
+      ]
+     ],
+     "texto": "RAMPA i máx. 8% — 0,62 m",
+     "espessura": 0.01,
+     "cor": "arq",
+     "rot": 90,
+     "tam": 6,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       9.22,
+       4.72
+      ],
+      [
+       9.22,
+       16.72
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 0.6,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.3,
+       16.72
+      ],
+      [
+       -0.75,
+       16.72
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 1.6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       0.75,
+       16.72
+      ],
+      [
+       7.3,
+       16.72
+      ]
+     ],
+     "cor": "arq",
+     "espessura": 1.6
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -0.75,
+       1.72
+      ],
+      [
+       0.75,
+       16.72
+      ]
+     ],
+     "cor": [
+      1,
+      1,
+      1
+     ],
+     "opacidade": 0.85,
+     "espessura": 0.01
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -0.75,
+       1.72
+      ],
+      [
+       0.75,
+       16.72
+      ]
+     ],
+     "cor": [
+      0.56,
+      0.13,
+      0.21
+     ],
+     "opacidade": 0.3,
+     "espessura": 0.8,
+     "tag": "CORREDOR CENTRAL 1,50 m (rampa ≤ 8 %)",
+     "tag_desloc": [
+      -80,
+      80
+     ]
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.9,
+       18.25
+      ],
+      [
+       -0.25,
+       18.25
+      ]
+     ],
+     "cor": [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "espessura": 1.6,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -0.25,
+       18.25
+      ],
+      [
+       -0.25,
+       17.0
+      ]
+     ],
+     "cor": [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "espessura": 1.6,
+     "tracejado": true
+    },
+    {
+     "tipo": "seta",
+     "pts": [
+      [
+       -0.25,
+       16.6
+      ],
+      [
+       -0.25,
+       5.0
+      ]
+     ],
+     "cor": [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "espessura": 1.6,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -0.6,
+       9.5
+      ],
+      [
+       -0.6,
+       9.5
+      ]
+     ],
+     "texto": "ENTRADA DA FORMATURA",
+     "espessura": 0.01,
+     "cor": [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "rot": 90,
+     "tam": 6.2,
+     "negrito": true
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.3,
+       3.52
+      ],
+      [
+       -6.5,
+       4.5200000000000005
+      ]
+     ],
+     "cor": [
+      0.0,
+      0.35,
+      0.9
+     ],
+     "opacidade": 0.55,
+     "espessura": 0.8
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       6.5,
+       3.52
+      ],
+      [
+       7.3,
+       4.5200000000000005
+      ]
+     ],
+     "cor": [
+      0.0,
+      0.35,
+      0.9
+     ],
+     "opacidade": 0.55,
+     "espessura": 0.8
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.3,
+       10.520000000000001
+      ],
+      [
+       -6.5,
+       11.520000000000001
+      ]
+     ],
+     "cor": [
+      0.0,
+      0.35,
+      0.9
+     ],
+     "opacidade": 0.55,
+     "espessura": 0.8
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       6.5,
+       10.520000000000001
+      ],
+      [
+       7.3,
+       11.520000000000001
+      ]
+     ],
+     "cor": [
+      0.0,
+      0.35,
+      0.9
+     ],
+     "opacidade": 0.55,
+     "espessura": 0.8
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.3,
+       15.72
+      ],
+      [
+       -6.5,
+       16.720000000000002
+      ]
+     ],
+     "cor": [
+      0.0,
+      0.35,
+      0.9
+     ],
+     "opacidade": 0.55,
+     "espessura": 0.8
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       6.5,
+       15.72
+      ],
+      [
+       7.3,
+       16.720000000000002
+      ]
+     ],
+     "cor": [
+      0.0,
+      0.35,
+      0.9
+     ],
+     "opacidade": 0.55,
+     "espessura": 0.8
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -6.19,
+       1.26
+      ],
+      [
+       -3.58,
+       2.76
+      ]
+     ],
+     "cor": "alerta",
+     "preenchido": false,
+     "tracejado": true,
+     "espessura": 0.8,
+     "tag": "2 PCR NO DESENHO (DEC. 5.296: 6)",
+     "tag_desloc": [
+      -30,
+      44
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.8,
+       15.8
+      ],
+      [
+       2.85,
+       16.62
+      ]
+     ],
+     "cor": "som",
+     "opacidade": 0.5,
+     "tag": "FOH na F15 (3 lugares)",
+     "tag_desloc": [
+      -20,
+      20
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -9.3,
+       17.1
+      ],
+      [
+       -9.0,
+       18.5
+      ]
+     ],
+     "cor": [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "opacidade": 0.85
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       9.0,
+       17.1
+      ],
+      [
+       9.3,
+       18.5
+      ]
+     ],
+     "cor": [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "opacidade": 0.85
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.9,
+       18.35
+      ],
+      [
+       -8.9,
+       18.35
+      ]
+     ],
+     "texto": "PORTA (acesso mantido)",
+     "espessura": 0.01,
+     "cor": [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "tam": 6,
+     "negrito": true
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -9.3,
+       -1.35
+      ],
+      [
+       -9.0,
+       0.25
+      ]
+     ],
+     "cor": [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "opacidade": 0.85
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       9.0,
+       -1.35
+      ],
+      [
+       9.3,
+       0.25
+      ]
+     ],
+     "cor": [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "opacidade": 0.85
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.9,
+       0.75
+      ],
+      [
+       -8.9,
+       0.75
+      ]
+     ],
+     "texto": "PORTA DA FRENTE 1,60 m (mantida)",
+     "espessura": 0.01,
+     "cor": [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "tam": 6,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       5.6,
+       0.75
+      ],
+      [
+       5.6,
+       0.75
+      ]
+     ],
+     "texto": "PORTA DA FRENTE 1,60 m (mantida)",
+     "espessura": 0.01,
+     "cor": [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "tam": 6,
+     "negrito": true
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       4.5,
+       -1.45
+      ],
+      [
+       6.0,
+       0.0
+      ]
+     ],
+     "cor": "cinza",
+     "opacidade": 0.35,
+     "espessura": 0.6,
+     "tag": "ESCADA DE GRANITO 5 deg. (mantida)",
+     "tag_desloc": [
+      -10,
+      30
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -6.0,
+       -1.45
+      ],
+      [
+       -4.5,
+       0.0
+      ]
+     ],
+     "cor": "cinza",
+     "opacidade": 0.35,
+     "espessura": 0.6,
+     "tag": "ESCADA DE GRANITO (vistoria)",
+     "tag_desloc": [
+      -40,
+      30
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -6.05,
+       -1.6
+      ],
+      [
+       -5.15,
+       -1.45
+      ]
+     ],
+     "cor": "alerta",
+     "opacidade": 0.5,
+     "tracejado": true,
+     "tag": "PLATAFORMA ELEVATÓRIA da planta — não vista na vistoria",
+     "tag_desloc": [
+      -120,
+      44
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -9.3,
+       -1.45
+      ],
+      [
+       9.3,
+       1.72
+      ]
+     ],
+     "cor": [
+      0.55,
+      0.7,
+      0.87
+     ],
+     "opacidade": 0.1,
+     "espessura": 0.01
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       1.3,
+       0.35
+      ],
+      [
+       1.3,
+       0.35
+      ]
+     ],
+     "texto": "CORREDOR DA FRENTE (carpete azul claro)",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 5.6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       6.2,
+       18.35
+      ],
+      [
+       6.2,
+       18.35
+      ]
+     ],
+     "texto": "PORTA (acesso mantido)",
+     "espessura": 0.01,
+     "cor": [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "tam": 6,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -4.5,
+       1.0
+      ],
+      [
+       -4.5,
+       1.0
+      ]
+     ],
+     "texto": "FILEIRAS 1–3 MANTIDAS EM +0,20 (zona acessível)",
+     "espessura": 0.01,
+     "cor": "arq",
+     "tam": 6.2,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -3.8,
+       -3.5
+      ],
+      [
+       -3.8,
+       -3.5
+      ]
+     ],
+     "texto": "PALCO +1,20 (sem alteração)",
+     "espessura": 0.01,
+     "cor": "cinza",
+     "tam": 7,
+     "negrito": true
+    }
+   ],
+   "legenda": [
+    [
+     "cinza",
+     "ret",
+     "Base: prancha 02/08 PSCIP (esmaecida). Equipamentos de incêndio, rotas e saídas existentes devem ser preservados."
+    ],
+    [
+     [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "linha",
+     "Paredes superiores (projeção da base): dente de serra recuado 1,00–1,85 m na plateia; leque no palco (8,93 → 6,1 m). Tracejado em x = ±7,40 m: beiral reto de 0,40 m (3,20 → 3,60 m) na frente da marquise, alinhado aos pilares; a parede das janelas começa recuada, em cima dele. Faixa cinza: marquise sob a parede superior. ● = símbolo ⊗ da base (pilar/pendural?)."
+    ],
+    [
+     "arq",
+     "ret",
+     "Patamares das fileiras — tom mais escuro = mais alto. Cotas absolutas F1…F15 (plateia existente +0,20). Sem escadas no fundo: o corredor do fundo é rampa."
+    ],
+    [
+     [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "ret",
+     "Corredor do fundo mantido em +0,20 e as 2 portas existentes (cantos do fundo): rota de fuga e acesso preservados."
+    ],
+    [
+     "arq",
+     "trac",
+     "Corredores laterais em rampa (2,00 m, da parede até a linha dos pilares) com corrimão duplo junto à parede (lado das poltronas livre para o acesso às fileiras); inclinação ≤ 8 %; desnível 0,62 m; carpete azul claro e fita LED nas duas bordas."
+    ],
+    [
+     [
+      0.1,
+      0.55,
+      0.3
+     ],
+     "ret",
+     "Portas existentes mantidas: 2 na frente (junto ao palco) e 2 no fundo, duplas de 1,60 m, com barra antipânico e placa SAÍDA. Escadas de granito nos dois lados do palco mantidas. Plataforma elevatória da planta (esquerda) não foi vista na vistoria: confirmar."
+    ],
+    [
+     "arq",
+     "linha",
+     "Guarda-corpo/borda de patamar (altura e tipo conforme NBR 14718 e NT CBMES)."
+    ],
+    [
+     [
+      0.0,
+      0.35,
+      0.9
+     ],
+     "ret",
+     "Espaços P.C.R. propostos (6) + assento de acompanhante ao lado — distribuídos na frente, meio e fundo."
+    ],
+    [
+     "alerta",
+     "trac",
+     "Espaços P.C.R. do desenho original (2) — insuficientes para 270 lugares (Dec. 5.296/2004 art. 23)."
+    ],
+    [
+     "som",
+     "ret",
+     "Posição de operação (FOH) — fileira 15, ao lado do corredor central, no lugar de 3 poltronas."
+    ],
+    [
+     [
+      0.56,
+      0.13,
+      0.21
+     ],
+     "ret",
+     "Corredor central de 1,50 m em rampa (≤ 8 %), emendado sem degraus no corredor do fundo: entrada dos formandos, inclusive cadeirantes, pela porta do fundo (percurso tracejado em verde)."
+    ]
+   ],
+   "notas": [
+    "Perfil B calculado para ver o apresentador a partir de 0,40 m acima do piso do palco com poltronas alternadas (C ≈ 0,06 m). Perfil A (C = 0,08) leva o fundo a +1,28 e exige degraus. Ver corte ARQ-02.",
+    "Hoje, com piso plano, da 4ª fileira em diante a cabeça da frente encobre o apresentador da cintura para baixo (C < 0,06 m).",
+    "Corredor central (pedido da direção, 24/11/2026): 1,50 m no eixo, em rampa que acompanha as fileiras, com passadeira e LED nas bordas. Mantém 18 poltronas por fileira (2 blocos de 9); as poltronas vão até a linha dos pilares e os corredores laterais ficam com 2,00 m (parede → pilar). Cada poltrona fica a no máximo 4 lugares de um corredor.",
+    "Rota sem degraus (aluno cadeirante na formatura): o corredor do fundo (1,98 m) vira rampa. Diante de cada porta do fundo fica um patamar em nível (+0,20, 1,20 m); dali a rampa sobe 0,62 m em 7,35 m (8,3 %) até o patamar central em +0,82, que emenda no topo do corredor central. Corrimão duplo dos dois lados (parede e guarda-corpo). Sem as escadas laterais, o topo dos corredores laterais termina na F15 com guarda-corpo: a saída deles é pelas portas da frente — validar com o CBMES na revisão do PSCIP.",
+    "Estrutura da arquibancada: estrutura metálica leve + painéis cimentícios/OSB com lã mineral no vazio (evita efeito tambor) ou alvenaria + laje. Carga de uso conforme NBR 6120 — validar com engenheiro estrutural.",
+    "Pé-direito livre sobre a F15 e, principalmente, NAS RAMPAS LATERAIS: elas ficam sob a faixa da parede superior em dente de serra (1,00–1,85 m da parede). Se ali houver forro/viga rebaixado, a elevação de até 0,62 m pode reduzir a altura livre — medir na vistoria (meta ≥ 2,50 m livres).",
+    "Contagem gráfica do desenho: 14 fileiras × 18 + 14 poltronas na 1ª fileira = 266 poltronas + 2 espaços P.C.R. Legenda indica 270 lug. — validar lotação aprovada."
+   ]
+  },
+  {
+   "codigo": "SOM-01",
+   "titulo": "Sonorização — posições e cobertura",
+   "descricao": "Colunas de voz na parede, colunas de delay, subgraves no centro, retornos, operação e rack",
+   "itens": [
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       -9.3,
+       18.203
+      ],
+      [
+       -7.448,
+       18.203
+      ],
+      [
+       -8.299,
+       16.673
+      ],
+      [
+       -7.448,
+       16.206
+      ],
+      [
+       -7.448,
+       16.118
+      ],
+      [
+       -8.299,
+       14.592
+      ],
+      [
+       -7.448,
+       14.12
+      ],
+      [
+       -7.448,
+       14.036
+      ],
+      [
+       -8.299,
+       12.515
+      ],
+      [
+       -7.448,
+       12.043
+      ],
+      [
+       -7.448,
+       10.702
+      ],
+      [
+       -8.299,
+       9.172
+      ],
+      [
+       -7.448,
+       8.705
+      ],
+      [
+       -7.448,
+       8.617
+      ],
+      [
+       -8.299,
+       7.095
+      ],
+      [
+       -7.448,
+       6.623
+      ],
+      [
+       -7.448,
+       6.54
+      ],
+      [
+       -8.299,
+       5.009
+      ],
+      [
+       -7.448,
+       4.542
+      ],
+      [
+       -7.448,
+       3.201
+      ],
+      [
+       -8.299,
+       1.676
+      ],
+      [
+       -7.448,
+       1.204
+      ],
+      [
+       -7.448,
+       1.12
+      ],
+      [
+       -8.299,
+       -0.41
+      ],
+      [
+       -7.448,
+       -0.873
+      ],
+      [
+       -9.3,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.35,
+      0.35
+     ],
+     "opacidade": 0.1,
+     "espessura": 0.01
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       -7.448,
+       18.203
+      ],
+      [
+       -8.299,
+       16.673
+      ],
+      [
+       -7.448,
+       16.206
+      ],
+      [
+       -7.448,
+       16.118
+      ],
+      [
+       -8.299,
+       14.592
+      ],
+      [
+       -7.448,
+       14.12
+      ],
+      [
+       -7.448,
+       14.036
+      ],
+      [
+       -8.299,
+       12.515
+      ],
+      [
+       -7.448,
+       12.043
+      ],
+      [
+       -7.448,
+       10.702
+      ],
+      [
+       -8.299,
+       9.172
+      ],
+      [
+       -7.448,
+       8.705
+      ],
+      [
+       -7.448,
+       8.617
+      ],
+      [
+       -8.299,
+       7.095
+      ],
+      [
+       -7.448,
+       6.623
+      ],
+      [
+       -7.448,
+       6.54
+      ],
+      [
+       -8.299,
+       5.009
+      ],
+      [
+       -7.448,
+       4.542
+      ],
+      [
+       -7.448,
+       3.201
+      ],
+      [
+       -8.299,
+       1.676
+      ],
+      [
+       -7.448,
+       1.204
+      ],
+      [
+       -7.448,
+       1.12
+      ],
+      [
+       -8.299,
+       -0.41
+      ],
+      [
+       -7.448,
+       -0.873
+      ]
+     ],
+     "fechado": false,
+     "preenchido": false,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 1.6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.4,
+       18.7
+      ],
+      [
+       -7.4,
+       -1.45
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       9.3,
+       18.203
+      ],
+      [
+       7.448,
+       18.203
+      ],
+      [
+       8.299,
+       16.673
+      ],
+      [
+       7.448,
+       16.206
+      ],
+      [
+       7.448,
+       16.118
+      ],
+      [
+       8.299,
+       14.592
+      ],
+      [
+       7.448,
+       14.12
+      ],
+      [
+       7.448,
+       14.036
+      ],
+      [
+       8.299,
+       12.515
+      ],
+      [
+       7.448,
+       12.043
+      ],
+      [
+       7.448,
+       10.702
+      ],
+      [
+       8.299,
+       9.172
+      ],
+      [
+       7.448,
+       8.705
+      ],
+      [
+       7.448,
+       8.617
+      ],
+      [
+       8.299,
+       7.095
+      ],
+      [
+       7.448,
+       6.623
+      ],
+      [
+       7.448,
+       6.54
+      ],
+      [
+       8.299,
+       5.009
+      ],
+      [
+       7.448,
+       4.542
+      ],
+      [
+       7.448,
+       3.201
+      ],
+      [
+       8.299,
+       1.676
+      ],
+      [
+       7.448,
+       1.204
+      ],
+      [
+       7.448,
+       1.12
+      ],
+      [
+       8.299,
+       -0.41
+      ],
+      [
+       7.448,
+       -0.873
+      ],
+      [
+       9.3,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.35,
+      0.35
+     ],
+     "opacidade": 0.1,
+     "espessura": 0.01
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       7.448,
+       18.203
+      ],
+      [
+       8.299,
+       16.673
+      ],
+      [
+       7.448,
+       16.206
+      ],
+      [
+       7.448,
+       16.118
+      ],
+      [
+       8.299,
+       14.592
+      ],
+      [
+       7.448,
+       14.12
+      ],
+      [
+       7.448,
+       14.036
+      ],
+      [
+       8.299,
+       12.515
+      ],
+      [
+       7.448,
+       12.043
+      ],
+      [
+       7.448,
+       10.702
+      ],
+      [
+       8.299,
+       9.172
+      ],
+      [
+       7.448,
+       8.705
+      ],
+      [
+       7.448,
+       8.617
+      ],
+      [
+       8.299,
+       7.095
+      ],
+      [
+       7.448,
+       6.623
+      ],
+      [
+       7.448,
+       6.54
+      ],
+      [
+       8.299,
+       5.009
+      ],
+      [
+       7.448,
+       4.542
+      ],
+      [
+       7.448,
+       3.201
+      ],
+      [
+       8.299,
+       1.676
+      ],
+      [
+       7.448,
+       1.204
+      ],
+      [
+       7.448,
+       1.12
+      ],
+      [
+       8.299,
+       -0.41
+      ],
+      [
+       7.448,
+       -0.873
+      ]
+     ],
+     "fechado": false,
+     "preenchido": false,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 1.6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.4,
+       18.7
+      ],
+      [
+       7.4,
+       -1.45
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       -4.449,
+       -1.654
+      ],
+      [
+       -3.056,
+       -4.564
+      ],
+      [
+       -3.056,
+       -6.209
+      ],
+      [
+       3.003,
+       -6.209
+      ],
+      [
+       3.06,
+       -4.564
+      ],
+      [
+       4.48,
+       -1.654
+      ]
+     ],
+     "fechado": false,
+     "preenchido": false,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 1.6
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -7.448,
+       11.373
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -7.448,
+       3.872
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       7.448,
+       11.373
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       7.448,
+       3.872
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -9.15,
+       15.0
+      ],
+      [
+       -9.15,
+       15.0
+      ]
+     ],
+     "texto": "parede superior em dente de serra",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "rot": 90,
+     "tam": 5.6,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.25,
+       1.0
+      ],
+      [
+       -7.25,
+       1.0
+      ]
+     ],
+     "texto": "beiral reto 0,40 m (3,20 → 3,60 m)",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "rot": 90,
+     "tam": 5.0
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -2.6,
+       -6.6
+      ],
+      [
+       -2.6,
+       -6.6
+      ]
+     ],
+     "texto": "contorno superior do palco em leque",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "tam": 5.6,
+     "negrito": true
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -5.1,
+       -1.45
+      ],
+      [
+       -4.9,
+       -1.29
+      ]
+     ],
+     "cor": "som",
+     "opacidade": 0.95,
+     "tag": "CV-1 coluna de voz (parede)",
+     "tag_desloc": [
+      -118,
+      30
+     ]
+    },
+    {
+     "tipo": "leque",
+     "pts": [
+      [
+       -5.0,
+       -1.3499999999999999
+      ]
+     ],
+     "raio_m": 10.5,
+     "ang_ini": 37.1653211566219,
+     "ang_fim": 121.1653211566219,
+     "cor": "som",
+     "opacidade": 0.06
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.5134185282523,
+       8.35
+      ],
+      [
+       -7.373418528252301,
+       8.65
+      ]
+     ],
+     "cor": "som",
+     "opacidade": 0.95,
+     "tag": "DLY-1 delay ≈ 30 ms",
+     "tag_desloc": [
+      8,
+      -8
+     ]
+    },
+    {
+     "tipo": "leque",
+     "pts": [
+      [
+       -7.5134185282523,
+       8.5
+      ]
+     ],
+     "raio_m": 8.5,
+     "ang_ini": 27.05867553197428,
+     "ang_fim": 99.05867553197427,
+     "cor": "som",
+     "opacidade": 0.06
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -1.9000000000000001,
+       -1.25
+      ],
+      [
+       -1.3,
+       -0.85
+      ]
+     ],
+     "cor": "som",
+     "opacidade": 0.5,
+     "preenchido": true
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -3.9,
+       -1.25
+      ],
+      [
+       -3.3000000000000003,
+       -0.85
+      ]
+     ],
+     "cor": "som",
+     "opacidade": 0.5,
+     "preenchido": true
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       4.9,
+       -1.45
+      ],
+      [
+       5.1,
+       -1.29
+      ]
+     ],
+     "cor": "som",
+     "opacidade": 0.95,
+     "tag": "CV-2 coluna de voz (parede)",
+     "tag_desloc": [
+      8,
+      30
+     ]
+    },
+    {
+     "tipo": "leque",
+     "pts": [
+      [
+       5.0,
+       -1.3499999999999999
+      ]
+     ],
+     "raio_m": 10.5,
+     "ang_ini": 58.8346788433781,
+     "ang_fim": 142.8346788433781,
+     "cor": "som",
+     "opacidade": 0.06
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       7.373418528252301,
+       8.35
+      ],
+      [
+       7.5134185282523,
+       8.65
+      ]
+     ],
+     "cor": "som",
+     "opacidade": 0.95,
+     "tag": "DLY-2 delay ≈ 30 ms",
+     "tag_desloc": [
+      -70,
+      -8
+     ]
+    },
+    {
+     "tipo": "leque",
+     "pts": [
+      [
+       7.5134185282523,
+       8.5
+      ]
+     ],
+     "raio_m": 8.5,
+     "ang_ini": 80.94132446802571,
+     "ang_fim": 152.9413244680257,
+     "cor": "som",
+     "opacidade": 0.06
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       1.3,
+       -1.25
+      ],
+      [
+       1.9000000000000001,
+       -0.85
+      ]
+     ],
+     "cor": "som",
+     "opacidade": 0.5,
+     "preenchido": true
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       3.3000000000000003,
+       -1.25
+      ],
+      [
+       3.9,
+       -0.85
+      ]
+     ],
+     "cor": "som",
+     "opacidade": 0.5,
+     "preenchido": true
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -0.58,
+       0.05
+      ],
+      [
+       -0.02,
+       0.8
+      ]
+     ],
+     "cor": "som",
+     "opacidade": 0.85,
+     "tag": "SUB-1",
+     "tag_desloc": [
+      -34,
+      -6
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.02,
+       0.05
+      ],
+      [
+       0.58,
+       0.8
+      ]
+     ],
+     "cor": "som",
+     "opacidade": 0.85,
+     "tag": "SUB-2 18\"",
+     "tag_desloc": [
+      10,
+      -6
+     ]
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -2.0,
+       -1.55
+      ],
+      [
+       -2.0,
+       -1.55
+      ]
+     ],
+     "texto": "MON (retornos)",
+     "espessura": 0.01,
+     "cor": "som",
+     "tam": 5.8
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.2,
+       -1.6
+      ],
+      [
+       -6.6,
+       -2.3
+      ]
+     ],
+     "cor": "infra",
+     "opacidade": 0.9,
+     "tag": "RACK",
+     "tag_desloc": [
+      -30,
+      4
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.8,
+       15.8
+      ],
+      [
+       2.85,
+       16.62
+      ]
+     ],
+     "cor": "som",
+     "opacidade": 0.6,
+     "tag": "FOH: MESA + LUZ + VÍDEO",
+     "tag_desloc": [
+      -48,
+      -16
+     ]
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -3.5,
+       -0.55
+      ]
+     ],
+     "raio_m": 0.22,
+     "cor": "infra",
+     "tag": "CP1",
+     "tag_desloc": [
+      4,
+      -4
+     ]
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       3.5,
+       -0.55
+      ]
+     ],
+     "raio_m": 0.22,
+     "cor": "infra",
+     "tag": "CP2",
+     "tag_desloc": [
+      4,
+      -4
+     ]
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       0,
+       -6.2
+      ]
+     ],
+     "raio_m": 0.22,
+     "cor": "infra",
+     "tag": "CP3",
+     "tag_desloc": [
+      4,
+      -4
+     ]
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -5.6,
+       -4.5
+      ]
+     ],
+     "raio_m": 0.22,
+     "cor": "infra",
+     "tag": "CP4",
+     "tag_desloc": [
+      4,
+      -4
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -3.45,
+       -1.45
+      ],
+      [
+       -2.95,
+       -0.95
+      ]
+     ],
+     "cor": "video",
+     "opacidade": 0.8,
+     "tag": "PÚLPITO",
+     "tag_desloc": [
+      -36,
+      14
+     ]
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.3,
+       9.7
+      ],
+      [
+       7.3,
+       9.7
+      ]
+     ],
+     "cor": "som",
+     "espessura": 0.5,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -2.5,
+       5.699999999999999
+      ],
+      [
+       -2.5,
+       5.699999999999999
+      ]
+     ],
+     "texto": "ZONA FRENTE: colunas CV-1/CV-2",
+     "espessura": 0.01,
+     "cor": "som",
+     "tam": 6.5,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.3,
+       18.6
+      ],
+      [
+       7.3,
+       18.6
+      ]
+     ],
+     "cor": "som",
+     "espessura": 0.5,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -2.5,
+       14.15
+      ],
+      [
+       -2.5,
+       14.15
+      ]
+     ],
+     "texto": "ZONA FUNDO: CV + delay DLY-1/DLY-2",
+     "espessura": 0.01,
+     "cor": "som",
+     "tam": 6.5,
+     "negrito": true
+    }
+   ],
+   "legenda": [
+    [
+     "cinza",
+     "ret",
+     "Base: prancha 02/08 PSCIP (esmaecida). Equipamentos de incêndio, rotas e saídas existentes devem ser preservados."
+    ],
+    [
+     [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "linha",
+     "Paredes superiores (projeção da base): dente de serra recuado 1,00–1,85 m na plateia; leque no palco (8,93 → 6,1 m). Tracejado em x = ±7,40 m: beiral reto de 0,40 m (3,20 → 3,60 m) na frente da marquise, alinhado aos pilares; a parede das janelas começa recuada, em cima dele. Faixa cinza: marquise sob a parede superior. ● = símbolo ⊗ da base (pilar/pendural?)."
+    ],
+    [
+     "som",
+     "ret",
+     "CV-1/CV-2: colunas de voz principais presas na parede da frente, ao lado da boca de cena (x = ±5,0 m, centro ≈ 3,3 m), inclinadas 6° para baixo e giradas 15° para o centro."
+    ],
+    [
+     "som",
+     "ret",
+     "DLY-1/DLY-2: colunas de delay nas paredes laterais, no meio do auditório (y ≈ 8,5 m, centro ≈ 3,9 m), viradas para o fundo; atraso ≈ 30 ms no DSP."
+    ],
+    [
+     "som",
+     "ret",
+     "SUB-1/SUB-2: 2 subwoofers de 18\" lado a lado no chão da plateia, no centro, encostados no palco — via independente, desligáveis em palestras."
+    ],
+    [
+     "som",
+     "ret",
+     "MON: 4 retornos de chão; posição para reduzir vazamento e microfonia."
+    ],
+    [
+     "infra",
+     "circ",
+     "CP1–CP4: caixas de piso/parede no palco (microfones, linha, rede, vídeo, energia)."
+    ],
+    [
+     "video",
+     "ret",
+     "Púlpito com microfone gooseneck e ponto de vídeo."
+    ]
+   ],
+   "notas": [
+    "Caminho do som: as colunas da frente cobrem da 1ª fileira até o meio (leque claro); as colunas de delay cobrem do meio até a última fileira. Sem caixas suspensas no teto.",
+    "Atraso das colunas de delay ≈ 30 ms (≈ 10,3 m entre as colunas da frente e as de delay); ajuste fino por medição de resposta ao impulso, para o som chegar junto com o da frente e parecer vir do palco.",
+    "Subwoofers juntos no centro: os graves somam de forma uniforme em toda a plateia. Eles ocupam a chegada do corredor central: os formandos sobem ao palco pelas escadas de granito das laterais.",
+    "Cobertura, SPL, STI e margem antes da microfonia: confirmar em simulação (EASE/fabricante) com pé-direito e materiais levantados.",
+    "FOH na fileira 15, ao lado do corredor central (3 lugares a menos): escuta representativa, sem ocupar corredores.",
+    "As faces do dente de serra voltadas ao palco refletem a energia das colunas para a plateia; mirar as colunas para não excitar as faces curtas (voltadas ao fundo).",
+    "Rack na sala de apoio esquerda (junto à plataforma): exige ventilação/climatização, porta com chave e acesso frontal e traseiro."
+   ]
+  },
+  {
+   "codigo": "VID-01",
+   "titulo": "Imagem — painel LED e pontos de vídeo",
+   "descricao": "Painel LED no palco, visibilidade, pontos de conexão e alternativa por projeção",
+   "itens": [
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       -9.3,
+       18.203
+      ],
+      [
+       -7.448,
+       18.203
+      ],
+      [
+       -8.299,
+       16.673
+      ],
+      [
+       -7.448,
+       16.206
+      ],
+      [
+       -7.448,
+       16.118
+      ],
+      [
+       -8.299,
+       14.592
+      ],
+      [
+       -7.448,
+       14.12
+      ],
+      [
+       -7.448,
+       14.036
+      ],
+      [
+       -8.299,
+       12.515
+      ],
+      [
+       -7.448,
+       12.043
+      ],
+      [
+       -7.448,
+       10.702
+      ],
+      [
+       -8.299,
+       9.172
+      ],
+      [
+       -7.448,
+       8.705
+      ],
+      [
+       -7.448,
+       8.617
+      ],
+      [
+       -8.299,
+       7.095
+      ],
+      [
+       -7.448,
+       6.623
+      ],
+      [
+       -7.448,
+       6.54
+      ],
+      [
+       -8.299,
+       5.009
+      ],
+      [
+       -7.448,
+       4.542
+      ],
+      [
+       -7.448,
+       3.201
+      ],
+      [
+       -8.299,
+       1.676
+      ],
+      [
+       -7.448,
+       1.204
+      ],
+      [
+       -7.448,
+       1.12
+      ],
+      [
+       -8.299,
+       -0.41
+      ],
+      [
+       -7.448,
+       -0.873
+      ],
+      [
+       -9.3,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.35,
+      0.35
+     ],
+     "opacidade": 0.1,
+     "espessura": 0.01
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       -7.448,
+       18.203
+      ],
+      [
+       -8.299,
+       16.673
+      ],
+      [
+       -7.448,
+       16.206
+      ],
+      [
+       -7.448,
+       16.118
+      ],
+      [
+       -8.299,
+       14.592
+      ],
+      [
+       -7.448,
+       14.12
+      ],
+      [
+       -7.448,
+       14.036
+      ],
+      [
+       -8.299,
+       12.515
+      ],
+      [
+       -7.448,
+       12.043
+      ],
+      [
+       -7.448,
+       10.702
+      ],
+      [
+       -8.299,
+       9.172
+      ],
+      [
+       -7.448,
+       8.705
+      ],
+      [
+       -7.448,
+       8.617
+      ],
+      [
+       -8.299,
+       7.095
+      ],
+      [
+       -7.448,
+       6.623
+      ],
+      [
+       -7.448,
+       6.54
+      ],
+      [
+       -8.299,
+       5.009
+      ],
+      [
+       -7.448,
+       4.542
+      ],
+      [
+       -7.448,
+       3.201
+      ],
+      [
+       -8.299,
+       1.676
+      ],
+      [
+       -7.448,
+       1.204
+      ],
+      [
+       -7.448,
+       1.12
+      ],
+      [
+       -8.299,
+       -0.41
+      ],
+      [
+       -7.448,
+       -0.873
+      ]
+     ],
+     "fechado": false,
+     "preenchido": false,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 1.6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.4,
+       18.7
+      ],
+      [
+       -7.4,
+       -1.45
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       9.3,
+       18.203
+      ],
+      [
+       7.448,
+       18.203
+      ],
+      [
+       8.299,
+       16.673
+      ],
+      [
+       7.448,
+       16.206
+      ],
+      [
+       7.448,
+       16.118
+      ],
+      [
+       8.299,
+       14.592
+      ],
+      [
+       7.448,
+       14.12
+      ],
+      [
+       7.448,
+       14.036
+      ],
+      [
+       8.299,
+       12.515
+      ],
+      [
+       7.448,
+       12.043
+      ],
+      [
+       7.448,
+       10.702
+      ],
+      [
+       8.299,
+       9.172
+      ],
+      [
+       7.448,
+       8.705
+      ],
+      [
+       7.448,
+       8.617
+      ],
+      [
+       8.299,
+       7.095
+      ],
+      [
+       7.448,
+       6.623
+      ],
+      [
+       7.448,
+       6.54
+      ],
+      [
+       8.299,
+       5.009
+      ],
+      [
+       7.448,
+       4.542
+      ],
+      [
+       7.448,
+       3.201
+      ],
+      [
+       8.299,
+       1.676
+      ],
+      [
+       7.448,
+       1.204
+      ],
+      [
+       7.448,
+       1.12
+      ],
+      [
+       8.299,
+       -0.41
+      ],
+      [
+       7.448,
+       -0.873
+      ],
+      [
+       9.3,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.35,
+      0.35
+     ],
+     "opacidade": 0.1,
+     "espessura": 0.01
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       7.448,
+       18.203
+      ],
+      [
+       8.299,
+       16.673
+      ],
+      [
+       7.448,
+       16.206
+      ],
+      [
+       7.448,
+       16.118
+      ],
+      [
+       8.299,
+       14.592
+      ],
+      [
+       7.448,
+       14.12
+      ],
+      [
+       7.448,
+       14.036
+      ],
+      [
+       8.299,
+       12.515
+      ],
+      [
+       7.448,
+       12.043
+      ],
+      [
+       7.448,
+       10.702
+      ],
+      [
+       8.299,
+       9.172
+      ],
+      [
+       7.448,
+       8.705
+      ],
+      [
+       7.448,
+       8.617
+      ],
+      [
+       8.299,
+       7.095
+      ],
+      [
+       7.448,
+       6.623
+      ],
+      [
+       7.448,
+       6.54
+      ],
+      [
+       8.299,
+       5.009
+      ],
+      [
+       7.448,
+       4.542
+      ],
+      [
+       7.448,
+       3.201
+      ],
+      [
+       8.299,
+       1.676
+      ],
+      [
+       7.448,
+       1.204
+      ],
+      [
+       7.448,
+       1.12
+      ],
+      [
+       8.299,
+       -0.41
+      ],
+      [
+       7.448,
+       -0.873
+      ]
+     ],
+     "fechado": false,
+     "preenchido": false,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 1.6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.4,
+       18.7
+      ],
+      [
+       7.4,
+       -1.45
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       -4.449,
+       -1.654
+      ],
+      [
+       -3.056,
+       -4.564
+      ],
+      [
+       -3.056,
+       -6.209
+      ],
+      [
+       3.003,
+       -6.209
+      ],
+      [
+       3.06,
+       -4.564
+      ],
+      [
+       4.48,
+       -1.654
+      ]
+     ],
+     "fechado": false,
+     "preenchido": false,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 1.6
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -7.448,
+       11.373
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -7.448,
+       3.872
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       7.448,
+       11.373
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       7.448,
+       3.872
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -9.15,
+       15.0
+      ],
+      [
+       -9.15,
+       15.0
+      ]
+     ],
+     "texto": "parede superior em dente de serra",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "rot": 90,
+     "tam": 5.6,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.25,
+       1.0
+      ],
+      [
+       -7.25,
+       1.0
+      ]
+     ],
+     "texto": "beiral reto 0,40 m (3,20 → 3,60 m)",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "rot": 90,
+     "tam": 5.0
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -2.6,
+       -6.6
+      ],
+      [
+       -2.6,
+       -6.6
+      ]
+     ],
+     "texto": "contorno superior do palco em leque",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "tam": 5.6,
+     "negrito": true
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -2.0,
+       -6.04
+      ],
+      [
+       2.0,
+       -5.88
+      ]
+     ],
+     "cor": "video",
+     "opacidade": 1.0,
+     "espessura": 1.6,
+     "tag": "PAINEL LED 4,00 × 3,00 m motorizado (P2,9)",
+     "tag_desloc": [
+      -90,
+      16
+     ]
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -2.5,
+       -3.0
+      ],
+      [
+       -13.0,
+       19.0
+      ]
+     ],
+     "cor": "video",
+     "espessura": 0.6,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       2.5,
+       -3.0
+      ],
+      [
+       13.0,
+       19.0
+      ]
+     ],
+     "cor": "video",
+     "espessura": 0.6,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.8,
+       13.5
+      ],
+      [
+       -8.8,
+       13.5
+      ]
+     ],
+     "texto": "limite de visada lateral ±60°",
+     "espessura": 0.01,
+     "cor": "video",
+     "tam": 5.8
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -0.4,
+       -0.35
+      ],
+      [
+       0.4,
+       -0.1
+      ]
+     ],
+     "cor": "video",
+     "opacidade": 0.7,
+     "tag": "MONITOR RETORNO",
+     "tag_desloc": [
+      8,
+      12
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -3.45,
+       -1.45
+      ],
+      [
+       -2.95,
+       -0.95
+      ]
+     ],
+     "cor": "video",
+     "opacidade": 0.8,
+     "tag": "PÚLPITO: HDMI/USB-C + rede",
+     "tag_desloc": [
+      -120,
+      16
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.8,
+       15.8
+      ],
+      [
+       2.85,
+       16.62
+      ]
+     ],
+     "cor": "video",
+     "opacidade": 0.5,
+     "tag": "FOH: seletor de fontes + notebook",
+     "tag_desloc": [
+      -60,
+      -16
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.2,
+       -1.5
+      ],
+      [
+       -6.6,
+       -2.2
+      ]
+     ],
+     "cor": "infra",
+     "opacidade": 0.9,
+     "tag": "RACK: processadora LED",
+     "tag_desloc": [
+      -60,
+      18
+     ]
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -3.5,
+       -0.55
+      ]
+     ],
+     "raio_m": 0.22,
+     "cor": "infra",
+     "tag": "CP1 vídeo",
+     "tag_desloc": [
+      4,
+      -4
+     ]
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       3.5,
+       -0.55
+      ]
+     ],
+     "raio_m": 0.22,
+     "cor": "infra",
+     "tag": "CP2 vídeo",
+     "tag_desloc": [
+      4,
+      -4
+     ]
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -4.8,
+       1.0
+      ],
+      [
+       -4.8,
+       1.0
+      ]
+     ],
+     "texto": "1ª fileira a 5,4 m da tela | última a 19,4 m",
+     "espessura": 0.01,
+     "cor": "video",
+     "tam": 6.2,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -2.6,
+       -5.2
+      ],
+      [
+       -2.6,
+       -5.2
+      ]
+     ],
+     "texto": "ALT.: projeção laser + tela 16:9",
+     "espessura": 0.01,
+     "cor": "video",
+     "tam": 6
+    }
+   ],
+   "legenda": [
+    [
+     "cinza",
+     "ret",
+     "Base: prancha 02/08 PSCIP (esmaecida). Equipamentos de incêndio, rotas e saídas existentes devem ser preservados."
+    ],
+    [
+     [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "linha",
+     "Paredes superiores (projeção da base): dente de serra recuado 1,00–1,85 m na plateia; leque no palco (8,93 → 6,1 m). Tracejado em x = ±7,40 m: beiral reto de 0,40 m (3,20 → 3,60 m) na frente da marquise, alinhado aos pilares; a parede das janelas começa recuada, em cima dele. Faixa cinza: marquise sob a parede superior. ● = símbolo ⊗ da base (pilar/pendural?)."
+    ],
+    [
+     "video",
+     "ret",
+     "Painel LED 4,00 × 3,00 m (8 × 6 gabinetes de 0,50 m), pitch 2,9 mm, na parede do fundo do palco, com 2 talhas elétricas e guias para subir e descer."
+    ],
+    [
+     "video",
+     "trac",
+     "Limite de visada lateral (±60° do eixo da tela)."
+    ],
+    [
+     "video",
+     "ret",
+     "Monitor de retorno para o apresentador e púlpito com HDMI/USB-C."
+    ],
+    [
+     "infra",
+     "circ",
+     "Pontos de vídeo no palco (CP1/CP2) ligados ao rack por HDBaseT/fibra."
+    ]
+   ],
+   "notas": [
+    "Altura útil mínima pela regra 1/8 da última fileira (19,4 m): 2,42 m. Proposta 2,81 m (≈ 1/7). Texto mínimo recomendado nos slides: ≈ 4–5 cm de altura de letra na tela.",
+    "1ª fileira a ≈ 8,4 m e última a ≈ 22,4 m da tela: altura de 3,00 m atende a regra de 1/8 (≥ 2,8 m). P2,9 dá ≈ 1379 × 1034 px; P2,6 ≈ 1538 × 1153 px. O formato é 4:3: conteúdo 16:9 ocupa 4,00 × 2,25 m (faixas pretas em cima e embaixo).",
+    "Consumo médio ≈ 2,8 kW e máximo ≈ 8,4 kW; peso ≈ 420 kg + estrutura — validar com fabricante e estrutural.",
+    "Posição a 3,0 m da borda preserva área de apresentação à frente; para teatro, avaliar trilho/estrutura móvel ou LED no fundo do palco (exigiria ≈ 5,5 × 3,1 m).",
+    "Projeção (alternativa): laser ≈ 9.000 lm efetivos na mesma tela, exige controle de luz ambiente (janelas laterais) e tem menor contraste com luz acesa."
+   ]
+  },
+  {
+   "codigo": "LUZ-01",
+   "titulo": "Iluminação cênica — varas e controle DMX",
+   "descricao": "Varas dentro do palco, ribaltas RGBW no teto, luz de plateia e controle",
+   "itens": [
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       -9.3,
+       18.203
+      ],
+      [
+       -7.448,
+       18.203
+      ],
+      [
+       -8.299,
+       16.673
+      ],
+      [
+       -7.448,
+       16.206
+      ],
+      [
+       -7.448,
+       16.118
+      ],
+      [
+       -8.299,
+       14.592
+      ],
+      [
+       -7.448,
+       14.12
+      ],
+      [
+       -7.448,
+       14.036
+      ],
+      [
+       -8.299,
+       12.515
+      ],
+      [
+       -7.448,
+       12.043
+      ],
+      [
+       -7.448,
+       10.702
+      ],
+      [
+       -8.299,
+       9.172
+      ],
+      [
+       -7.448,
+       8.705
+      ],
+      [
+       -7.448,
+       8.617
+      ],
+      [
+       -8.299,
+       7.095
+      ],
+      [
+       -7.448,
+       6.623
+      ],
+      [
+       -7.448,
+       6.54
+      ],
+      [
+       -8.299,
+       5.009
+      ],
+      [
+       -7.448,
+       4.542
+      ],
+      [
+       -7.448,
+       3.201
+      ],
+      [
+       -8.299,
+       1.676
+      ],
+      [
+       -7.448,
+       1.204
+      ],
+      [
+       -7.448,
+       1.12
+      ],
+      [
+       -8.299,
+       -0.41
+      ],
+      [
+       -7.448,
+       -0.873
+      ],
+      [
+       -9.3,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.35,
+      0.35
+     ],
+     "opacidade": 0.1,
+     "espessura": 0.01
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       -7.448,
+       18.203
+      ],
+      [
+       -8.299,
+       16.673
+      ],
+      [
+       -7.448,
+       16.206
+      ],
+      [
+       -7.448,
+       16.118
+      ],
+      [
+       -8.299,
+       14.592
+      ],
+      [
+       -7.448,
+       14.12
+      ],
+      [
+       -7.448,
+       14.036
+      ],
+      [
+       -8.299,
+       12.515
+      ],
+      [
+       -7.448,
+       12.043
+      ],
+      [
+       -7.448,
+       10.702
+      ],
+      [
+       -8.299,
+       9.172
+      ],
+      [
+       -7.448,
+       8.705
+      ],
+      [
+       -7.448,
+       8.617
+      ],
+      [
+       -8.299,
+       7.095
+      ],
+      [
+       -7.448,
+       6.623
+      ],
+      [
+       -7.448,
+       6.54
+      ],
+      [
+       -8.299,
+       5.009
+      ],
+      [
+       -7.448,
+       4.542
+      ],
+      [
+       -7.448,
+       3.201
+      ],
+      [
+       -8.299,
+       1.676
+      ],
+      [
+       -7.448,
+       1.204
+      ],
+      [
+       -7.448,
+       1.12
+      ],
+      [
+       -8.299,
+       -0.41
+      ],
+      [
+       -7.448,
+       -0.873
+      ]
+     ],
+     "fechado": false,
+     "preenchido": false,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 1.6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.4,
+       18.7
+      ],
+      [
+       -7.4,
+       -1.45
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       9.3,
+       18.203
+      ],
+      [
+       7.448,
+       18.203
+      ],
+      [
+       8.299,
+       16.673
+      ],
+      [
+       7.448,
+       16.206
+      ],
+      [
+       7.448,
+       16.118
+      ],
+      [
+       8.299,
+       14.592
+      ],
+      [
+       7.448,
+       14.12
+      ],
+      [
+       7.448,
+       14.036
+      ],
+      [
+       8.299,
+       12.515
+      ],
+      [
+       7.448,
+       12.043
+      ],
+      [
+       7.448,
+       10.702
+      ],
+      [
+       8.299,
+       9.172
+      ],
+      [
+       7.448,
+       8.705
+      ],
+      [
+       7.448,
+       8.617
+      ],
+      [
+       8.299,
+       7.095
+      ],
+      [
+       7.448,
+       6.623
+      ],
+      [
+       7.448,
+       6.54
+      ],
+      [
+       8.299,
+       5.009
+      ],
+      [
+       7.448,
+       4.542
+      ],
+      [
+       7.448,
+       3.201
+      ],
+      [
+       8.299,
+       1.676
+      ],
+      [
+       7.448,
+       1.204
+      ],
+      [
+       7.448,
+       1.12
+      ],
+      [
+       8.299,
+       -0.41
+      ],
+      [
+       7.448,
+       -0.873
+      ],
+      [
+       9.3,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.35,
+      0.35
+     ],
+     "opacidade": 0.1,
+     "espessura": 0.01
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       7.448,
+       18.203
+      ],
+      [
+       8.299,
+       16.673
+      ],
+      [
+       7.448,
+       16.206
+      ],
+      [
+       7.448,
+       16.118
+      ],
+      [
+       8.299,
+       14.592
+      ],
+      [
+       7.448,
+       14.12
+      ],
+      [
+       7.448,
+       14.036
+      ],
+      [
+       8.299,
+       12.515
+      ],
+      [
+       7.448,
+       12.043
+      ],
+      [
+       7.448,
+       10.702
+      ],
+      [
+       8.299,
+       9.172
+      ],
+      [
+       7.448,
+       8.705
+      ],
+      [
+       7.448,
+       8.617
+      ],
+      [
+       8.299,
+       7.095
+      ],
+      [
+       7.448,
+       6.623
+      ],
+      [
+       7.448,
+       6.54
+      ],
+      [
+       8.299,
+       5.009
+      ],
+      [
+       7.448,
+       4.542
+      ],
+      [
+       7.448,
+       3.201
+      ],
+      [
+       8.299,
+       1.676
+      ],
+      [
+       7.448,
+       1.204
+      ],
+      [
+       7.448,
+       1.12
+      ],
+      [
+       8.299,
+       -0.41
+      ],
+      [
+       7.448,
+       -0.873
+      ]
+     ],
+     "fechado": false,
+     "preenchido": false,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 1.6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.4,
+       18.7
+      ],
+      [
+       7.4,
+       -1.45
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       -4.449,
+       -1.654
+      ],
+      [
+       -3.056,
+       -4.564
+      ],
+      [
+       -3.056,
+       -6.209
+      ],
+      [
+       3.003,
+       -6.209
+      ],
+      [
+       3.06,
+       -4.564
+      ],
+      [
+       4.48,
+       -1.654
+      ]
+     ],
+     "fechado": false,
+     "preenchido": false,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 1.6
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -7.448,
+       11.373
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -7.448,
+       3.872
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       7.448,
+       11.373
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       7.448,
+       3.872
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -9.15,
+       15.0
+      ],
+      [
+       -9.15,
+       15.0
+      ]
+     ],
+     "texto": "parede superior em dente de serra",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "rot": 90,
+     "tam": 5.6,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.25,
+       1.0
+      ],
+      [
+       -7.25,
+       1.0
+      ]
+     ],
+     "texto": "beiral reto 0,40 m (3,20 → 3,60 m)",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "rot": 90,
+     "tam": 5.0
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -2.6,
+       -6.6
+      ],
+      [
+       -2.6,
+       -6.6
+      ]
+     ],
+     "texto": "contorno superior do palco em leque",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "tam": 5.6,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -4.0,
+       -1.6
+      ],
+      [
+       4.0,
+       -1.6
+      ]
+     ],
+     "cor": "luz",
+     "espessura": 2.0,
+     "tag": "VARA PALCO-1 (frontal)",
+     "tag_desloc": [
+      62.0,
+      4
+     ]
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -3.3333333333333335,
+       -1.6
+      ]
+     ],
+     "raio_m": 0.15,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -2.0,
+       -1.6
+      ]
+     ],
+     "raio_m": 0.15,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -0.6666666666666665,
+       -1.6
+      ]
+     ],
+     "raio_m": 0.15,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       0.666666666666667,
+       -1.6
+      ]
+     ],
+     "raio_m": 0.15,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       2.0,
+       -1.6
+      ]
+     ],
+     "raio_m": 0.15,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       3.333333333333333,
+       -1.6
+      ]
+     ],
+     "raio_m": 0.15,
+     "cor": "luz"
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -3.7,
+       -3.0
+      ],
+      [
+       3.7,
+       -3.0
+      ]
+     ],
+     "cor": "luz",
+     "espessura": 2.0,
+     "tag": "VARA PALCO-2 (preenchimento)",
+     "tag_desloc": [
+      57.800000000000004,
+      4
+     ]
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -3.0833333333333335,
+       -3.0
+      ]
+     ],
+     "raio_m": 0.15,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -1.8499999999999999,
+       -3.0
+      ]
+     ],
+     "raio_m": 0.15,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -0.6166666666666667,
+       -3.0
+      ]
+     ],
+     "raio_m": 0.15,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       0.6166666666666671,
+       -3.0
+      ]
+     ],
+     "raio_m": 0.15,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       1.8500000000000005,
+       -3.0
+      ]
+     ],
+     "raio_m": 0.15,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       3.083333333333334,
+       -3.0
+      ]
+     ],
+     "raio_m": 0.15,
+     "cor": "luz"
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -3.3,
+       -4.4
+      ],
+      [
+       3.3,
+       -4.4
+      ]
+     ],
+     "cor": "luz",
+     "espessura": 2.0,
+     "tag": "VARA PALCO-3 (contraluz)",
+     "tag_desloc": [
+      52.199999999999996,
+      4
+     ]
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -2.4749999999999996,
+       -4.4
+      ]
+     ],
+     "raio_m": 0.15,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -0.8250000000000002,
+       -4.4
+      ]
+     ],
+     "raio_m": 0.15,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       0.8250000000000002,
+       -4.4
+      ]
+     ],
+     "raio_m": 0.15,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       2.4749999999999996,
+       -4.4
+      ]
+     ],
+     "raio_m": 0.15,
+     "cor": "luz"
+    },
+    {
+     "tipo": "seta",
+     "pts": [
+      [
+       -2.7,
+       -1.6
+      ],
+      [
+       -2.16,
+       0.6
+      ]
+     ],
+     "cor": "luz",
+     "espessura": 0.5,
+     "tracejado": true
+    },
+    {
+     "tipo": "seta",
+     "pts": [
+      [
+       -0.9,
+       -1.6
+      ],
+      [
+       -0.7200000000000001,
+       0.6
+      ]
+     ],
+     "cor": "luz",
+     "espessura": 0.5,
+     "tracejado": true
+    },
+    {
+     "tipo": "seta",
+     "pts": [
+      [
+       0.9,
+       -1.6
+      ],
+      [
+       0.7200000000000001,
+       0.6
+      ]
+     ],
+     "cor": "luz",
+     "espessura": 0.5,
+     "tracejado": true
+    },
+    {
+     "tipo": "seta",
+     "pts": [
+      [
+       2.7,
+       -1.6
+      ],
+      [
+       2.16,
+       0.6
+      ]
+     ],
+     "cor": "luz",
+     "espessura": 0.5,
+     "tracejado": true
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -8.1235,
+       0.1050000000000001
+      ],
+      [
+       -7.6235,
+       0.6050000000000001
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.698,
+       3.6215
+      ],
+      [
+       -7.198,
+       4.1215
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -8.1235,
+       7.606
+      ],
+      [
+       -7.6235,
+       8.106
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -8.1235,
+       9.687000000000001
+      ],
+      [
+       -7.6235,
+       10.187000000000001
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -8.1235,
+       13.025500000000001
+      ],
+      [
+       -7.6235,
+       13.525500000000001
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -8.1235,
+       17.188
+      ],
+      [
+       -7.6235,
+       17.688
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       7.6235,
+       0.1050000000000001
+      ],
+      [
+       8.1235,
+       0.6050000000000001
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       7.198,
+       3.6215
+      ],
+      [
+       7.698,
+       4.1215
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       7.6235,
+       7.606
+      ],
+      [
+       8.1235,
+       8.106
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       7.6235,
+       9.687000000000001
+      ],
+      [
+       8.1235,
+       10.187000000000001
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       7.6235,
+       13.025500000000001
+      ],
+      [
+       8.1235,
+       13.525500000000001
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       7.6235,
+       17.188
+      ],
+      [
+       8.1235,
+       17.688
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -5.9,
+       18.25
+      ],
+      [
+       -4.9,
+       18.45
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -2.3,
+       18.25
+      ],
+      [
+       -1.3,
+       18.45
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       1.3,
+       18.25
+      ],
+      [
+       2.3,
+       18.45
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       4.9,
+       18.25
+      ],
+      [
+       5.9,
+       18.45
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -6.8,
+       0.25
+      ],
+      [
+       -6.8,
+       0.25
+      ]
+     ],
+     "texto": "RIBALTAS RGBW (16): U no nível do beiral: 6 por lado + 4 no console do fundo, ≈ 3,65 m, viradas para o teto",
+     "espessura": 0.01,
+     "cor": "luz",
+     "tam": 6,
+     "negrito": true
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -6.6899999999999995,
+       1.4
+      ],
+      [
+       -6.51,
+       2.9
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "opacidade": 0.55
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -6.6899999999999995,
+       5.0
+      ],
+      [
+       -6.51,
+       6.5
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "opacidade": 0.55
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -6.6899999999999995,
+       8.6
+      ],
+      [
+       -6.51,
+       10.1
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "opacidade": 0.55
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -6.6899999999999995,
+       12.2
+      ],
+      [
+       -6.51,
+       13.7
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "opacidade": 0.55
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -6.6899999999999995,
+       15.8
+      ],
+      [
+       -6.51,
+       17.3
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "opacidade": 0.55
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -2.29,
+       1.4
+      ],
+      [
+       -2.1100000000000003,
+       2.9
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "opacidade": 0.55
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -2.29,
+       5.0
+      ],
+      [
+       -2.1100000000000003,
+       6.5
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "opacidade": 0.55
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -2.29,
+       8.6
+      ],
+      [
+       -2.1100000000000003,
+       10.1
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "opacidade": 0.55
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -2.29,
+       12.2
+      ],
+      [
+       -2.1100000000000003,
+       13.7
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "opacidade": 0.55
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -2.29,
+       15.8
+      ],
+      [
+       -2.1100000000000003,
+       17.3
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "opacidade": 0.55
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       2.1100000000000003,
+       1.4
+      ],
+      [
+       2.29,
+       2.9
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "opacidade": 0.55
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       2.1100000000000003,
+       5.0
+      ],
+      [
+       2.29,
+       6.5
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "opacidade": 0.55
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       2.1100000000000003,
+       8.6
+      ],
+      [
+       2.29,
+       10.1
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "opacidade": 0.55
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       2.1100000000000003,
+       12.2
+      ],
+      [
+       2.29,
+       13.7
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "opacidade": 0.55
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       2.1100000000000003,
+       15.8
+      ],
+      [
+       2.29,
+       17.3
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "opacidade": 0.55
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       6.51,
+       1.4
+      ],
+      [
+       6.6899999999999995,
+       2.9
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "opacidade": 0.55
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       6.51,
+       5.0
+      ],
+      [
+       6.6899999999999995,
+       6.5
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "opacidade": 0.55
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       6.51,
+       8.6
+      ],
+      [
+       6.6899999999999995,
+       10.1
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "opacidade": 0.55
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       6.51,
+       12.2
+      ],
+      [
+       6.6899999999999995,
+       13.7
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "opacidade": 0.55
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       6.51,
+       15.8
+      ],
+      [
+       6.6899999999999995,
+       17.3
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "opacidade": 0.55
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -4.0,
+       10.6
+      ],
+      [
+       -4.0,
+       10.6
+      ]
+     ],
+     "texto": "LUZ DE SERVIÇO: 20 luminárias lineares LED 6500 K no forro (circuito próprio, botoeira nas portas)",
+     "espessura": 0.01,
+     "cor": [
+      0.25,
+      0.45,
+      0.75
+     ],
+     "tam": 5.8,
+     "negrito": true
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -8.8,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -7.700000000000001,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -6.6000000000000005,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -5.5,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -4.4,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -3.3000000000000007,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -2.2,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -1.0999999999999996,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       0.0,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       1.0999999999999996,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       2.1999999999999993,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       3.3000000000000007,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       4.4,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       5.5,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       6.600000000000001,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       7.699999999999999,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       8.8,
+       18.58
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       16.0
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       14.6
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       13.2
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       11.8
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       10.4
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       9.0
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       7.600000000000001
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       6.200000000000001
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       4.800000000000001
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       3.4000000000000004
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -9.18,
+       2.0
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       16.0
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       14.6
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       13.2
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       11.8
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       10.4
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       9.0
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       7.600000000000001
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       6.200000000000001
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       4.800000000000001
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       3.4000000000000004
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       9.18,
+       2.0
+      ]
+     ],
+     "raio_m": 0.09,
+     "cor": "luz"
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -6.6,
+       17.55
+      ],
+      [
+       -6.6,
+       17.55
+      ]
+     ],
+     "texto": "BALIZADORES LED (39): 17 na parede do fundo + 11 em cada parede lateral, h = 25 cm do piso, facho rasante na rampa",
+     "espessura": 0.01,
+     "cor": "luz",
+     "tam": 5.6,
+     "negrito": true
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.8,
+       15.8
+      ],
+      [
+       2.85,
+       16.62
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.5,
+     "tag": "FOH: mesa DMX",
+     "tag_desloc": [
+      -30,
+      -16
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -8.4,
+       -1.6
+      ],
+      [
+       -7.8,
+       -2.3
+      ]
+     ],
+     "cor": "luz",
+     "opacidade": 0.9,
+     "tag": "SPLITTER DMX / QD-LUZ",
+     "tag_desloc": [
+      -20,
+      30
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -2.0,
+       -6.04
+      ],
+      [
+       2.0,
+       -5.88
+      ]
+     ],
+     "cor": "video",
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -4.0,
+       14.6
+      ],
+      [
+       -4.0,
+       14.6
+      ]
+     ],
+     "texto": "Luz de plateia existente → controlada por DMX (dimmer/relé)",
+     "espessura": 0.01,
+     "cor": "luz",
+     "tam": 6.2,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -4.6,
+       6.0
+      ],
+      [
+       -4.6,
+       6.0
+      ]
+     ],
+     "texto": "Varas só dentro do palco, atrás da boca de cena (nenhuma vara na plateia)",
+     "espessura": 0.01,
+     "cor": "luz",
+     "tam": 6
+    }
+   ],
+   "legenda": [
+    [
+     "cinza",
+     "ret",
+     "Base: prancha 02/08 PSCIP (esmaecida). Equipamentos de incêndio, rotas e saídas existentes devem ser preservados."
+    ],
+    [
+     [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "linha",
+     "Paredes superiores (projeção da base): dente de serra recuado 1,00–1,85 m na plateia; leque no palco (8,93 → 6,1 m). Tracejado em x = ±7,40 m: beiral reto de 0,40 m (3,20 → 3,60 m) na frente da marquise, alinhado aos pilares; a parede das janelas começa recuada, em cima dele. Faixa cinza: marquise sob a parede superior. ● = símbolo ⊗ da base (pilar/pendural?)."
+    ],
+    [
+     "luz",
+     "linha",
+     "3 varas de luz dentro do palco, atrás da boca de cena: PALCO-1 (8,0 m), PALCO-2 (7,4 m) e PALCO-3 (6,6 m), a ≈ 5,2 m."
+    ],
+    [
+     [
+      0.35,
+      0.55,
+      0.85
+     ],
+     "ret",
+     "Luz de serviço: luminárias lineares LED 6500 K (branca fria) no forro, em circuito próprio com botoeira junto às portas e cena “Serviço” na mesa: acende tudo para a saída e a limpeza; independente da luz de plateia dimerizável."
+    ],
+    [
+     "luz",
+     "circ",
+     "Balizadores de LED de parede (39), embutidos a 25 cm do piso nas paredes das rampas (fundo e laterais): facho rasante 1–3 W, 24 V, IP54, em circuito DMX próprio (fixo, sequencial, pulsar, cores) e no circuito de emergência para manter a rota acessível iluminada."
+    ],
+    [
+     "luz",
+     "circ",
+     "Refletores LED: elipsoidais na PALCO-1 (frontal, com facas para não atingir o LED), wash RGBW na PALCO-2 e contraluz/moving na PALCO-3."
+    ],
+    [
+     "luz",
+     "ret",
+     "Ribaltas RGBW (16): 6 por lado sobre o beiral da marquise e 4 no console do fundo, que continua o beiral em U, todas a ≈ 3,65 m, abaixo das placas, lavando as paredes de difusores e o teto; splitter DMX e quadro de luz."
+    ],
+    [
+     "video",
+     "ret",
+     "Painel LED (referência para controle de luz incidente)."
+    ]
+   ],
+   "notas": [
+    "Frontal: a vara PALCO-1 fica logo atrás da boca de cena, escondida pela bambolina; o ângulo sobre o apresentador na borda do palco é mais íngreme (≈ 60°). Se as fotos/vídeos dos eventos pedirem luz de rosto melhor, prever 2 elipsoidais nas paredes laterais da frente.",
+    "Varas dimensionadas DENTRO do contorno em leque do palco (8,93 m na boca → 6,1 m no fundo).",
+    "Ribaltas: escolher faces fora da sombra do ar-condicionado existente; cores por cena (formatura, música, intervalo).",
+    "Cenas programadas: Palestra, Cerimônia/Formatura, Apresentação, Vídeo, Plateia/Intervalo. Acionamento simples por botoeira/tablet; mesa DMX completa para o técnico.",
+    "Cargas: refletores LED reduzem consumo e calor; circuitos e pontos DMX a confirmar com o quadro elétrico.",
+    "Fixações em teto/estrutura exigem validação estrutural, cabo de segurança em cada refletor e acesso seguro para foco (NR-35)."
+   ]
+  },
+  {
+   "codigo": "ACU-01",
+   "titulo": "Tratamento acústico — placas difusoras diamante",
+   "descricao": "Perímetro acima das janelas (laterais e fundo), cortinas de palco e pontos de vedação",
+   "itens": [
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       -9.3,
+       18.203
+      ],
+      [
+       -7.448,
+       18.203
+      ],
+      [
+       -8.299,
+       16.673
+      ],
+      [
+       -7.448,
+       16.206
+      ],
+      [
+       -7.448,
+       16.118
+      ],
+      [
+       -8.299,
+       14.592
+      ],
+      [
+       -7.448,
+       14.12
+      ],
+      [
+       -7.448,
+       14.036
+      ],
+      [
+       -8.299,
+       12.515
+      ],
+      [
+       -7.448,
+       12.043
+      ],
+      [
+       -7.448,
+       10.702
+      ],
+      [
+       -8.299,
+       9.172
+      ],
+      [
+       -7.448,
+       8.705
+      ],
+      [
+       -7.448,
+       8.617
+      ],
+      [
+       -8.299,
+       7.095
+      ],
+      [
+       -7.448,
+       6.623
+      ],
+      [
+       -7.448,
+       6.54
+      ],
+      [
+       -8.299,
+       5.009
+      ],
+      [
+       -7.448,
+       4.542
+      ],
+      [
+       -7.448,
+       3.201
+      ],
+      [
+       -8.299,
+       1.676
+      ],
+      [
+       -7.448,
+       1.204
+      ],
+      [
+       -7.448,
+       1.12
+      ],
+      [
+       -8.299,
+       -0.41
+      ],
+      [
+       -7.448,
+       -0.873
+      ],
+      [
+       -9.3,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.35,
+      0.35
+     ],
+     "opacidade": 0.1,
+     "espessura": 0.01
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       -7.448,
+       18.203
+      ],
+      [
+       -8.299,
+       16.673
+      ],
+      [
+       -7.448,
+       16.206
+      ],
+      [
+       -7.448,
+       16.118
+      ],
+      [
+       -8.299,
+       14.592
+      ],
+      [
+       -7.448,
+       14.12
+      ],
+      [
+       -7.448,
+       14.036
+      ],
+      [
+       -8.299,
+       12.515
+      ],
+      [
+       -7.448,
+       12.043
+      ],
+      [
+       -7.448,
+       10.702
+      ],
+      [
+       -8.299,
+       9.172
+      ],
+      [
+       -7.448,
+       8.705
+      ],
+      [
+       -7.448,
+       8.617
+      ],
+      [
+       -8.299,
+       7.095
+      ],
+      [
+       -7.448,
+       6.623
+      ],
+      [
+       -7.448,
+       6.54
+      ],
+      [
+       -8.299,
+       5.009
+      ],
+      [
+       -7.448,
+       4.542
+      ],
+      [
+       -7.448,
+       3.201
+      ],
+      [
+       -8.299,
+       1.676
+      ],
+      [
+       -7.448,
+       1.204
+      ],
+      [
+       -7.448,
+       1.12
+      ],
+      [
+       -8.299,
+       -0.41
+      ],
+      [
+       -7.448,
+       -0.873
+      ]
+     ],
+     "fechado": false,
+     "preenchido": false,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 1.6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.4,
+       18.7
+      ],
+      [
+       -7.4,
+       -1.45
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       9.3,
+       18.203
+      ],
+      [
+       7.448,
+       18.203
+      ],
+      [
+       8.299,
+       16.673
+      ],
+      [
+       7.448,
+       16.206
+      ],
+      [
+       7.448,
+       16.118
+      ],
+      [
+       8.299,
+       14.592
+      ],
+      [
+       7.448,
+       14.12
+      ],
+      [
+       7.448,
+       14.036
+      ],
+      [
+       8.299,
+       12.515
+      ],
+      [
+       7.448,
+       12.043
+      ],
+      [
+       7.448,
+       10.702
+      ],
+      [
+       8.299,
+       9.172
+      ],
+      [
+       7.448,
+       8.705
+      ],
+      [
+       7.448,
+       8.617
+      ],
+      [
+       8.299,
+       7.095
+      ],
+      [
+       7.448,
+       6.623
+      ],
+      [
+       7.448,
+       6.54
+      ],
+      [
+       8.299,
+       5.009
+      ],
+      [
+       7.448,
+       4.542
+      ],
+      [
+       7.448,
+       3.201
+      ],
+      [
+       8.299,
+       1.676
+      ],
+      [
+       7.448,
+       1.204
+      ],
+      [
+       7.448,
+       1.12
+      ],
+      [
+       8.299,
+       -0.41
+      ],
+      [
+       7.448,
+       -0.873
+      ],
+      [
+       9.3,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.35,
+      0.35
+     ],
+     "opacidade": 0.1,
+     "espessura": 0.01
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       7.448,
+       18.203
+      ],
+      [
+       8.299,
+       16.673
+      ],
+      [
+       7.448,
+       16.206
+      ],
+      [
+       7.448,
+       16.118
+      ],
+      [
+       8.299,
+       14.592
+      ],
+      [
+       7.448,
+       14.12
+      ],
+      [
+       7.448,
+       14.036
+      ],
+      [
+       8.299,
+       12.515
+      ],
+      [
+       7.448,
+       12.043
+      ],
+      [
+       7.448,
+       10.702
+      ],
+      [
+       8.299,
+       9.172
+      ],
+      [
+       7.448,
+       8.705
+      ],
+      [
+       7.448,
+       8.617
+      ],
+      [
+       8.299,
+       7.095
+      ],
+      [
+       7.448,
+       6.623
+      ],
+      [
+       7.448,
+       6.54
+      ],
+      [
+       8.299,
+       5.009
+      ],
+      [
+       7.448,
+       4.542
+      ],
+      [
+       7.448,
+       3.201
+      ],
+      [
+       8.299,
+       1.676
+      ],
+      [
+       7.448,
+       1.204
+      ],
+      [
+       7.448,
+       1.12
+      ],
+      [
+       8.299,
+       -0.41
+      ],
+      [
+       7.448,
+       -0.873
+      ]
+     ],
+     "fechado": false,
+     "preenchido": false,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 1.6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.4,
+       18.7
+      ],
+      [
+       7.4,
+       -1.45
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       -4.449,
+       -1.654
+      ],
+      [
+       -3.056,
+       -4.564
+      ],
+      [
+       -3.056,
+       -6.209
+      ],
+      [
+       3.003,
+       -6.209
+      ],
+      [
+       3.06,
+       -4.564
+      ],
+      [
+       4.48,
+       -1.654
+      ]
+     ],
+     "fechado": false,
+     "preenchido": false,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 1.6
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -7.448,
+       11.373
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -7.448,
+       3.872
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       7.448,
+       11.373
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       7.448,
+       3.872
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -9.15,
+       15.0
+      ],
+      [
+       -9.15,
+       15.0
+      ]
+     ],
+     "texto": "parede superior em dente de serra",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "rot": 90,
+     "tam": 5.6,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.25,
+       1.0
+      ],
+      [
+       -7.25,
+       1.0
+      ]
+     ],
+     "texto": "beiral reto 0,40 m (3,20 → 3,60 m)",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "rot": 90,
+     "tam": 5.0
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -2.6,
+       -6.6
+      ],
+      [
+       -2.6,
+       -6.6
+      ]
+     ],
+     "texto": "contorno superior do palco em leque",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "tam": 5.6,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.448,
+       18.203
+      ],
+      [
+       -8.299,
+       16.673
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.299,
+       16.673
+      ],
+      [
+       -7.448,
+       16.206
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.448,
+       16.118
+      ],
+      [
+       -8.299,
+       14.592
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.299,
+       14.592
+      ],
+      [
+       -7.448,
+       14.12
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.448,
+       14.036
+      ],
+      [
+       -8.299,
+       12.515
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.299,
+       12.515
+      ],
+      [
+       -7.448,
+       12.043
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.448,
+       10.702
+      ],
+      [
+       -8.299,
+       9.172
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.299,
+       9.172
+      ],
+      [
+       -7.448,
+       8.705
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.448,
+       8.617
+      ],
+      [
+       -8.299,
+       7.095
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.299,
+       7.095
+      ],
+      [
+       -7.448,
+       6.623
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.448,
+       6.54
+      ],
+      [
+       -8.299,
+       5.009
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.299,
+       5.009
+      ],
+      [
+       -7.448,
+       4.542
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.448,
+       3.201
+      ],
+      [
+       -8.299,
+       1.676
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.299,
+       1.676
+      ],
+      [
+       -7.448,
+       1.204
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.448,
+       1.12
+      ],
+      [
+       -8.299,
+       -0.41
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.299,
+       -0.41
+      ],
+      [
+       -7.448,
+       -0.873
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.448,
+       18.203
+      ],
+      [
+       8.299,
+       16.673
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       8.299,
+       16.673
+      ],
+      [
+       7.448,
+       16.206
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.448,
+       16.118
+      ],
+      [
+       8.299,
+       14.592
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       8.299,
+       14.592
+      ],
+      [
+       7.448,
+       14.12
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.448,
+       14.036
+      ],
+      [
+       8.299,
+       12.515
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       8.299,
+       12.515
+      ],
+      [
+       7.448,
+       12.043
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.448,
+       10.702
+      ],
+      [
+       8.299,
+       9.172
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       8.299,
+       9.172
+      ],
+      [
+       7.448,
+       8.705
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.448,
+       8.617
+      ],
+      [
+       8.299,
+       7.095
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       8.299,
+       7.095
+      ],
+      [
+       7.448,
+       6.623
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.448,
+       6.54
+      ],
+      [
+       8.299,
+       5.009
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       8.299,
+       5.009
+      ],
+      [
+       7.448,
+       4.542
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.448,
+       3.201
+      ],
+      [
+       8.299,
+       1.676
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       8.299,
+       1.676
+      ],
+      [
+       7.448,
+       1.204
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.448,
+       1.12
+      ],
+      [
+       8.299,
+       -0.41
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       8.299,
+       -0.41
+      ],
+      [
+       7.448,
+       -0.873
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -6.9,
+       14.2
+      ],
+      [
+       -6.9,
+       14.2
+      ]
+     ],
+     "texto": "PAREDES SUPERIORES: forro de madeira cinza claro (fecha as janelas) + placas diamante cinza escuro, do beiral (≈ 3,20 m) ao forro",
+     "espessura": 0.01,
+     "cor": "acu",
+     "tam": 5.6,
+     "negrito": true
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -9.3,
+       18.45
+      ],
+      [
+       9.3,
+       18.7
+      ]
+     ],
+     "cor": "acu",
+     "opacidade": 0.85,
+     "tag": "FUNDO: console das ribaltas no nível do beiral (U); placas de ≈ 3,68 m ao forro",
+     "tag_desloc": [
+      -190,
+      -10
+     ]
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -4.8,
+       3.2
+      ],
+      [
+       -4.8,
+       3.2
+      ]
+     ],
+     "texto": "Teto frontal refletor (mantém reflexão útil da fala)",
+     "espessura": 0.01,
+     "cor": "cinza",
+     "tam": 6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -3.0,
+       -6.05
+      ],
+      [
+       3.0,
+       -6.05
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 3.0,
+     "tag": "CORTINA DE FUNDO",
+     "tag_desloc": [
+      30,
+      -2
+     ]
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -2.8499999999999996,
+       -2.6
+      ],
+      [
+       -4.05,
+       -2.6
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 2.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -2.1500000000000004,
+       -4.0
+      ],
+      [
+       -3.35,
+       -4.0
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 2.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       2.8499999999999996,
+       -2.6
+      ],
+      [
+       4.05,
+       -2.6
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 2.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       2.1500000000000004,
+       -4.0
+      ],
+      [
+       3.35,
+       -4.0
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 2.4
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -6.2,
+       -5.5
+      ],
+      [
+       -6.2,
+       -5.5
+      ]
+     ],
+     "texto": "PERNAS no leque (ou existentes?)",
+     "espessura": 0.01,
+     "cor": "acu",
+     "tam": 5.8
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -4.5,
+       -1.35
+      ],
+      [
+       4.5,
+       -1.35
+      ]
+     ],
+     "cor": "acu",
+     "espessura": 1.4,
+     "tracejado": true,
+     "tag": "CORTINA BOCA DE CENA",
+     "tag_desloc": [
+      40,
+      16
+     ]
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -4.0,
+       13.5
+      ],
+      [
+       -4.0,
+       13.5
+      ]
+     ],
+     "texto": "Medir TR e ruído de fundo antes de fechar áreas",
+     "espessura": 0.01,
+     "cor": "acu",
+     "tam": 6.2,
+     "negrito": true
+    }
+   ],
+   "legenda": [
+    [
+     "cinza",
+     "ret",
+     "Base: prancha 02/08 PSCIP (esmaecida). Equipamentos de incêndio, rotas e saídas existentes devem ser preservados."
+    ],
+    [
+     [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "linha",
+     "Paredes superiores (projeção da base): dente de serra recuado 1,00–1,85 m na plateia; leque no palco (8,93 → 6,1 m). Tracejado em x = ±7,40 m: beiral reto de 0,40 m (3,20 → 3,60 m) na frente da marquise, alinhado aos pilares; a parede das janelas começa recuada, em cima dele. Faixa cinza: marquise sob a parede superior. ● = símbolo ⊗ da base (pilar/pendural?)."
+    ],
+    [
+     "acu",
+     "ret",
+     "Placas difusoras diamante ≈ 120 × 60 cm, cinza escuro: espuma acústica 50 mm revestida de tecido, classe de reação ao fogo conforme CBMES — sobre forro de madeira cinza claro que fecha as janelas altas, do beiral (≈ 3,20 m) ao forro nas paredes superiores, cobrindo a face do beiral e, no fundo, do nível do beiral (≈ 3,68 m, acima do console das ribaltas) ao forro."
+    ],
+    [
+     "acu",
+     "linha",
+     "Cortinas de palco: fundo, pernas, bambolinas e boca de cena (veludo pregueado com afastamento)."
+    ]
+   ],
+   "notas": [
+    "Placas diamante cinza escuro (espuma 50 mm revestida de tecido acústico) sobre forro de madeira revestido de tecido cinza claro, que fecha as janelas altas: ≈ 220 m² com pé-direito de 6,5 m (estimado pelas fotos — confirmar com trena a laser). TR estimado cai de 1,4–2,2 s para ≈ 1,1 s (500–1 kHz, ocupado), dentro da meta de fala da DIN 18041. Sem nuvens no teto.",
+    "Faixa azul-marinho (até ≈ 3,0 m), marquise (≈ 3,2 m) e beiral reto de 0,40 m (até ≈ 3,60 m) existentes ficam como estão; nas laterais as placas começam na face do beiral, no fundo acima do console das ribaltas, que continua a linha do beiral em U, e vão até o forro.",
+    "Espuma absorve pouco nos graves (125 Hz): o TR em baixa frequência fica um pouco acima da meta; corrigir, se preciso, com cortinas pesadas ou caixas de grave no fundo do palco.",
+    "Áreas finais só após medir TR (ISO 3382-2) e ruído de fundo (NBR 10152:2017) e levantar pé-direito, forro e materiais.",
+    "Paredes superiores em dente de serra: as placas acompanham todas as faces, mantendo o desenho original; as quinas em diamante espalham o som que não é absorvido, evitando eco e reflexões concentradas.",
+    "As janelas altas são fechadas pelo forro de madeira: perdem luz natural e ventilação; a climatização existente atende (confirmar com a escola).",
+    "Contorno do palco em leque: cortinas de fundo (≈ 6 m) e pernas acompanham o leque. Se o serrilhado da base representar cortinas existentes, avaliar reaproveitamento.",
+    "Verificar ruído da climatização e transmissão por janelas, portas e cobertura; propor vedação apenas onde a medição mostrar transmissão relevante.",
+    "Painéis não podem cobrir extintores, sinalização, iluminação de emergência ou detectores."
+   ]
+  },
+  {
+   "codigo": "INF-01",
+   "titulo": "Infraestrutura — energia, sinal e caminhos",
+   "descricao": "Dutos, caixas de piso, rack, quadro AV e alimentações",
+   "itens": [
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       -9.3,
+       18.203
+      ],
+      [
+       -7.448,
+       18.203
+      ],
+      [
+       -8.299,
+       16.673
+      ],
+      [
+       -7.448,
+       16.206
+      ],
+      [
+       -7.448,
+       16.118
+      ],
+      [
+       -8.299,
+       14.592
+      ],
+      [
+       -7.448,
+       14.12
+      ],
+      [
+       -7.448,
+       14.036
+      ],
+      [
+       -8.299,
+       12.515
+      ],
+      [
+       -7.448,
+       12.043
+      ],
+      [
+       -7.448,
+       10.702
+      ],
+      [
+       -8.299,
+       9.172
+      ],
+      [
+       -7.448,
+       8.705
+      ],
+      [
+       -7.448,
+       8.617
+      ],
+      [
+       -8.299,
+       7.095
+      ],
+      [
+       -7.448,
+       6.623
+      ],
+      [
+       -7.448,
+       6.54
+      ],
+      [
+       -8.299,
+       5.009
+      ],
+      [
+       -7.448,
+       4.542
+      ],
+      [
+       -7.448,
+       3.201
+      ],
+      [
+       -8.299,
+       1.676
+      ],
+      [
+       -7.448,
+       1.204
+      ],
+      [
+       -7.448,
+       1.12
+      ],
+      [
+       -8.299,
+       -0.41
+      ],
+      [
+       -7.448,
+       -0.873
+      ],
+      [
+       -9.3,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.35,
+      0.35
+     ],
+     "opacidade": 0.1,
+     "espessura": 0.01
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       -7.448,
+       18.203
+      ],
+      [
+       -8.299,
+       16.673
+      ],
+      [
+       -7.448,
+       16.206
+      ],
+      [
+       -7.448,
+       16.118
+      ],
+      [
+       -8.299,
+       14.592
+      ],
+      [
+       -7.448,
+       14.12
+      ],
+      [
+       -7.448,
+       14.036
+      ],
+      [
+       -8.299,
+       12.515
+      ],
+      [
+       -7.448,
+       12.043
+      ],
+      [
+       -7.448,
+       10.702
+      ],
+      [
+       -8.299,
+       9.172
+      ],
+      [
+       -7.448,
+       8.705
+      ],
+      [
+       -7.448,
+       8.617
+      ],
+      [
+       -8.299,
+       7.095
+      ],
+      [
+       -7.448,
+       6.623
+      ],
+      [
+       -7.448,
+       6.54
+      ],
+      [
+       -8.299,
+       5.009
+      ],
+      [
+       -7.448,
+       4.542
+      ],
+      [
+       -7.448,
+       3.201
+      ],
+      [
+       -8.299,
+       1.676
+      ],
+      [
+       -7.448,
+       1.204
+      ],
+      [
+       -7.448,
+       1.12
+      ],
+      [
+       -8.299,
+       -0.41
+      ],
+      [
+       -7.448,
+       -0.873
+      ]
+     ],
+     "fechado": false,
+     "preenchido": false,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 1.6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.4,
+       18.7
+      ],
+      [
+       -7.4,
+       -1.45
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       9.3,
+       18.203
+      ],
+      [
+       7.448,
+       18.203
+      ],
+      [
+       8.299,
+       16.673
+      ],
+      [
+       7.448,
+       16.206
+      ],
+      [
+       7.448,
+       16.118
+      ],
+      [
+       8.299,
+       14.592
+      ],
+      [
+       7.448,
+       14.12
+      ],
+      [
+       7.448,
+       14.036
+      ],
+      [
+       8.299,
+       12.515
+      ],
+      [
+       7.448,
+       12.043
+      ],
+      [
+       7.448,
+       10.702
+      ],
+      [
+       8.299,
+       9.172
+      ],
+      [
+       7.448,
+       8.705
+      ],
+      [
+       7.448,
+       8.617
+      ],
+      [
+       8.299,
+       7.095
+      ],
+      [
+       7.448,
+       6.623
+      ],
+      [
+       7.448,
+       6.54
+      ],
+      [
+       8.299,
+       5.009
+      ],
+      [
+       7.448,
+       4.542
+      ],
+      [
+       7.448,
+       3.201
+      ],
+      [
+       8.299,
+       1.676
+      ],
+      [
+       7.448,
+       1.204
+      ],
+      [
+       7.448,
+       1.12
+      ],
+      [
+       8.299,
+       -0.41
+      ],
+      [
+       7.448,
+       -0.873
+      ],
+      [
+       9.3,
+       -0.873
+      ]
+     ],
+     "cor": [
+      0.35,
+      0.35,
+      0.35
+     ],
+     "opacidade": 0.1,
+     "espessura": 0.01
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       7.448,
+       18.203
+      ],
+      [
+       8.299,
+       16.673
+      ],
+      [
+       7.448,
+       16.206
+      ],
+      [
+       7.448,
+       16.118
+      ],
+      [
+       8.299,
+       14.592
+      ],
+      [
+       7.448,
+       14.12
+      ],
+      [
+       7.448,
+       14.036
+      ],
+      [
+       8.299,
+       12.515
+      ],
+      [
+       7.448,
+       12.043
+      ],
+      [
+       7.448,
+       10.702
+      ],
+      [
+       8.299,
+       9.172
+      ],
+      [
+       7.448,
+       8.705
+      ],
+      [
+       7.448,
+       8.617
+      ],
+      [
+       8.299,
+       7.095
+      ],
+      [
+       7.448,
+       6.623
+      ],
+      [
+       7.448,
+       6.54
+      ],
+      [
+       8.299,
+       5.009
+      ],
+      [
+       7.448,
+       4.542
+      ],
+      [
+       7.448,
+       3.201
+      ],
+      [
+       8.299,
+       1.676
+      ],
+      [
+       7.448,
+       1.204
+      ],
+      [
+       7.448,
+       1.12
+      ],
+      [
+       8.299,
+       -0.41
+      ],
+      [
+       7.448,
+       -0.873
+      ]
+     ],
+     "fechado": false,
+     "preenchido": false,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 1.6
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.4,
+       18.7
+      ],
+      [
+       7.4,
+       -1.45
+      ]
+     ],
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 0.9,
+     "tracejado": true
+    },
+    {
+     "tipo": "poli",
+     "pts": [
+      [
+       -4.449,
+       -1.654
+      ],
+      [
+       -3.056,
+       -4.564
+      ],
+      [
+       -3.056,
+       -6.209
+      ],
+      [
+       3.003,
+       -6.209
+      ],
+      [
+       3.06,
+       -4.564
+      ],
+      [
+       4.48,
+       -1.654
+      ]
+     ],
+     "fechado": false,
+     "preenchido": false,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "espessura": 1.6
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -7.448,
+       11.373
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -7.448,
+       3.872
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       7.448,
+       11.373
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       7.448,
+       3.872
+      ]
+     ],
+     "raio_m": 0.16,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "opacidade": 0.9
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -9.15,
+       15.0
+      ],
+      [
+       -9.15,
+       15.0
+      ]
+     ],
+     "texto": "parede superior em dente de serra",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "rot": 90,
+     "tam": 5.6,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.25,
+       1.0
+      ],
+      [
+       -7.25,
+       1.0
+      ]
+     ],
+     "texto": "beiral reto 0,40 m (3,20 → 3,60 m)",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "rot": 90,
+     "tam": 5.0
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -2.6,
+       -6.6
+      ],
+      [
+       -2.6,
+       -6.6
+      ]
+     ],
+     "texto": "contorno superior do palco em leque",
+     "espessura": 0.01,
+     "cor": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "tam": 5.6,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       0.0,
+       16.2
+      ],
+      [
+       -7.6,
+       16.2
+      ],
+      [
+       -7.6,
+       1.0
+      ],
+      [
+       -8.6,
+       1.0
+      ],
+      [
+       -8.6,
+       -1.6
+      ]
+     ],
+     "cor": "infra",
+     "espessura": 1.8,
+     "tag": "DUTO FOH↔RACK sob arquibancada (2× Ø2\" + cabo de rede/fibra)",
+     "tag_desloc": [
+      -160,
+      -50
+     ]
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.0,
+       -1.8
+      ],
+      [
+       -3.5,
+       -0.55
+      ],
+      [
+       3.5,
+       -0.55
+      ]
+     ],
+     "cor": "infra",
+     "espessura": 1.2,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.0,
+       -1.8
+      ],
+      [
+       0.0,
+       -6.2
+      ]
+     ],
+     "cor": "infra",
+     "espessura": 1.2,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.0,
+       -1.8
+      ],
+      [
+       -7.0,
+       -0.85
+      ]
+     ],
+     "cor": "infra",
+     "espessura": 1.2
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.0,
+       -0.9
+      ],
+      [
+       7.0,
+       -0.9
+      ]
+     ],
+     "cor": "infra",
+     "espessura": 1.0,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.6,
+       10.9
+      ],
+      [
+       -7.45,
+       10.9
+      ]
+     ],
+     "cor": "infra",
+     "espessura": 0.8,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       7.6,
+       10.9
+      ],
+      [
+       7.45,
+       10.9
+      ]
+     ],
+     "cor": "infra",
+     "espessura": 0.8,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -7.6,
+       16.2
+      ],
+      [
+       7.6,
+       16.2
+      ],
+      [
+       7.6,
+       10.9
+      ]
+     ],
+     "cor": "infra",
+     "espessura": 0.8,
+     "tracejado": true
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -7.2,
+       -1.5
+      ],
+      [
+       -6.6,
+       -2.2
+      ]
+     ],
+     "cor": "infra",
+     "opacidade": 0.9,
+     "tag": "RACK AV",
+     "tag_desloc": [
+      -36,
+      4
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -8.4,
+       -1.5
+      ],
+      [
+       -7.8,
+       -2.2
+      ]
+     ],
+     "cor": "alerta",
+     "opacidade": 0.8,
+     "tag": "QD-AV (novo)",
+     "tag_desloc": [
+      -52,
+      22
+     ]
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -3.5,
+       -0.55
+      ]
+     ],
+     "raio_m": 0.22,
+     "cor": "infra",
+     "tag": "CP1",
+     "tag_desloc": [
+      4,
+      -4
+     ]
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       3.5,
+       -0.55
+      ]
+     ],
+     "raio_m": 0.22,
+     "cor": "infra",
+     "tag": "CP2",
+     "tag_desloc": [
+      4,
+      -4
+     ]
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       0,
+       -6.2
+      ]
+     ],
+     "raio_m": 0.22,
+     "cor": "infra",
+     "tag": "CP3",
+     "tag_desloc": [
+      4,
+      -4
+     ]
+    },
+    {
+     "tipo": "circ",
+     "pts": [
+      [
+       -5.6,
+       -4.5
+      ]
+     ],
+     "raio_m": 0.22,
+     "cor": "infra",
+     "tag": "CP4",
+     "tag_desloc": [
+      4,
+      -4
+     ]
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       -2.0,
+       -6.04
+      ],
+      [
+       2.0,
+       -5.88
+      ]
+     ],
+     "cor": "video",
+     "opacidade": 0.9,
+     "tag": "LED + talhas: circuitos dedicados",
+     "tag_desloc": [
+      -80,
+      16
+     ]
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.1,
+       -1.9
+      ],
+      [
+       -8.1,
+       -3.0
+      ],
+      [
+       -2.5,
+       -3.0
+      ]
+     ],
+     "cor": "alerta",
+     "espessura": 1.0,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.1,
+       -1.9
+      ],
+      [
+       -6.0,
+       3.0
+      ]
+     ],
+     "cor": "luz",
+     "espessura": 0.8,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -8.1,
+       -1.9
+      ],
+      [
+       -5.8,
+       -1.9
+      ]
+     ],
+     "cor": "luz",
+     "espessura": 0.8,
+     "tracejado": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -5.0,
+       7.5
+      ],
+      [
+       -5.0,
+       7.5
+      ]
+     ],
+     "texto": "Plenum da arquibancada = caminho de cabos protegido",
+     "espessura": 0.01,
+     "cor": "infra",
+     "tam": 6.5,
+     "negrito": true
+    },
+    {
+     "tipo": "linha",
+     "pts": [
+      [
+       -5.0,
+       8.3
+      ],
+      [
+       -5.0,
+       8.3
+      ]
+     ],
+     "texto": "(prever caixas de passagem com tampa a cada 6–8 m)",
+     "espessura": 0.01,
+     "cor": "infra",
+     "tam": 6
+    },
+    {
+     "tipo": "ret",
+     "pts": [
+      [
+       0.8,
+       15.8
+      ],
+      [
+       2.85,
+       16.62
+      ]
+     ],
+     "cor": "som",
+     "opacidade": 0.5,
+     "tag": "FOH: 2 TUG + rede + áudio",
+     "tag_desloc": [
+      -56,
+      -16
+     ]
+    }
+   ],
+   "legenda": [
+    [
+     "cinza",
+     "ret",
+     "Base: prancha 02/08 PSCIP (esmaecida). Equipamentos de incêndio, rotas e saídas existentes devem ser preservados."
+    ],
+    [
+     [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "linha",
+     "Paredes superiores (projeção da base): dente de serra recuado 1,00–1,85 m na plateia; leque no palco (8,93 → 6,1 m). Tracejado em x = ±7,40 m: beiral reto de 0,40 m (3,20 → 3,60 m) na frente da marquise, alinhado aos pilares; a parede das janelas começa recuada, em cima dele. Faixa cinza: marquise sob a parede superior. ● = símbolo ⊗ da base (pilar/pendural?)."
+    ],
+    [
+     "infra",
+     "linha",
+     "Duto principal FOH ↔ rack aproveitando o vazio da arquibancada."
+    ],
+    [
+     "infra",
+     "trac",
+     "Eletrodutos/eletrocalhas para caixas de palco, caixas acústicas, reforços e varas."
+    ],
+    [
+     "alerta",
+     "ret",
+     "QD-AV: quadro dedicado (DR/DPS/aterramento) — capacidade a confirmar no quadro geral."
+    ],
+    [
+     "luz",
+     "trac",
+     "Alimentação e DMX das varas de luz."
+    ]
+   ],
+   "notas": [
+    "Separar circuitos de áudio, vídeo/LED e iluminação; aterramento único equipotencial (NBR 5410).",
+    "Demanda preliminar: áudio 3–5 kW, iluminação LED 3–5 kW, painel LED até 8,4 kW pico — total da ordem de 15–20 kVA a confirmar com equipamentos escolhidos e quadro existente.",
+    "FOH: 2 tomadas dedicadas, 2 cabos de rede Cat6, link de áudio digital (stagebox) e DMX.",
+    "Caixas de passagem acessíveis; nenhum cabo solto em rotas de fuga; identificação de cabos e portas nas duas pontas."
+   ]
+  }
+ ]
+}
