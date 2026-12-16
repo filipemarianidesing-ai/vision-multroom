@@ -798,10 +798,31 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
   // ===================== 7 — som, LED, luz, FOH
   const g7 = E[7];
   const cv = document.createElement('canvas'); cv.width = 1024; cv.height = 576;
-  const cx = cv.getContext('2d'); const gr = cx.createLinearGradient(0, 0, 1024, 576);
-  gr.addColorStop(0, '#103B66'); gr.addColorStop(1, '#0E7A5E'); cx.fillStyle = gr; cx.fillRect(0, 0, 1024, 576);
-  cx.fillStyle = '#F7F5F0'; cx.font = 'bold 64px Arial'; cx.textAlign = 'center'; cx.fillText('EEEM Emir de Macedo Gomes', 512, 260);
-  cx.font = '40px Arial'; cx.fillStyle = '#F2A541'; cx.fillText('Auditório', 512, 340);
+  const cx = cv.getContext('2d');
+  // imagem padrão do painel: pôr do sol sobre montanhas e água (sem texto)
+  function pintarPaisagem(c) {
+    const W = 1024, H = 576, HOR = 360;
+    let g = c.createLinearGradient(0, 0, 0, HOR);
+    g.addColorStop(0, '#1B1647'); g.addColorStop(0.45, '#6A2C70'); g.addColorStop(0.78, '#E2574C'); g.addColorStop(1, '#FFB85C');
+    c.fillStyle = g; c.fillRect(0, 0, W, HOR);
+    for (let i = 0; i < 90; i++) { c.fillStyle = `rgba(255,255,255,${0.25 + (i % 4) * 0.15})`; c.fillRect((i * 389) % W, (i * 97) % 150, 1 + (i % 2), 1 + (i % 2)); }
+    let sg = c.createRadialGradient(512, HOR - 18, 10, 512, HOR - 18, 260);
+    sg.addColorStop(0, 'rgba(255,236,170,1)'); sg.addColorStop(0.25, 'rgba(255,190,110,0.75)'); sg.addColorStop(1, 'rgba(255,140,80,0)');
+    c.fillStyle = sg; c.fillRect(0, 0, W, HOR);
+    c.fillStyle = '#FFE9A8'; c.beginPath(); c.arc(512, HOR - 18, 62, 0, 7); c.fill();
+    [[HOR - 70, 46, '#5A2A5E', 0.011], [HOR - 40, 34, '#3A1D47', 0.017], [HOR - 12, 22, '#22142F', 0.026]].forEach(([b, a, cor, f], n) => {
+      c.fillStyle = cor; c.beginPath(); c.moveTo(0, HOR + 2);
+      for (let x = 0; x <= W; x += 6) c.lineTo(x, b - a * Math.abs(Math.sin(x * f + n * 1.7)) - a * 0.45 * Math.sin(x * f * 2.9 + n));
+      c.lineTo(W, HOR + 2); c.closePath(); c.fill();
+    });
+    g = c.createLinearGradient(0, HOR, 0, H); g.addColorStop(0, '#C9564F'); g.addColorStop(0.35, '#5B2A5C'); g.addColorStop(1, '#140F2A');
+    c.fillStyle = g; c.fillRect(0, HOR, W, H - HOR);
+    for (let i = 0; i < 46; i++) {
+      const y = HOR + 6 + i * i * 0.1, w = (150 - i * 2.4) * (0.6 + 0.4 * Math.sin(i * 2.3));
+      c.fillStyle = `rgba(255,220,150,${0.55 - i * 0.011})`; c.fillRect(512 - w / 2 + Math.sin(i * 1.9) * 14, y, w, 2);
+    }
+  }
+  pintarPaisagem(cx);
   const texLed = new THREE.CanvasTexture(cv);
   // painel LED 4,00 × 3,00 m na parede do fundo do palco, com 2 talhas elétricas (sobe e desce)
   const ledGeo = new THREE.PlaneGeometry(4.0, 3.0);
@@ -1225,11 +1246,11 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
       const g = cx.createLinearGradient(0, 0, 0, 576); g.addColorStop(0, '#0A1634'); g.addColorStop(1, '#040A1A'); cx.fillStyle = g; cx.fillRect(0, 0, 1024, 576);
       cx.fillStyle = '#D7AF5A'; for (let i = 0; i < 70; i++) { const x = (i * 337) % 1024, y = (i * 191) % 576; cx.fillRect(x, y, 2 + (i % 3), 2 + (i % 3)); }
       cx.fillRect(312, 248, 400, 3); cx.fillRect(312, 400, 400, 3);
-      centro('EEEM EMIR DE MACEDO GOMES', 160, 'bold 40px Arial', '#EBEEF5'); centro('Formatura 2026', 360, 'bold 100px Arial', '#E2BA62'); centro('Bem-vindos, formandos e famílias', 460, '34px Arial', '#EBEEF5');
+      centro('CERIMÔNIA DE FORMATURA', 160, 'bold 40px Arial', '#EBEEF5'); centro('Formatura 2026', 360, 'bold 100px Arial', '#E2BA62'); centro('Bem-vindos, formandos e famílias', 460, '34px Arial', '#EBEEF5');
     } else if (k === 1) {
       const g = cx.createLinearGradient(0, 0, 1024, 0); g.addColorStop(0, '#781478'); g.addColorStop(1, '#F04678'); cx.fillStyle = g; cx.fillRect(0, 0, 1024, 576);
       for (let i = 0; i < 36; i++) { cx.fillStyle = `rgba(255,230,240,${0.12 + (i % 5) * 0.04})`; cx.beginPath(); cx.arc((i * 263) % 1024, (i * 149) % 576, 20 + (i * 37) % 70, 0, 7); cx.fill(); }
-      centro('MOSTRA CULTURAL', 270, 'bold 92px Arial', '#FFFFFF'); centro('música · dança · teatro', 350, '44px Arial', '#FFF0F8'); centro('Auditório Emir de Macedo Gomes', 440, 'bold 32px Arial', '#FFFFFF');
+      centro('MOSTRA CULTURAL', 270, 'bold 92px Arial', '#FFFFFF'); centro('música · dança · teatro', 350, '44px Arial', '#FFF0F8'); centro('Apresentações dos alunos', 440, 'bold 32px Arial', '#FFFFFF');
     } else {
       const g = cx.createLinearGradient(0, 0, 0, 576); g.addColorStop(0, '#3C286E'); g.addColorStop(1, '#FF8C3C'); cx.fillStyle = g; cx.fillRect(0, 0, 1024, 576);
       cx.fillStyle = '#FFD678'; cx.beginPath(); cx.arc(512, 332, 82, 0, 7); cx.fill();
@@ -1254,8 +1275,8 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
   const adX = v => ovAD.style.setProperty('--x', v + '%');
   adRange.addEventListener('input', () => { adTocado = true; adX(adRange.value); });
   // --- galeria
-  const GAL = [['dia_fundo', 'Da última fileira'], ['show_fundo', 'Luz de cena, da última fileira'], ['dia_geral', 'Vista geral'], ['dia_palco', 'Do palco para a plateia'], ['show_diag', 'Luz de cena, vista diagonal'],
-    ['dia_diag', 'Diagonal, da frente para o fundo'], ['dia_frente', 'Portas da frente e escada de granito'], ['dia_subs', 'Subwoofers à frente do palco'], ['dia_lateral', 'Corredor lateral até os pilares'], ['dia_rampa', 'Corredor do fundo em rampa, sem degraus'], ['show_rampa', 'Balizadores lavando a rampa do fundo, à noite'], ['show_palco', 'Luz de cena, do palco']];
+  const GAL = [['dia_fundo', 'Da última fileira'], ['show_fundo', 'Show: ribaltas e moving heads, da última fileira'], ['luz_azul', 'Cena azul, vista diagonal'], ['luz_formatura', 'Formatura com luz âmbar'], ['dia_geral', 'Vista geral'], ['dia_palco', 'Do palco para a plateia'], ['show_diag', 'Luz de cena, vista diagonal'],
+    ['dia_diag', 'Diagonal, da frente para o fundo'], ['dia_frente', 'Portas da frente e escada de granito'], ['dia_subs', 'Subwoofers à frente do palco'], ['dia_lateral', 'Corredor lateral até os pilares'], ['dia_rampa', 'Corredor do fundo em rampa, sem degraus'], ['show_rampa', 'Balizadores lavando a rampa do fundo, à noite'], ['show_palco', 'Luz de cena, do palco'], ['luz_rosa', 'Cena rosa, do palco'], ['luz_verde', 'Cena verde, vista de cima'], ['luz_ribaltas_u', 'Ribaltas em U no nível do beiral']];
   const galTr = $('galTrilho');
   galTr.innerHTML = GAL.map(([f, c]) => `<figure><img src="img/${f}.jpg" alt="${c}" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>${c}</figcaption></figure>`).join('')
     + '<figure data-video><video src="img/video_apresentacao.mp4" controls muted playsinline preload="none" onerror="this.closest(\'figure\').remove()"></video><figcaption>Vídeo da apresentação</figcaption></figure>';
