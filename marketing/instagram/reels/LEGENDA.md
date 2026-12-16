@@ -24,29 +24,33 @@ Imagens ilustrativas de projeto.
 
 #auditorio #auditorioescolar #escola #diretordeescola #gestaoescolar #acustica #iluminacaocenica #painelled #formatura #teatroescolar #projeto3d #antesedepois #espiritosanto #marianiaudioevideo
 
-## Legenda impactante (versão principal)
+## Legenda final (versão aprovada para postar — máx. 4 hashtags)
 
-Seus alunos merecem subir num palco de verdade. 🎭✨
+Seus alunos merecem subir num palco de verdade. 🎭
 
-Cadeira de plástico. Parede branca. Luz de sala de aula.
-É assim que a formatura da sua escola acontece hoje?
+Cadeira de plástico. Parede branca. Eco em todo canto.
+O microfone apita, a voz embola, e lá do fundo ninguém entende nada.
 
-Agora imagina:
-🔥 Arquibancada em degraus, todo mundo enxergando o palco
-💺 Poltronas confortáveis com assento rebatível
-🔊 Som que chega limpo até a última fileira
-🖥️ Painel de LED gigante
-🌈 Luz cênica colorida, fumaça e LED nos degraus
+O problema não é o som. É a sala.
+Um auditório sem tratamento acústico tem reverberação de 2 a 3 segundos: cada palavra ainda está ecoando quando a próxima chega. Nenhuma caixa de som resolve isso sozinha.
 
-Formatura com cara de show. Teatro com cara de teatro. Palestra que todo mundo ouve.
+Com projeto acústico, trazemos a reverberação para perto de 1 segundo, a faixa ideal para a fala. O resultado é voz clara, música com definição e o mesmo som da primeira até a última fileira.
 
-A Mariani Áudio e Vídeo faz tudo: projeto 3D, estrutura metálica, acústica, revestimento, som, LED e iluminação. Você vê o auditório pronto ANTES de começar a obra.
+O que entregamos:
+🔊 Projeto acústico com cálculo de reverberação, difusores e revestimento
+🎚️ Som profissional dimensionado para a sala
+🏗️ Arquibancada em degraus com estrutura metálica
+💺 Poltronas com assento rebatível
+🖥️ Painel de LED
+🌈 Iluminação cênica colorida e LED nos degraus
 
-📩 Diretor(a), comente "AUDITÓRIO" ou chame no direct e receba uma proposta para a sua escola.
+Você vê o auditório pronto em 3D antes de começar a obra.
+
+📩 Diretor(a), me chama no direct e receba uma proposta para a sua escola, sem compromisso.
 
 Imagens ilustrativas de projeto.
 
-#auditorio #auditorioescolar #escola #diretordeescola #gestaoescolar #formatura #teatroescolar #acustica #iluminacaocenica #painelled #projeto3d #antesedepois #espiritosanto #marianiaudioevideo
+#auditorioescolar #acustica #iluminacaocenica #marianiaudioevideo
 
 ## Dica de música
 No Instagram, toque em "Áudio" e busque algo animado/épico (ex.: "inspiring corporate", "epic trailer"). Use o corte de 34 s.
