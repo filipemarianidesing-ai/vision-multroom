@@ -1263,8 +1263,8 @@ body.verLeg .aInfo, body.verLeg #barra .leg { opacity: 1; visibility: visible; t
   const adX = v => ovAD.style.setProperty('--x', v + '%');
   adRange.addEventListener('input', () => { adTocado = true; adX(adRange.value); });
   // --- galeria
-  const GAL = [['dia_fundo', 'Da última fileira'], ['show_fundo', 'Luz de cena, da última fileira'], ['dia_geral', 'Vista geral'], ['dia_palco', 'Do palco para a plateia'], ['show_diag', 'Luz de cena, vista diagonal'],
-    ['dia_diag', 'Diagonal, da frente para o fundo'], ['dia_frente', 'Portas da frente e escada de granito'], ['dia_subs', 'Subwoofers à frente do palco'], ['dia_lateral', 'Corredor lateral até os pilares'], ['dia_rampa', 'Corredor do fundo em rampa, sem degraus'], ['show_rampa', 'Balizadores lavando a rampa do fundo, à noite'], ['show_palco', 'Luz de cena, do palco']];
+  const GAL = [['dia_fundo', 'Da última fileira'], ['show_fundo', 'Show: ribaltas e moving heads, da última fileira'], ['luz_azul', 'Cena azul, vista diagonal'], ['luz_formatura', 'Formatura com luz âmbar'], ['dia_geral', 'Vista geral'], ['dia_palco', 'Do palco para a plateia'], ['show_diag', 'Luz de cena, vista diagonal'],
+    ['dia_diag', 'Diagonal, da frente para o fundo'], ['dia_frente', 'Portas da frente e escada de granito'], ['dia_subs', 'Subwoofers à frente do palco'], ['dia_lateral', 'Corredor lateral até os pilares'], ['dia_rampa', 'Corredor do fundo em rampa, sem degraus'], ['show_rampa', 'Balizadores lavando a rampa do fundo, à noite'], ['show_palco', 'Luz de cena, do palco'], ['luz_rosa', 'Cena rosa, do palco'], ['luz_verde', 'Cena verde, vista de cima'], ['luz_ribaltas_u', 'Ribaltas em U no nível do beiral']];
   const galTr = $('galTrilho');
   galTr.innerHTML = GAL.map(([f, c]) => `<figure><img src="img/${f}.jpg" alt="${c}" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>${c}</figcaption></figure>`).join('')
     + '<figure data-video><video src="img/video_apresentacao.mp4" controls muted playsinline preload="none" onerror="this.closest(\'figure\').remove()"></video><figcaption>Vídeo da apresentação</figcaption></figure>';
