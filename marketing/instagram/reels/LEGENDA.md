@@ -24,5 +24,29 @@ Imagens ilustrativas de projeto.
 
 #auditorio #auditorioescolar #escola #diretordeescola #gestaoescolar #acustica #iluminacaocenica #painelled #formatura #teatroescolar #projeto3d #antesedepois #espiritosanto #marianiaudioevideo
 
+## Legenda impactante (versão principal)
+
+Seus alunos merecem subir num palco de verdade. 🎭✨
+
+Cadeira de plástico. Parede branca. Luz de sala de aula.
+É assim que a formatura da sua escola acontece hoje?
+
+Agora imagina:
+🔥 Arquibancada em degraus, todo mundo enxergando o palco
+💺 Poltronas confortáveis com assento rebatível
+🔊 Som que chega limpo até a última fileira
+🖥️ Painel de LED gigante
+🌈 Luz cênica colorida, fumaça e LED nos degraus
+
+Formatura com cara de show. Teatro com cara de teatro. Palestra que todo mundo ouve.
+
+A Mariani Áudio e Vídeo faz tudo: projeto 3D, estrutura metálica, acústica, revestimento, som, LED e iluminação. Você vê o auditório pronto ANTES de começar a obra.
+
+📩 Diretor(a), comente "AUDITÓRIO" ou chame no direct e receba uma proposta para a sua escola.
+
+Imagens ilustrativas de projeto.
+
+#auditorio #auditorioescolar #escola #diretordeescola #gestaoescolar #formatura #teatroescolar #acustica #iluminacaocenica #painelled #projeto3d #antesedepois #espiritosanto #marianiaudioevideo
+
 ## Dica de música
 No Instagram, toque em "Áudio" e busque algo animado/épico (ex.: "inspiring corporate", "epic trailer"). Use o corte de 34 s.
